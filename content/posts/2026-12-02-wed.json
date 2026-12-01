@@ -1,0 +1,135 @@
+{
+  "post_id": "2026-12-02-wed",
+  "date": "2026-12-02",
+  "scheduled_for": "2026-12-02T08:00:00+05:30",
+  "weekday": "Wednesday",
+  "category": "educational",
+  "pillar": "self_advocacy",
+  "topic": "Tell everyone guiding your health about every medicine and supplement you start (and add one change at a time)",
+  "angle": "Her method of one new intervention per week, explained through C07: a client who is a doctor herself self-started an antihistamine and iron in week 1 of a 15-day trial without telling the coach, so the trial could not be read. Research: many people don't disclose supplement/complementary medicine use to their doctors (lack of inquiry, fear of disapproval), and disclosure is needed for safe care. Action: one written list shown to doctor and coach.",
+  "format": "explainer + client example",
+  "story_ids": [
+    "C07"
+  ],
+  "story_structure": {},
+  "hook": "In her first week with me, she quietly started two new medicines. I found out afterwards.",
+  "hook_style": "story_drop_in",
+  "draft": "In her first week with me, she quietly started two new medicines. I only found out later.\n\nShe's a doctor herself. For four to five years she had seen dietitians and dermatologists and still had no answer. We agreed on a 15-day trial that looked only at her gut, her sleep and her energy.\n\nIn week one she began an antihistamine and an iron supplement on her own, without telling me.\n\nI'm not sharing this to blame her. Many women I work with manage symptoms privately, and they're usually trying to help themselves. But it meant I couldn't read her trial properly. If her gut, sleep or energy changed, was that our plan, the antihistamine or the iron? There was no way to tell.\n\nThis is why I add only one new thing per week. When two things change together, you lose the ability to know which one helped and which one caused a problem.\n\nIt also matters for safety. A 2019 review in Scientific Reports found many people don't tell their doctors about supplements and remedies they take. Common reasons were that nobody asked, or they were afraid of disapproval. The authors say disclosure has to be encouraged for safe care, because medicines and remedies taken together without anyone overseeing them carry risks.\n\nSo before your next appointment, write down everything you take: prescriptions, anything over the counter, vitamins, herbal mixes, the dhania water. Show the same list to your doctor and to anyone guiding your diet.\n\nWhen did a doctor last ask you what supplements you take?\n\n#WomensHealth #Supplements",
+  "final": "In her first week with me, she quietly started two new medicines. I found out afterwards.\n\nShe's a doctor herself. For four to five years she had seen dietitians and dermatologists without getting an answer. We agreed on a 15-day trial that looked only at her gut, her sleep and her energy.\n\nDuring that first week she began an antihistamine and an iron supplement on her own, and didn't mention either to me.\n\nI don't tell this to blame her. Many women I work with manage symptoms privately, and they're usually trying to help themselves. It did mean I couldn't read her trial. If her gut, sleep or energy had shifted, I wouldn't have known whether to credit our plan, the antihistamine or the iron.\n\nThat's the reason I add only one new thing a week. If two things change together, you can't tell which one helped, or which one caused a problem.\n\nIt matters for safety too. A 2019 review in Scientific Reports pulled together studies on whether people tell their doctors about the supplements and herbal remedies they use. Many don't. Often nobody asked, or they were worried the doctor would disapprove. The authors want people to speak up more, because medicines and remedies taken together with nobody keeping track can be risky.\n\nBefore your next appointment, write down everything you take: prescriptions, anything from the chemist, vitamins, herbal mixes, the dhania water. Show the same list to your doctor and to whoever is guiding your diet.\n\nWhen did a doctor last ask you what supplements you take?\n\n#WomensHealth #Supplements",
+  "hashtags": [
+    "#WomensHealth",
+    "#Supplements"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-42.jpg",
+    "eyebrow": "Supplements",
+    "title": "Does your doctor know everything you take?",
+    "subtitle": "Two new medicines, started quietly",
+    "photo_right": -300,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta seated at an outdoor table under trees, chin resting on her hand, looking thoughtful. Text: Supplements. Does your doctor know everything you take? Two new medicines, started quietly."
+  },
+  "image_path": "content/images/2026-12-02-wed.png",
+  "image_alt": "Shweta Mehta seated at an outdoor table under trees, chin resting on her hand, looking thoughtful. Text: Supplements. Does your doctor know everything you take? Two new medicines, started quietly.",
+  "sources": [
+    {
+      "title": "Foley H, Steel A, Cramer H, Wardle J, Adams J. Disclosure of complementary medicine use to medical providers: a systematic review and meta-analysis. Sci Rep 2019;9:1573",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6367405/",
+      "publisher": "Scientific Reports (PMC)",
+      "published": "2019-02",
+      "accessed": "2026-12-01",
+      "claim": "'Overall disclosure rates varied (7-80%)'; meta-analysis 33% disclosure rate for biologically-based CM (supplements/herbal); 'Reasons for non-disclosure included lack of inquiry from medical providers, fear of provider disapproval'; 'Disclosure of CM use to medical providers must be encouraged for safe, effective patient care'; 'potential risks associated with unmanaged concomitant use of conventional and complementary medicine'"
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "Client: a doctor herself, 4-5 years of dietitians and dermatologists without an answer, 15-day trial on gut, sleep and energy only; in week 1 self-started an antihistamine and iron without telling the coach",
+      "status": "case C07 (AP), verbatim facts; no outcome claimed (case has none); profession kept as 'doctor', not her specialty"
+    },
+    {
+      "claim": "One new thing a week",
+      "status": "beliefs-and-methodology.md: 'Maximum one new intervention per week' [ME]"
+    },
+    {
+      "claim": "Many women manage symptoms privately",
+      "status": "case-bank pattern 'Women managing symptoms privately'"
+    },
+    {
+      "claim": "A 2019 review: many people don't tell their doctors about supplements and herbal remedies",
+      "status": "verified, PMC6367405 (disclosure rates 7-80%, pooled 33% for biologically-based CM)"
+    },
+    {
+      "claim": "Reasons: nobody asked, or fear of disapproval",
+      "status": "verified verbatim, PMC6367405 abstract"
+    },
+    {
+      "claim": "Authors want more disclosure because unmanaged concomitant use carries risk",
+      "status": "verified verbatim, PMC6367405 abstract and discussion"
+    },
+    {
+      "claim": "dhania water as an example of something to list",
+      "status": "case-bank pattern list (clients try dhania water); used as an example, no claim about it"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"Nobody asked her what else she was taking. So she didn't say.\" (b) \"The supplement your doctor doesn't know about can make your next report impossible to read.\"",
+    "Case C07 (AP) is the example. The post says she is 'a doctor herself' (her specialty is left out). Is that anonymous enough, and is she comfortable being referenced?",
+    "Auto-improve skipped this run: the Linkedin-auto-improve repo is not attached in this session (no add_repo tool available), so no playbook brief was used."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-01T18:45:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed staged contrast ('I'm not sharing this to blame her. But...'), the rhetorical-question-plus-'no way to tell' closer, the 'This is why' signpost and the stiff 'disclosure has to be encouraged' phrasing; varied sentence length. No facts added."
+  },
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-01T18:39:13+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-01T18:37:40+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-01T18:39:09+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-01T18:39:51+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-02-wed.png"
+    },
+    {
+      "at": "2026-12-01T18:40:00+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-02-wed.png"
+    }
+  ],
+  "learning": {
+    "references": [],
+    "reused": "No auto-improve brief this run (repo not attached). Used the story_drop_in hook shape to rotate away from recent 'statement' hooks.",
+    "improved": "Kept the research to one plain-language source and ended on a question readers can answer from their own experience."
+  }
+}
