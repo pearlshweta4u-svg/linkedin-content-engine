@@ -135,6 +135,11 @@
       "at": "2026-12-01T18:40:26+05:30",
       "event": "copied_to_drive",
       "file_id": "1hKJaiQE8pnFX0HQKwN9GLY0zO-J-wmQa"
+    },
+    {
+      "at": "2026-12-01T18:40:31+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -142,6 +147,22 @@
     "reused": "No auto-improve brief this run (repo not attached). Used the story_drop_in hook shape to rotate away from recent 'statement' hooks.",
     "improved": "Kept the research to one plain-language source and ended on a question readers can answer from their own experience."
   },
-  "image_public_url": "https://media.zernio.com/temp/1796130611850_7109f1cd1d3582ce_2026-12-02-wed.png",
-  "drive_file_id": "1hKJaiQE8pnFX0HQKwN9GLY0zO-J-wmQa"
+  "image_public_url": "https://media.zernio.com/temp/1796130628850_4fd1bcb037a9b7f9_2026-12-02-wed.png",
+  "drive_file_id": "1hKJaiQE8pnFX0HQKwN9GLY0zO-J-wmQa",
+  "zernio_validation": {
+    "valid": true,
+    "post_errors": [],
+    "post_warnings": [],
+    "media": {
+      "valid": true,
+      "format": "png",
+      "width": 2160,
+      "height": 2700,
+      "size": 5890805,
+      "code": null
+    },
+    "checked_at": "2026-12-01T18:40:31+05:30",
+    "text_sha": "36dbc882452fd1ab",
+    "image_path": "content/images/2026-12-02-wed.png"
+  }
 }
