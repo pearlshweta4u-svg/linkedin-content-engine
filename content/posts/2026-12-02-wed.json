@@ -130,6 +130,11 @@
       "at": "2026-12-01T18:40:13+05:30",
       "event": "image_public_url",
       "url": "https://media.zernio.com/temp/1796130611850_7109f1cd1d3582ce_2026-12-02-wed.png"
+    },
+    {
+      "at": "2026-12-01T18:40:26+05:30",
+      "event": "copied_to_drive",
+      "file_id": "1hKJaiQE8pnFX0HQKwN9GLY0zO-J-wmQa"
     }
   ],
   "learning": {
@@ -137,5 +142,6 @@
     "reused": "No auto-improve brief this run (repo not attached). Used the story_drop_in hook shape to rotate away from recent 'statement' hooks.",
     "improved": "Kept the research to one plain-language source and ended on a question readers can answer from their own experience."
   },
-  "image_public_url": "https://media.zernio.com/temp/1796130611850_7109f1cd1d3582ce_2026-12-02-wed.png"
+  "image_public_url": "https://media.zernio.com/temp/1796130611850_7109f1cd1d3582ce_2026-12-02-wed.png",
+  "drive_file_id": "1hKJaiQE8pnFX0HQKwN9GLY0zO-J-wmQa"
 }
