@@ -31,15 +31,16 @@ def pre_approval_alerts(rec: dict, settings: dict) -> list[str]:
     """Return human-readable alert lines (empty list = nothing unusual)."""
     out: list[str] = []
     slot = date.fromisoformat(rec["date"])
-    # The evening run before a slot is the calendar day before it (Sunday for Monday).
-    earliest_ok = slot - timedelta(days=1)
+    # Since 2 Dec 2026 the Tuesday batch writes posts up to 6 days ahead (Tuesday for next Monday);
+    # anything older than that was not written by the latest batch.
+    earliest_ok = slot - timedelta(days=6)
 
     created = _last(rec, "created")
     stale = bool(created and date.fromisoformat(created[:10]) < earliest_ok)
     if stale:
         out.append(
-            f"This post was written on {created[:10]}, not by last night's run "
-            "(the evening run may have failed). Check that it is still what you want."
+            f"This post was written on {created[:10]}, not by the latest Tuesday batch "
+            "(a run may have failed). Check that it is still what you want."
         )
 
     want = expected_template(rec, settings)
@@ -55,5 +56,5 @@ def pre_approval_alerts(rec: dict, settings: dict) -> list[str]:
             )
     rendered = _last(rec, "image_rendered")
     if not stale and rec.get("image_path") and rendered and date.fromisoformat(rendered[:10]) < earliest_ok:
-        out.append(f"The image was made on {rendered[:10]}, not by last night's run. It may be an old image.")
+        out.append(f"The image was made on {rendered[:10]}, not by the latest Tuesday batch. It may be an old image.")
     return out

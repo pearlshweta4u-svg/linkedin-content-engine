@@ -642,3 +642,98 @@ class FridayAndMessageIdTests(unittest.TestCase):
                     st.POSTS_DIR = old
         self.assertEqual(rec["approval"]["message_id"], "abc123")
         self.assertEqual(rec["history"][-1]["message_id"], "abc123")
+
+
+class FakeZernioScheduler(FakeZernio):
+    def __init__(self, status="published", **kw):
+        super().__init__(**kw)
+        self.scheduled, self.deleted, self.status = [], [], status
+
+    def schedule_post(self, acct, text, wall, tz, image_url=None, alt=None, idempotency_key=None):
+        self.scheduled.append((wall, tz, idempotency_key))
+        return {"zernio_post_id": "zp1", "status": "scheduled", "scheduled_for": wall}
+
+    def get_post(self, pid):
+        return {"_id": pid, "status": self.status, "platforms": [
+            {"platform": "linkedin", "status": self.status, "platformPostId": "urn:li:share:77",
+             "platformPostUrl": "https://www.linkedin.com/feed/update/urn:li:share:77/"}]}
+
+    def delete_post(self, pid):
+        self.deleted.append(pid)
+
+    linkedin_result = staticmethod(__import__("engine.zernio", fromlist=["Client"]).Client.linkedin_result)
+
+
+class TuesdayBatchTests(unittest.TestCase):
+    """Shweta, 2 Dec 2026: one Tuesday run writes Tue-Fri + next Monday; approved posts are
+    scheduled in Zernio for 08:00 on their own day."""
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.s = settings(publisher="zernio", zernio={"account_id": "acc1"})
+        self.FRI = date(2026, 11, 20)
+
+    def test_batch_slots(self):
+        self.assertEqual(schedule.batch_slots(date(2026, 12, 8)),
+                         [date(2026, 12, 8), date(2026, 12, 9), date(2026, 12, 10), date(2026, 12, 11), date(2026, 12, 14)])
+        self.assertEqual(schedule.batch_tuesday(date(2026, 12, 2)), date(2026, 12, 8))
+        self.assertEqual(schedule.batch_tuesday(date(2026, 12, 8)), date(2026, 12, 8))
+        with self.assertRaises(ValueError):
+            schedule.batch_slots(date(2026, 12, 9))
+
+    def test_future_slot_is_scheduled_once_at_0800_ist(self):
+        make(self.tmp, d=self.FRI, **validated({"approval_status": "approved"}))
+        z = FakeZernioScheduler()
+        tue = at(date(2026, 11, 17), 6)
+        r = publisher.schedule_run(self.FRI, tue, self.s, client=z, posts_dir=self.tmp)
+        self.assertEqual(r["result"], "scheduled")
+        self.assertEqual(z.scheduled[0][:2], ("2026-11-20T08:00:00", "Asia/Kolkata"))
+        self.assertEqual(z.calls, 0)  # nothing published now
+        again = publisher.schedule_run(self.FRI, tue, self.s, client=z, posts_dir=self.tmp)
+        self.assertEqual(again["result"], "already_scheduled")
+        self.assertEqual(len(z.scheduled), 1)
+        # the daily publisher must not post it a second time
+        self.assertEqual(publisher.run(self.FRI, at(self.FRI, 8, 30), self.s, client=z, posts_dir=self.tmp)["result"],
+                         "already_scheduled")
+
+    def test_unapproved_not_scheduled(self):
+        make(self.tmp, d=self.FRI, **validated({"approval_status": "pending"}))
+        z = FakeZernioScheduler()
+        r = publisher.schedule_run(self.FRI, at(date(2026, 11, 17), 6), self.s, client=z, posts_dir=self.tmp)
+        self.assertEqual(r["result"], "awaiting_approval")
+        self.assertEqual(z.scheduled, [])
+
+    def test_past_slot_publishes_now(self):
+        tue = date(2026, 11, 17)
+        make(self.tmp, d=tue, **validated({"approval_status": "approved"}))
+        z = FakeZernioScheduler()
+        r = publisher.schedule_run(tue, at(tue, 9), self.s, client=z, posts_dir=self.tmp)
+        self.assertEqual(r["result"], "published")
+        self.assertEqual(z.scheduled, [])
+
+    def test_sync_records_url_after_slot(self):
+        make(self.tmp, d=self.FRI, **validated({"approval_status": "approved"}))
+        z = FakeZernioScheduler()
+        publisher.schedule_run(self.FRI, at(date(2026, 11, 17), 6), self.s, client=z, posts_dir=self.tmp)
+        before = publisher.sync_scheduled(at(date(2026, 11, 19), 9), self.s, client=z, posts_dir=self.tmp)
+        self.assertEqual(before[0]["result"], "still_scheduled")
+        after = publisher.sync_scheduled(at(self.FRI, 9), self.s, client=z, posts_dir=self.tmp)
+        self.assertEqual(after[0]["result"], "published")
+        rec = store.load("2026-11-20-fri", self.tmp)
+        self.assertEqual(rec["linkedin"]["urn"], "urn:li:share:77")
+
+    def test_unschedule_before_time(self):
+        make(self.tmp, d=self.FRI, **validated({"approval_status": "approved"}))
+        z = FakeZernioScheduler()
+        publisher.schedule_run(self.FRI, at(date(2026, 11, 17), 6), self.s, client=z, posts_dir=self.tmp)
+        r = publisher.unschedule(self.FRI, at(date(2026, 11, 17), 10), client=z, posts_dir=self.tmp)
+        self.assertEqual(r["result"], "unscheduled")
+        self.assertEqual(z.deleted, ["zp1"])
+        self.assertEqual(store.load("2026-11-20-fri", self.tmp)["publish_status"], "skipped")
+
+    def test_batch_alert_window(self):
+        from engine import alerts
+        S = {"images_enabled": True, "photos": {"use_for": ["personal_story", "client_story", "educational"]}}
+        r = {"date": "2026-12-14", "category": "personal_story", "image_path": "x.png", "image_spec": {"template": "photo"},
+             "history": [{"at": "2026-12-08T04:20:00+05:30", "event": "created"},
+                         {"at": "2026-12-08T04:30:00+05:30", "event": "image_rendered"}]}
+        self.assertEqual(alerts.pre_approval_alerts(r, S), [])  # written by Tuesday's batch for next Monday

@@ -1,19 +1,34 @@
-# Runbook: evening generation (19:00 IST, Sunday–Thursday)
+# Runbook: weekly batch generation (Tuesday 04:00 IST)
 
-Goal: produce tomorrow's post, humanized and quality-checked, and email it to Shweta for approval.
+Since 2 Dec 2026 (Shweta: "both run on Tuesday morning 4 AM, nothing should run after Tuesday", to save usage):
+one run every Tuesday at 04:00 IST writes **five posts**, that week's **Tuesday, Wednesday, Thursday, Friday and the
+next Monday**, each with its image, and emails each one for approval. The approvals run (`runbooks/morning.md`, hourly
+05:00–12:00 on Tuesday) reads her replies and **schedules each approved post in Zernio for 08:00 IST on its own day**.
+Nothing runs from Wednesday to Monday; Zernio publishes the scheduled posts.
 
 0. **Setup**
    - `cd` to the repo (clone `pearlshweta4u-svg/linkedin-content-engine` if missing), then `git fetch origin main && git rebase FETCH_HEAD`.
-   - **Always save to `main`.** Scheduled sessions start on their own `claude/...` branch; the engine's `--git` already pushes to `main` (`HEAD:main`). If you ever push by hand, use `git push origin HEAD:main`, never the session branch (16 Nov 2026: runs pushed to side branches and `main` went stale for 4 days).
-   - `D=$(python3 -m engine next-slot)`. If the file `content/posts/$D-*.json` already exists:
-     - status `pending` with `approval.requested_at` empty → run `python3 -m engine alerts $D`. If it reports an old post or a wrong/missing image (e.g. an early sample card instead of her album/scene photo), redo step 7 (image) and 7b before emailing; otherwise skip to step 8. Don't rewrite the text.
-     - otherwise (already emailed, approved, skipped) → stop. Duplicate prevention.
+   - **Always save to `main`.** Scheduled sessions start on their own `claude/...` branch; the engine's `--git` already pushes to `main` (`HEAD:main`). If you ever push by hand, use `git push origin HEAD:main`, never the session branch.
    - If `config/settings.json` has `"paused": true`, stop.
+   - `DATES=$(python3 -m engine batch-slots)` (Tue Wed Thu Fri + next Mon). `python3 -m engine batch-status` shows what exists.
+   - **Order: Tuesday first** (it goes live at 08:00 today, so it needs the earliest approval), then Wed, Thu, Fri, Mon.
+   - For each `D` in that order, run steps 1–9 below **one post at a time**, committing as you go, so a run that stops
+     part-way (usage limit) keeps finished posts. Skip a `D` whose record already has `approval.requested_at`
+     (already emailed). A `pending` record with no email sent: run `engine alerts $D`, redo the image (step 7/7b) if it
+     flags an old or wrong image, then do step 8. Never rewrite an approved post.
+   - Posts written in the same batch count against each other for story, topic and hook repeats (`engine check` sees
+     pending posts), so pick five different stories/cases and five different hook styles.
+   - Budget: Tuesday's post must be emailed before ~07:00 so she can approve it before 08:00. If time is short, write
+     Tuesday's post fully first and leave the rest for the 05:00 approvals run, which finishes any missing posts.
 
-0b. **Image look-ahead (Monday and Tuesday evening runs)** (Shweta, 10 Nov 2026: "let me know 24 hours before"). Check `engine history` → `scenes_unused_28d` and plan this week's Thursday and Friday topics. If fewer than 2 scenes are unused, or none fits a planned topic, email both addresses **now** (at least 24 hours before the Thursday post is generated):
+0b. **Scene look-ahead** (Shweta, 10 Nov 2026: "let me know 24 hours before"). After choosing this batch's Thursday and
+    Friday scenes, check `engine history` → `scenes_unused_28d`. If fewer than 2 unused scenes will be left for **next**
+    week's Thursday/Friday, email both addresses in this run:
     - subject `[LinkedIn] Need more scene photos for Thursday/Friday`;
-    - say which topics, what kind of people-free scene would fit (e.g. "a glass of water on a table", "morning walk path", "kitchen spices"), and how many.
-    She'll send photos; save them to `content/photos/scenes/` and add a row to its README.
+    - say what kind of people-free scene would fit (e.g. "a glass of water on a table", "morning walk path", "kitchen spices"), and how many.
+    She'll send photos before next Tuesday; save them to `content/photos/scenes/` and add a row to its README.
+
+**Per post (steps 1–9), for each D:**
 
 1. **Context**
    - Read `knowledge/` (all files) and the category for D (Mon `personal_story`, Tue `client_story`, Wed `educational`, Thu `save_worthy`, Fri `health_wellness`).
@@ -89,4 +104,6 @@ Goal: produce tomorrow's post, humanized and quality-checked, and email it to Sh
    - The body already links the image on GitHub (push the image before sending so the link works). Don't attach the PNG: encoded images are too large to pass through the mail tool.
    - In auto mode, use the subject `[LinkedIn] Scheduled: …` and add "Reply SKIP to stop it".
 
-9. Run `python3 -m engine mark $D approval-requested --message-id <id returned by send_message> --git`. This commits the record and pushes. Confirm the push succeeded.
+9. Run `python3 -m engine mark $D approval-requested --message-id <id returned by send_message> --git`. This commits the record and pushes. Confirm the push succeeded. Then go to the next D.
+
+10. **After the last post**: email nothing else. The approvals run sends one short reminder at 07:00 listing what is still waiting.

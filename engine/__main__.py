@@ -68,6 +68,12 @@ def cmd_email_body(a):
     rec = store.load(schedule.post_id_for(_date(a.date))) or sys.exit("no record")
     s = load_settings()
     from . import alerts
+    if getattr(a, "deadline", None):
+        deadline = a.deadline
+    else:  # Tuesday batch (2 Dec 2026): approvals close Tuesday 12:00 IST; next Monday belongs to the batch before it
+        d = _date(rec["date"])
+        tue = d - timedelta(days=(d.weekday() - 1) % 7)
+        deadline = f"12:00 IST on Tuesday {tue.isoformat()}"
     lines = []
     al = alerts.pre_approval_alerts(rec, s)
     if al:
@@ -81,7 +87,8 @@ def cmd_email_body(a):
         "  APPROVE WITH EDIT      (then paste your full edited post below; published as you wrote it)",
         "  EDIT                   (then paste the full post or describe changes; I'll revise and re-send)",
         "  SKIP                   (no post in this slot)",
-        f"If it isn't approved by {s['publish_deadline']} IST it will be skipped automatically.",
+        f"Approve by {deadline}. Once approved it is scheduled to go live at 08:00 IST on {rec['weekday']} {rec['date']};",
+        "if it isn't approved by then, it is skipped.",
         "", "=" * 60, "", rec["final"], "", "=" * 60, "",
     ]
     if rec.get("image_path"):
@@ -110,6 +117,68 @@ def cmd_alerts(a):
     rec = store.load(schedule.post_id_for(_date(a.date))) or sys.exit("no record")
     al = alerts.pre_approval_alerts(rec, load_settings())
     print(json.dumps({"post_id": rec["post_id"], "alerts": al}, indent=1, ensure_ascii=False))
+
+
+def _batch_dates(a) -> list[date]:
+    if getattr(a, "dates", None):
+        return [_date(x) for x in a.dates]
+    t = _date(a.tuesday) if getattr(a, "tuesday", None) else schedule.batch_tuesday(now_ist().date())
+    return schedule.batch_slots(t)
+
+
+def cmd_batch_slots(a):
+    print(" ".join(d.isoformat() for d in _batch_dates(a)))
+
+
+def cmd_batch_status(a):
+    rows = []
+    for d in _batch_dates(a):
+        rec = store.load(schedule.post_id_for(d))
+        if rec is None:
+            rows.append({"date": d.isoformat(), "record": False})
+            continue
+        rows.append({"date": d.isoformat(), "post_id": rec["post_id"], "topic": rec.get("topic"),
+                     "approval": rec["approval_status"], "publish": rec["publish_status"],
+                     "email_sent": bool(rec["approval"].get("requested_at")),
+                     "scheduled_for": (rec.get("zernio") or {}).get("scheduled_for")})
+    _print(rows)
+
+
+def cmd_schedule(a):
+    s = load_settings()
+    now = datetime.fromisoformat(a.now) if a.now else now_ist()
+    if a.git and not a.dry_run:
+        gitsync.pull()
+    res = publisher.schedule_run(_date(a.date), now, s, persist=_git_persist(a.git and not a.dry_run), dry_run=a.dry_run)
+    _print(res)
+    sys.exit(0 if res["result"] in ("scheduled", "already_scheduled", "published", "already_published", "dry_run_ok",
+                                    "awaiting_approval", "skipped", "too_early") else 2)
+
+
+def cmd_sync_scheduled(a):
+    if a.git:
+        gitsync.pull()
+    _print(publisher.sync_scheduled(now_ist(), load_settings(), persist=_git_persist(a.git)))
+
+
+def cmd_unschedule(a):
+    if a.git:
+        gitsync.pull()
+    _print(publisher.unschedule(_date(a.date), now_ist(), persist=_git_persist(a.git)))
+
+
+def cmd_expire_batch(a):
+    """Tuesday 12:00: every batch post still not approved is skipped for good."""
+    out = []
+    for d in _batch_dates(a):
+        rec = store.load(schedule.post_id_for(d))
+        if rec and rec["approval_status"] in ("draft", "pending") and rec["publish_status"] == "not_ready":
+            rec["approval_status"] = "skipped"
+            rec["publish_status"] = "skipped"
+            store.log_event(rec, "expired", detail="not approved by the Tuesday 12:00 IST batch deadline")
+            _git_persist(a.git)(rec, f"{rec['post_id']}: skipped (not approved by Tuesday noon)")
+            out.append(rec["post_id"])
+    _print({"skipped": out})
 
 
 def cmd_mark(a):
@@ -420,7 +489,16 @@ def main(argv=None):
 
     sp = sub.add_parser("new"); sp.add_argument("date"); sp.set_defaults(f=cmd_new)
     sp = sub.add_parser("check"); sp.add_argument("date"); sp.set_defaults(f=cmd_check)
-    sp = sub.add_parser("email-body"); sp.add_argument("date"); sp.set_defaults(f=cmd_email_body)
+    sp = sub.add_parser("email-body"); sp.add_argument("date"); sp.add_argument("--deadline", help="free text, e.g. '07:30 IST on Thursday 2026-12-03'"); sp.set_defaults(f=cmd_email_body)
+    def batch_args(sp):
+        sp.add_argument("--tuesday", help="Tuesday of the batch (default: today if Tuesday, else next Tuesday)")
+        sp.add_argument("--dates", nargs="+", help="Explicit slot dates instead of a Tuesday batch")
+    sp = sub.add_parser("batch-slots"); batch_args(sp); sp.set_defaults(f=cmd_batch_slots)
+    sp = sub.add_parser("batch-status"); batch_args(sp); sp.set_defaults(f=cmd_batch_status)
+    sp = sub.add_parser("expire-batch"); batch_args(sp); g(sp); sp.set_defaults(f=cmd_expire_batch)
+    sp = sub.add_parser("schedule"); sp.add_argument("date"); sp.add_argument("--dry-run", action="store_true"); sp.add_argument("--now"); g(sp); sp.set_defaults(f=cmd_schedule)
+    sp = sub.add_parser("sync-scheduled"); g(sp); sp.set_defaults(f=cmd_sync_scheduled)
+    sp = sub.add_parser("unschedule"); sp.add_argument("date"); g(sp); sp.set_defaults(f=cmd_unschedule)
     sp = sub.add_parser("alerts"); sp.add_argument("date"); sp.set_defaults(f=cmd_alerts)
     sp = sub.add_parser("mark"); sp.add_argument("date"); sp.add_argument("what", choices=["approval-requested", "reminded"]); sp.add_argument("--message-id", help="Gmail message id returned by send_message"); g(sp); sp.set_defaults(f=cmd_mark)
     sp = sub.add_parser("decide"); sp.add_argument("date"); sp.add_argument("--reply-file"); sp.add_argument("--by", default="shweta"); g(sp); sp.set_defaults(f=cmd_decide)

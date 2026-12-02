@@ -71,6 +71,8 @@ def run(d: date, now: datetime, settings: dict, client: Client | None = None,
                    "then run `python -m engine mark-published` or `python -m engine reset-publish`.")
     if rec["approval_status"] in ("skipped", "rejected") or rec["publish_status"] in ("skipped", "expired"):
         return out("skipped", f"Slot is {rec['approval_status']}/{rec['publish_status']}")
+    if rec["publish_status"] == "scheduled":
+        return out("already_scheduled", f"Scheduled in Zernio for {rec.get('zernio', {}).get('scheduled_for')}")
 
     state = schedule.window_state(d, now, settings)
     if state == "early":
@@ -213,3 +215,138 @@ def record_outcome(d: date, now: datetime, outcome: str, urn: str | None = None,
     store.log_event(rec, f"external_{outcome}", urn=urn, detail=error)
     persist(rec, f"{rec['post_id']}: external publish {outcome}")
     return {"result": rec["publish_status"], "url": rec["linkedin"].get("url")}
+
+
+# ---------------------------------------------------------------------------
+# Tuesday batch (Shweta, 2 Dec 2026): one run on Tuesday writes the week's posts; once she
+# approves, each post is scheduled in Zernio for 08:00 on its own day. No Claude run is
+# needed on the day itself. Past slots (e.g. Tuesday's own post approved after 08:00)
+# publish now through run(), with its window and expiry rules.
+
+def schedule_run(d: date, now: datetime, settings: dict, client=None, posts_dir: Path | None = None,
+                 persist: Persist | None = None, dry_run: bool = False) -> dict:
+    persist = persist or _default_persist(posts_dir)
+    out = lambda code, msg, **kw: {"result": code, "message": msg, "post_id": schedule.post_id_for(d), **kw}
+    slot = schedule.slot_datetime(d, settings)
+    if now >= slot:
+        return run(d, now, settings, client=client, dry_run=dry_run, posts_dir=posts_dir, persist=persist)
+    if settings.get("paused"):
+        return out("paused", "Publishing is paused in config/settings.json")
+    if settings.get("publisher", "api") != "zernio":
+        return out("config_missing", "Scheduling ahead needs publisher 'zernio'")
+    rec = store.load(schedule.post_id_for(d), posts_dir)
+    if rec is None:
+        return out("missing", "No post was generated for this slot")
+    if rec["publish_status"] == "published" or rec["linkedin"].get("urn"):
+        return out("already_published", "Already published", url=rec["linkedin"].get("url"))
+    if rec["publish_status"] == "scheduled":
+        return out("already_scheduled", f"Already scheduled for {rec.get('zernio', {}).get('scheduled_for')}")
+    if rec["approval_status"] in ("skipped", "rejected") or rec["publish_status"] in ("skipped", "expired"):
+        return out("skipped", f"Slot is {rec['approval_status']}/{rec['publish_status']}")
+    if rec["publish_status"] == "needs_check":
+        return out("needs_check", "A previous attempt's outcome is unknown; check Zernio's scheduled posts")
+    if rec["approval_status"] != "approved":
+        return out("awaiting_approval", "Not approved yet")
+    issues = quality.check(rec, settings, store.all_records(posts_dir))
+    if not quality.passed(issues):
+        return out("quality_failed", "Quality gate failed: " + "; ".join(i for i in issues if i.startswith("BLOCK")))
+    author = (settings.get("zernio") or {}).get("account_id")
+    if not author:
+        return out("config_missing", "zernio.account_id not set in config/settings.json")
+    import hashlib
+    v = rec.get("zernio_validation") or {}
+    sha = hashlib.sha256(rec["final"].encode()).hexdigest()[:16]
+    if not (v.get("valid") and v.get("text_sha") == sha and v.get("image_path") == rec.get("image_path")):
+        return out("validation_required", "Zernio validation missing, failed or stale; run `engine validate <date> --git`")
+    wall = slot.strftime("%Y-%m-%dT%H:%M:%S")
+    if dry_run:
+        return out("dry_run_ok", f"All checks passed; would schedule for {wall} Asia/Kolkata")
+
+    resume = rec["publish_status"] == "scheduling"  # same idempotency key -> safe to re-send
+    attempt = {"at": now.isoformat(timespec="seconds"), "outcome": None, "kind": "schedule"}
+    rec["attempts"].append(attempt)
+    rec["publish_status"] = "scheduling"
+    store.log_event(rec, "schedule_started", detail="resume" if resume else None)
+    persist(rec, f"{rec['post_id']}: scheduling")
+    from . import zernio
+    client = client or zernio.Client()
+    try:
+        image_ref = None
+        if rec.get("image_path") and settings.get("images_enabled"):
+            ipath = ROOT / rec["image_path"]
+            image_ref = client.upload_image(author, ipath.read_bytes(), zernio.guess_type(str(ipath)), ipath.name)
+        res = client.schedule_post(author, rec["final"], wall, "Asia/Kolkata", image_ref, rec.get("image_alt"),
+                                   idempotency_key=zernio.idempotency_key(rec["post_id"]))
+    except LinkedInError as e:
+        rec["errors"].append({"at": now.isoformat(timespec="seconds"), "status": e.status, "message": str(e),
+                              "body": (e.body or "")[:500]})
+        code = "auth_failed" if e.status in (401, 403) else ("failed" if e.status else "needs_check")
+        rec["publish_status"] = "needs_check" if code == "needs_check" else "failed"
+        attempt["outcome"] = code
+        store.log_event(rec, f"schedule_{code}", detail=str(e))
+        persist(rec, f"{rec['post_id']}: schedule {code}")
+        return out(code, str(e))
+    rec["zernio"] = {"post_id": res["zernio_post_id"], "scheduled_for": slot.isoformat(), "status": res["status"]}
+    rec["publish_status"] = "scheduled"
+    attempt["outcome"] = "scheduled"
+    store.log_event(rec, "scheduled", zernio_post_id=res["zernio_post_id"], detail=slot.isoformat())
+    persist(rec, f"{rec['post_id']}: scheduled for {slot.isoformat()}")
+    return out("scheduled", f"Scheduled in Zernio for {slot.isoformat()}", zernio_post_id=res["zernio_post_id"])
+
+
+def sync_scheduled(now: datetime, settings: dict, client=None, posts_dir: Path | None = None,
+                   persist: Persist | None = None) -> list[dict]:
+    """For every post scheduled in Zernio whose time has passed, record what happened
+    (published + URN/URL, failed, or cancelled)."""
+    persist = persist or _default_persist(posts_dir)
+    results = []
+    for rec in store.all_records(posts_dir):
+        z = rec.get("zernio") or {}
+        if rec.get("publish_status") != "scheduled" or not z.get("post_id"):
+            continue
+        if datetime.fromisoformat(z["scheduled_for"]) > now:
+            results.append({"post_id": rec["post_id"], "result": "still_scheduled"})
+            continue
+        if client is None:
+            from . import zernio
+            client = zernio.Client()
+        lr = client.linkedin_result(client.get_post(z["post_id"]))
+        if lr["status"] == "published" and lr["urn"]:
+            rec["linkedin"].update(urn=lr["urn"], url=lr["url"], via="zernio-scheduled")
+            rec["publish_status"] = "published"
+            rec["published_at"] = z["scheduled_for"]
+            store.log_event(rec, "published", urn=lr["urn"], detail="scheduled post confirmed")
+            persist(rec, f"{rec['post_id']}: published {lr['urn']} (scheduled)")
+        elif lr["status"] in ("failed", "partial"):
+            rec["publish_status"] = "failed"
+            rec["errors"].append({"at": now.isoformat(timespec="seconds"), "status": None,
+                                  "message": f"scheduled post failed: {lr['error']}"})
+            store.log_event(rec, "scheduled_post_failed", detail=lr["error"])
+            persist(rec, f"{rec['post_id']}: scheduled post failed")
+        elif lr["status"] == "cancelled":
+            rec["publish_status"] = "skipped"
+            store.log_event(rec, "scheduled_post_cancelled")
+            persist(rec, f"{rec['post_id']}: scheduled post cancelled")
+        results.append({"post_id": rec["post_id"], "result": rec["publish_status"], "url": rec["linkedin"].get("url"),
+                        "zernio_status": lr["status"]})
+    return results
+
+
+def unschedule(d: date, now: datetime, client=None, posts_dir: Path | None = None,
+               persist: Persist | None = None) -> dict:
+    """SKIP after scheduling: delete the Zernio post before it goes out."""
+    persist = persist or _default_persist(posts_dir)
+    rec = store.load(schedule.post_id_for(d), posts_dir)
+    if rec is None or rec.get("publish_status") != "scheduled":
+        return {"result": "not_scheduled", "post_id": schedule.post_id_for(d)}
+    if datetime.fromisoformat(rec["zernio"]["scheduled_for"]) <= now:
+        return {"result": "too_late", "post_id": rec["post_id"], "message": "Scheduled time has passed; check LinkedIn"}
+    if client is None:
+        from . import zernio
+        client = zernio.Client()
+    client.delete_post(rec["zernio"]["post_id"])
+    rec["publish_status"] = "skipped"
+    rec["approval_status"] = "skipped"
+    store.log_event(rec, "unscheduled", zernio_post_id=rec["zernio"]["post_id"])
+    persist(rec, f"{rec['post_id']}: unscheduled (skipped)")
+    return {"result": "unscheduled", "post_id": rec["post_id"]}

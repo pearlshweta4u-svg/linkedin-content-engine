@@ -194,7 +194,10 @@ def check(record: dict, settings: dict, history: list[dict] | None = None) -> li
 
     # Repetition against history
     history = [h for h in (history or []) if h.get("post_id") != record.get("post_id")]
-    published = [h for h in history if h.get("publish_status") == "published" or h.get("approval_status") == "approved"]
+    # Posts written in the same Tuesday batch are still pending when the next one is checked
+    # (2 Dec 2026), so pending posts count too; skipped/expired ones don't.
+    published = [h for h in history if h.get("publish_status") == "published" or h.get("approval_status") == "approved"
+                 or (h.get("approval_status") == "pending" and h.get("publish_status") not in ("skipped", "expired"))]
     published.sort(key=lambda h: h["date"])
     recent = published[-q["hook_lookback_posts"]:]
     my_hook = first_line(text).lower()

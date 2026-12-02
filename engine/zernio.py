@@ -108,6 +108,45 @@ class Client:
         # still processing: retrying with the same idempotency key is safe
         raise PublishError(f"Zernio post {post.get('_id')} not yet published (status {target.get('status')})", None)
 
+    def schedule_post(self, account_id: str, commentary: str, scheduled_for: str, timezone: str = "Asia/Kolkata",
+                      image_url: str | None = None, image_alt: str | None = None,
+                      idempotency_key: str | None = None) -> dict:
+        """Schedule a post for a future local time (Tuesday batch, 2 Dec 2026). Zernio publishes it
+        at that time with no further run. `scheduled_for` is wall-clock 'YYYY-MM-DDTHH:MM:SS' in
+        `timezone`. Returns {"zernio_post_id", "status", "scheduled_for"}. A time already passed
+        publishes at once (Zernio behaviour), so callers publish-now instead for past slots."""
+        body = {"content": commentary, "scheduledFor": scheduled_for, "timezone": timezone,
+                "platforms": [{"platform": "linkedin", "accountId": account_id}]}
+        if image_url:
+            item = {"type": "image", "url": image_url}
+            if image_alt:
+                item["altText"] = image_alt
+            body["mediaItems"] = [item]
+        headers = {"Idempotency-Key": idempotency_key} if idempotency_key else {}
+        data = self._json("POST", "/v1/posts", body, headers)
+        post = data.get("post") or {}
+        if not post.get("_id"):
+            raise PublishError(f"Zernio schedule returned no post id: {str(data)[:300]}", None)
+        if post.get("status") == "failed":
+            raise PublishError(f"Zernio schedule failed: {str(post)[:300]}", 400)
+        return {"zernio_post_id": post["_id"], "status": post.get("status"), "scheduled_for": post.get("scheduledFor")}
+
+    def get_post(self, zernio_post_id: str) -> dict:
+        return self._json("GET", f"/v1/posts/{zernio_post_id}").get("post") or {}
+
+    def delete_post(self, zernio_post_id: str) -> None:
+        """Cancel a scheduled post (removes it from Zernio before it publishes)."""
+        self._request("DELETE", f"{API}/v1/posts/{zernio_post_id}")
+
+    @staticmethod
+    def linkedin_result(post: dict) -> dict:
+        """{"status", "urn", "url", "error"} for the LinkedIn target of a Zernio post."""
+        t = next((p for p in post.get("platforms", []) if p.get("platform") == "linkedin"), {})
+        status = t.get("status") or post.get("status")
+        urn = t.get("platformPostId")
+        return {"status": status, "urn": urn, "url": t.get("platformPostUrl") or (post_url(urn) if urn else None),
+                "error": t.get("errorMessage")}
+
     def validate_post(self, account_id: str, commentary: str, image_url: str | None = None) -> dict:
         """Zernio dry-run of the full post pipeline (no publishing). Returns
         {"valid": bool, "errors": [...], "warnings": [...], "raw": {...}}."""

@@ -47,3 +47,15 @@ def window_state(d: date, now: datetime, settings: dict) -> str:
     if now <= deadline_datetime(d, settings):
         return "open"
     return "closed"
+
+
+def batch_slots(tuesday: date) -> list[date]:
+    """The Tuesday batch (Shweta, 2 Dec 2026): that week's Tue, Wed, Thu, Fri and the next Monday."""
+    if tuesday.weekday() != 1:
+        raise ValueError(f"{tuesday} is not a Tuesday")
+    return [tuesday + timedelta(days=n) for n in (0, 1, 2, 3, 6)]
+
+
+def batch_tuesday(today: date) -> date:
+    """Today if it is Tuesday, else the next Tuesday."""
+    return today + timedelta(days=(1 - today.weekday()) % 7)
