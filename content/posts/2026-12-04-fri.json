@@ -1,0 +1,99 @@
+{
+  "post_id": "2026-12-04-fri",
+  "date": "2026-12-04",
+  "scheduled_for": "2026-12-04T08:00:00+05:30",
+  "weekday": "Friday",
+  "category": "health_wellness",
+  "pillar": "pcos_insulin",
+  "topic": "PCOS doesn't end in your twenties: the checks the PCOS guideline asks for at every age",
+  "angle": "International PCOS guideline: at any age and weight, glycaemic status at diagnosis then every 1-3 years, BP yearly, lipids at diagnosis; plain words, no numbers",
+  "format": "explainer + what to check",
+  "story_ids": [],
+  "story_structure": {},
+  "hook": "PCOS isn't something you leave behind in your twenties.",
+  "hook_style": "contrarian",
+  "draft": "PCOS isn't something you leave behind in your twenties.\n\nMost of us first hear about PCOS because of periods, acne, hair or trying to get pregnant. So once those settle, or once a baby is no longer the plan, it's easy to file it away as done.\n\nThe international PCOS guideline sees it differently. Whatever your age and whatever your weight, PCOS comes with a higher chance of blood sugar problems, and women with PCOS are treated as having higher heart-health risk too. So the guideline asks for regular checks, not one test at diagnosis:\n\n- Blood sugar: checked when you're diagnosed, then rechecked every few years, sooner if you have other risks.\n- Blood pressure: every year.\n- Cholesterol: at diagnosis, and after that as often as your risk needs.\n\nSlim women with PCOS are included. The guideline says this applies regardless of age or body size.\n\nSome of the heart evidence is still building. The advice to keep checking is not in doubt, and the checks themselves are simple: one blood test and a blood pressure cuff.\n\nIf you were told you have PCOS years ago and haven't had these checked since, this is your sign to book them. Bring your old reports so your doctor can compare.\n\nWhen did you last have your sugar and blood pressure checked?\n\n#PCOS #WomensHealth #PreventiveHealth",
+  "final": "PCOS isn't something you leave behind in your twenties.\n\nMost of us first hear about PCOS because of periods, acne, hair or trying to get pregnant. Once those settle, or once a baby is no longer the plan, it's easy to file it away as done.\n\nThe international PCOS guideline sees it differently. Whatever your age and whatever your weight, PCOS comes with a higher chance of blood sugar problems, and women with PCOS are treated as having higher heart-health risk too. So the guideline asks for regular checks, beyond the one test at diagnosis:\n\n- Blood sugar: checked when you're diagnosed, then rechecked every few years, sooner if you have other risks.\n- Blood pressure: every year.\n- Cholesterol: at diagnosis, and after that as often as your risk needs.\n\nThat includes slim women with PCOS. The guideline says it applies regardless of age or body size.\n\nThe evidence on heart risk is still thin in places, but the advice to keep checking is firm, and the checks are simple: one blood test and a blood pressure cuff.\n\nIf you were told you have PCOS years ago and haven't had these checked since, book them now. Take your old reports along so your doctor can compare.\n\nWhen did you last have your sugar and blood pressure checked?\n\n#PCOS #WomensHealth #PreventiveHealth",
+  "hashtags": [
+    "#PCOS",
+    "#WomensHealth",
+    "#PreventiveHealth"
+  ],
+  "image_spec": {
+    "template": "scene",
+    "photo": "content/photos/scenes/mountain-lake-boats.jpg",
+    "focus": "50% center",
+    "text_position": "top",
+    "eyebrow": "PCOS",
+    "title": "PCOS doesn't end in your twenties",
+    "subtitle": "When were you last checked?",
+    "alt": "A calm mountain lake with small boats. Text: PCOS. PCOS doesn't end in your twenties. When were you last checked?"
+  },
+  "image_path": "content/images/2026-12-04-fri.png",
+  "image_alt": "A calm mountain lake with small boats. Text: PCOS. PCOS doesn't end in your twenties. When were you last checked?",
+  "sources": [
+    {
+      "title": "Recommendations From the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/",
+      "publisher": "J Clin Endocrinol Metab (Endocrine Society)",
+      "published": "2023-08-15",
+      "accessed": "2026-12-02",
+      "claim": "1.8.1-1.8.4: increased CVD risk (overall low pre-menopause); assess CVD risk factors; lipid profile at diagnosis regardless of age and BMI; BP annually. 1.9.1-1.9.3: increased IGT/T2D risk regardless of age and BMI; glycaemic status at diagnosis, reassess every 1-3 years. Certainty low-moderate for some."
+    }
+  ],
+  "claims_checked": [
+    "All checks and 'regardless of age and BMI' verified in the guideline full text (PMC OAI) 2 Dec 2026",
+    "'Heart evidence still thin in places' reflects the guideline's low certainty ratings",
+    "Not claimed: that PCOS will lead to diabetes; no numbers"
+  ],
+  "questions_for_shweta": [
+    "No client story in this one (none of the PCOS cases are free of cooldown). Want to add one of your own PCOS clients in a line?"
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-02T17:09:34+05:30",
+    "version": "3.1.0",
+    "changes_summary": "'not one test' contrast rewritten; 'not in doubt' split contrast merged into one sentence; cliché 'this is your sign' cut"
+  },
+  "quality": {
+    "passed": true,
+    "issues": [
+      "WARN: Friday post isn't linked to a client problem or personal story (story_ids empty)"
+    ],
+    "checked_at": "2026-12-02T17:09:34+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-02T17:09:34+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-02T17:09:34+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-02T17:09:52+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-04-fri.png"
+    }
+  ]
+}

@@ -186,7 +186,9 @@ def check(record: dict, settings: dict, history: list[dict] | None = None) -> li
         cites = sorted({p for p in SAVE_WORTHY_CITATION_PHRASES if p in body.lower()})
         if cites:
             issues.append(f"BLOCK: {day} post cites studies ({', '.join(cites)}); explain the finding in plain words instead")
-        nums = re.findall(r"\d+(?:[.,]\d+)?", LIST_MARKER_RE.sub("", body))
+        # Nutrient and lab names (B12, D3, T3, T4...) are names, not statistics.
+        named = re.sub(r"\b(?:B12|B6|B9|D2|D3|K2|T3|T4|omega-?3)\b", "", LIST_MARKER_RE.sub("", body), flags=re.I)
+        nums = re.findall(r"\d+(?:[.,]\d+)?", named)
         if nums:
             issues.append(f"BLOCK: {day} post has exact numbers ({', '.join(nums[:5])}); use plain words (\"most\", \"in your forties\")")
         if not ids:

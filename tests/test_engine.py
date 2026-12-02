@@ -737,3 +737,13 @@ class TuesdayBatchTests(unittest.TestCase):
              "history": [{"at": "2026-12-08T04:20:00+05:30", "event": "created"},
                          {"at": "2026-12-08T04:30:00+05:30", "event": "image_rendered"}]}
         self.assertEqual(alerts.pre_approval_alerts(r, S), [])  # written by Tuesday's batch for next Monday
+
+
+class NutrientNamesTests(unittest.TestCase):
+    def test_b12_and_t3_are_not_numbers(self):
+        r = store.new_record(MON, settings())
+        r.update(final=GOOD_TEXT + "\n\nAsk about iron, B12, vitamin D3 and free T3.", category="save_worthy",
+                 hook_style="relatable_moment", story_ids=["C04"],
+                 sources=[{"title": "x", "url": "https://example.org"}])
+        r["humanizer"]["applied"] = True
+        self.assertFalse(any("exact numbers" in i for i in quality.check(r, settings())))

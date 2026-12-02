@@ -1,0 +1,104 @@
+{
+  "post_id": "2026-12-03-thu",
+  "date": "2026-12-03",
+  "scheduled_for": "2026-12-03T08:00:00+05:30",
+  "weekday": "Thursday",
+  "category": "save_worthy",
+  "pillar": "thyroid_hashimotos",
+  "topic": "Normal thyroid report on medicine, still feeling off: what to note before your next appointment",
+  "angle": "New research: normal blood levels on levothyroxine don't remove Hashimoto's symptoms; a checklist to bring to the doctor, never a reason to change the dose",
+  "format": "checklist",
+  "story_ids": [
+    "C04"
+  ],
+  "story_structure": {},
+  "hook": "Your thyroid report says normal. You take your tablet every day. So why do you still feel off?",
+  "hook_style": "direct_question",
+  "draft": "Your thyroid report says normal. You take your tablet every day. So why do you still feel off?\n\nRecent research on women with Hashimoto's looked at exactly this. It found that normal blood levels on thyroid medicine don't make the symptoms go away. Women on medicine, with reports in range, still described the most symptoms of anyone in the research.\n\nThat doesn't mean the medicine is wrong or that you should change it. It means your symptoms deserve a proper conversation, not just a glance at one number.\n\nOne of my clients with Hashimoto's started a low dose from her endocrinologist while we worked on her sleep routine, meals and the timing of her iron. Over the next few weeks her energy and sleep got better. Her doctor's care and her daily structure worked together.\n\nBefore your next thyroid appointment, write these down:\n\n1. The symptoms you still have: tiredness, hair fall, low mood, aches, puffiness, poor sleep.\n2. When each one started, and whether it changed after a dose change.\n3. How you take your tablet: what time, on an empty stomach or not, and how long before tea, coffee, iron or calcium.\n4. Your last few reports side by side, not only the latest one.\n5. Markers you haven't checked in a while, like iron, B12 and vitamin D. Ask if they make sense for you.\n6. Any new medicine or supplement you've started.\n7. The one question you want answered before you leave.\n\nA normal report tells you the dose is in range. It can't tell your doctor how you feel. That part is yours to bring. Never change or stop your dose on your own.\n\nSave this for your next appointment.\n\n#Hashimotos #ThyroidHealth #WomensHealth",
+  "final": "Your thyroid report says normal. You take your tablet every day. So why do you still feel off?\n\nRecent research on women with Hashimoto's looked at exactly this. Normal blood levels on thyroid medicine didn't make the symptoms go away: the women on medicine, with reports in range, described the most symptoms of anyone in the research.\n\nKeep taking your medicine as prescribed. What this tells you is that your symptoms deserve a proper conversation with your doctor, beyond a glance at one number.\n\nOne of my clients with Hashimoto's started a low dose from her endocrinologist while we worked on her sleep routine, her meals and the timing of her iron. Over the next few weeks her energy and sleep got better, with her doctor's care and her daily routine running side by side.\n\nBefore your next thyroid appointment, write these down:\n\n1. The symptoms you still have: tiredness, hair fall, low mood, aches, puffiness, poor sleep.\n2. When each one started, and whether it changed after a dose change.\n3. How you take your tablet: what time, on an empty stomach or not, and how long before tea, coffee, iron or calcium.\n4. Your last few reports side by side, not only the latest one.\n5. Markers you haven't checked in a while, like iron, B12 and vitamin D. Ask if they make sense for you.\n6. Any new medicine or supplement you've started.\n7. The one question you want answered before you leave.\n\nA normal report shows the dose is in range, but only you can tell your doctor how you feel. Never change or stop your dose on your own.\n\nSave this for your next appointment.\n\n#Hashimotos #ThyroidHealth #WomensHealth",
+  "hashtags": [
+    "#Hashimotos",
+    "#ThyroidHealth",
+    "#WomensHealth"
+  ],
+  "image_spec": {
+    "template": "scene",
+    "photo": "content/photos/scenes/gulmohar-tree-field.jpg",
+    "focus": "60% center",
+    "text_position": "bottom",
+    "eyebrow": "Hashimoto's",
+    "title": "Normal thyroid report. Still feeling off?",
+    "subtitle": "Bring this to your next visit.",
+    "alt": "A single gulmohar tree in red bloom in a green field. Text: Hashimoto's. Normal thyroid report. Still feeling off? Bring this to your next visit."
+  },
+  "image_path": "content/images/2026-12-03-thu.png",
+  "image_alt": "A single gulmohar tree in red bloom in a green field. Text: Hashimoto's. Normal thyroid report. Still feeling off? Bring this to your next visit.",
+  "sources": [
+    {
+      "title": "Comprehensive Symptom Profiling in Hashimoto's Thyroiditis: The Role of TgAb and Hormonal Status",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13802517/",
+      "publisher": "International Journal of Molecular Sciences (MDPI)",
+      "published": "2026-11-20",
+      "accessed": "2026-12-02",
+      "claim": "Cross-sectional study, 433 adults (Croatian HT biobank): levothyroxine-treated patients reported the highest symptom burden; biochemical euthyroidism does not eliminate symptom burden. Observational; European cohort."
+    }
+  ],
+  "claims_checked": [
+    "Normal levels on medicine don't remove symptoms: abstract conclusion, verified on PMC full text 2 Dec 2026",
+    "C04: low dose started by endocrinologist; energy and sleep improved by ~6 weeks; medication confounder respected (no attribution to coaching)",
+    "No advice to change dose; tablet-timing questions framed as things to tell the doctor"
+  ],
+  "questions_for_shweta": [
+    "C04: is 'over the next few weeks her energy and sleep got better' fair to share (energy 9/10, waking naturally by ~6 weeks)?"
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-02T17:09:34+05:30",
+    "version": "3.1.0",
+    "changes_summary": "split contrast (doesn't mean X, it means Y) rewritten; closer after the client example merged; final closer merged into one sentence"
+  },
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-02T17:09:34+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-02T17:09:34+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-02T17:09:34+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-02T17:09:49+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-03-thu.png"
+    },
+    {
+      "at": "2026-12-02T17:10:09+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-03-thu.png"
+    }
+  ]
+}

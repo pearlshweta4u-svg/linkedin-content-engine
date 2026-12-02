@@ -1,0 +1,97 @@
+{
+  "post_id": "2026-12-07-mon",
+  "date": "2026-12-07",
+  "scheduled_for": "2026-12-07T08:00:00+05:30",
+  "weekday": "Monday",
+  "category": "personal_story",
+  "pillar": "strength_fatloss",
+  "topic": "I didn't lack discipline: my postpartum turnaround",
+  "angle": "P14 retold: after her second baby she tried almost everything; understanding her physiology changed it; the line she now uses with clients",
+  "format": "personal story",
+  "story_ids": [
+    "P14"
+  ],
+  "story_structure": {
+    "moment": "After her second pregnancy, with a demanding career, she gained significant weight and her hormones were disrupted.",
+    "struggle": "She tried almost everything; nothing worked, and she blamed her own discipline.",
+    "action": "She set out to understand her own physiology instead of fighting it.",
+    "change": "Once she understood her physiology, the weight came off.",
+    "lesson": "\"I didn't lack discipline. I lacked a system that respected female physiology under chronic stress.\""
+  },
+  "hook": "After my second baby, I tried almost everything to get my health back. Nothing worked.",
+  "hook_style": "relatable_moment",
+  "draft": "After my second baby, I tried almost everything to get my health back. Nothing worked.\n\nI had a demanding career and a new baby at home. The weight had come on, and my hormones were clearly not where they used to be.\n\nSo I did what most of us do. I tried one plan after another. Each time it didn't work, I told myself the same thing: I just wasn't disciplined enough.\n\nIt took me a long time to see what was really going on. The plans weren't built for my body. They weren't built for a woman after pregnancy, under constant stress, with hormones that had shifted.\n\nThings changed when I started to understand my own physiology instead of fighting it. Once I did, the weight finally came off.\n\nWhen I look back now, one line sums it up for me:\n\n\"I didn't lack discipline. I lacked a system that respected female physiology under chronic stress.\"\n\nIt's a big part of why I do this work today. When a woman tells me she has no willpower, I don't take it at face value. Often she has simply been handed the wrong system.\n\nHave you ever blamed yourself for a plan that was never built for you?\n\n#WomensHealth #Postpartum #HormonalHealth",
+  "final": "After my second baby, I tried almost everything to get my health back. Nothing worked.\n\nI had a demanding career and a new baby at home. The weight had come on, and my hormones were clearly not where they used to be.\n\nSo I did what most of us do and tried one plan after another. Each time one failed, I told myself the same thing: I just wasn't disciplined enough.\n\nIt took me a long time to see the problem. None of those plans were built for a woman after pregnancy, under constant stress, with hormones that had shifted.\n\nThings changed when I started to understand my own physiology instead of fighting it. Once I did, the weight finally came off.\n\nThe way I put it now:\n\n\"I didn't lack discipline. I lacked a system that respected female physiology under chronic stress.\"\n\nThat's a big part of why I do this work. When a woman tells me she has no willpower, I don't take it at face value. Often she has simply been handed the wrong system.\n\nHave you ever blamed yourself for a plan that was never built for you?\n\n#WomensHealth #Postpartum #HormonalHealth",
+  "hashtags": [
+    "#WomensHealth",
+    "#Postpartum",
+    "#HormonalHealth"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-22.jpg",
+    "eyebrow": "My story",
+    "title": "I didn't lack discipline",
+    "subtitle": "I lacked the right system",
+    "photo_right": -260,
+    "photo_scale": 1.12,
+    "alt": "Shweta Mehta seated outdoors among plants, smiling. Text: My story. I didn't lack discipline. I lacked the right system."
+  },
+  "image_path": "content/images/2026-12-07-mon.png",
+  "image_alt": "Shweta Mehta seated outdoors among plants, smiling. Text: My story. I didn't lack discipline. I lacked the right system.",
+  "sources": [],
+  "claims_checked": [
+    "All events from P14 [RT]; quote verbatim from P14",
+    "Kilogram figure left out on purpose: P14 says lost 20+ kg, P17 says gained 14 kg"
+  ],
+  "questions_for_shweta": [
+    "Which approaches did you try before it worked? One concrete example would make the 'tried almost everything' line stronger.",
+    "What was the turning point that made you look at your own physiology?",
+    "P14 says you lost 20+ kg and P17 says you gained 14 kg after your second baby: which number should future posts use?"
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-02T17:09:34+05:30",
+    "version": "3.1.0",
+    "changes_summary": "repeated 'They weren't built' openings merged; staged run-up before the quote shortened; 'what was really going on' saying cut"
+  },
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-02T17:09:34+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-02T17:05:32+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-02T17:09:34+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-02T17:09:54+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-07-mon.png"
+    }
+  ]
+}
