@@ -62,13 +62,13 @@
     ],
     "checked_at": "2026-12-02T17:09:34+05:30"
   },
-  "approval_status": "pending",
+  "approval_status": "approved",
   "approval": {
     "requested_at": "2026-12-02T17:28:30+05:30",
     "reminder_sent_at": null,
-    "decided_at": null,
-    "decided_by": null,
-    "channel": null,
+    "decided_at": "2026-12-02T21:03:13+05:30",
+    "decided_by": "trainwithshweta@gmail.com (email reply)",
+    "channel": "email",
     "note": null,
     "message_id": "1a2369ebf7388e2e"
   },
@@ -115,6 +115,11 @@
       "at": "2026-12-02T17:28:30+05:30",
       "event": "approval-requested",
       "message_id": "1a2369ebf7388e2e"
+    },
+    {
+      "at": "2026-12-02T21:03:13+05:30",
+      "event": "decision_approve",
+      "by": "trainwithshweta@gmail.com (email reply)"
     }
   ],
   "image_public_url": "https://media.zernio.com/temp/1796212652157_93f121dfff16e748_2026-12-04-fri.png",
