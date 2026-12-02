@@ -69,8 +69,11 @@ explainers reach least but engage well; clinicians comment with safety caveats, 
 wide reach and high engagement rate rarely coincide. Full list in `insights/LEARNINGS.md`.
 
 ## 4. Scheduled tasks (claude.ai, environment `env_01Wd3Lk9K2pgvCFr4eYwe2Tn` "linkedin-content-engine")
-- `trig_01CE2FT9dZ6dr7SgBEFtUFTv` Evening generation: `CRON_TZ=Asia/Kolkata 34 18 * * 0-4` → `runbooks/generate.md`.
-- `trig_019JwawCvSgiDAm3NHEoSWyU` Morning approval/publish: `CRON_TZ=Asia/Kolkata 0 7-12 * * 1-5` (fires ~:11) → `runbooks/morning.md`.
+**Since 2 Dec 2026: Tuesday only** (Shweta: "nothing should run after Tuesday", to save usage).
+- `trig_01CE2FT9dZ6dr7SgBEFtUFTv` "LinkedIn weekly batch (Tuesday 4 AM)": `CRON_TZ=Asia/Kolkata 0 4 * * 2` (fires ~04:07) → `runbooks/generate.md`. Writes five posts (that week's Tue, Wed, Thu, Fri + next Mon), each emailed for approval.
+- `trig_019JwawCvSgiDAm3NHEoSWyU` "LinkedIn Tuesday approvals (hourly 5 AM–12 PM)": `CRON_TZ=Asia/Kolkata 0 5-12 * * 2` (fires ~:02) → `runbooks/morning.md`. Reads replies; `engine schedule <date>` schedules each approved post in Zernio for 08:00 IST on its day (Tuesday's own post after 08:00 publishes at once); 07:00 one reminder; 12:00 unapproved posts skipped, analytics, weekly summary email.
+- Nothing runs Wednesday to Monday; Zernio publishes the scheduled posts. Next Tuesday's run records what went live (`engine sync-scheduled`).
+- Transition week (2 Dec): Thu 3, Fri 4 and Mon 7 Dec were written on Wed 2 Dec; one-off reply checks in that session at 21:00 Wed and 07:15 on each post's morning.
 - Both have Gmail and Composio connectors, added by Shweta in the UI. Each run attaches the repos it needs with
   `add_repo` (engine, and since 20 Nov also `Linkedin-auto-improve`). If a run can't attach the second repo, add it to
   the scheduled tasks in the claude.ai UI.
@@ -102,6 +105,7 @@ Push only to `main` in both repos: `git push origin HEAD:main` (`--git` in both 
 | 20 Nov | Story bank P17: her 18 Dec 2025 "I turned 40" transformation (Shweta OK'd reuse); open: 14 kg vs 20+ kg, medication framing |
 | 20 Nov | 7 more posts (Nov–Dec 2025) incl. the 18 Dec 2025 breakout; score ignores 1–2-word (CTA keyword) comments; `knowledge/profile.md` names the 18 Dec post |
 | 20 Nov | 13 more posts (Dec 2025–Jun 2026) imported; "vs expected" replaces score/1k; distribution-driven posts excluded |
+| 2 Dec | Tuesday-only schedule: 04:00 batch of five posts, hourly approvals 05:00–12:00, approved posts scheduled in Zernio (`engine schedule`, `sync-scheduled`, `unschedule`, `batch-slots`, `batch-status`, `expire-batch`) |
 | 20 Nov | 18 earlier posts imported (12 Aug–2 Nov); lessons rewritten from 27 posts: personal/family stories lead, listicles and article posts trail |
 | 20 Nov | Auto-improve ranks by engagement score (research-backed), with reach-outlier, score/1k and confirmed flags |
 | 20 Nov | Leftover branches deleted by Shweta (`claude/hopeful-dirac-*` here, `claude/file-explanation-1kruih` in auto-improve) |

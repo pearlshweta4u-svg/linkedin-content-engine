@@ -83,15 +83,19 @@ Rules for every post:
 ## 6. Approval workflow
 - APPROVAL MODE by default. Auto mode only after the person says so explicitly in chat; record it with a
   confirmation flag.
-- Evening run (Sun–Thu, ~19:00 local; jitter a few minutes earlier to avoid scheduler congestion): generate
-  tomorrow's post, humanize, lint, image, Zernio validation, Drive copy, then email both addresses. Subject
+- Weekly batch (one run, e.g. Tuesday 04:00 local; fewer runs save usage): write that week's Tue–Fri posts plus
+  next Monday's, one at a time (commit after each so a run that stops part-way keeps finished posts): humanize,
+  lint, image, Zernio validation, Drive copy, then email each to both addresses. Subject
   "[LinkedIn] Approve: <Weekday> <date>: <topic>"; body has the full post, image links (Drive + GitHub; don't
   attach large PNGs), sources and questions.
 - Replies: first line APPROVE / APPROVE WITH EDIT (+ full text) / EDIT / SKIP. Accept ONLY replies from the
   two addresses, sent AFTER the latest approval request (a changed post or image needs a fresh "(revised)"
   email). Anything unclear → ask again, never publish.
-- Morning run (Mon–Fri, hourly 07:00–12:00): 07:00 reminder if still pending; from 08:00 validate, then
-  publish if approved; 11:00 last call; at 12:00 the slot expires (skip and email), then fetch analytics.
+- Approvals run (batch day only, hourly until 12:00): read replies; validate and SCHEDULE each approved post in
+  Zernio (scheduledFor + timezone, same fixed idempotency key) for 08:00 on its own day; one short 07:00
+  reminder; 11:00 last call; at 12:00 unapproved posts are skipped, analytics fetched, weekly summary emailed.
+  Nothing runs on other days: Zernio publishes; the next batch day records what went live (get post by id).
+  Posts written in the same batch must count against each other for story/hook/topic repeats.
 - Never resend an approval email the record says was sent: store the Gmail message id from the send result,
   because Gmail can hide sent messages (often health topics) from the connector. Send the 07:00 reminder as a
   short NEW email with no post text, so a reply to it is always readable.
