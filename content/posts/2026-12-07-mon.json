@@ -102,8 +102,29 @@
       "at": "2026-12-02T17:27:25+05:30",
       "event": "copied_to_drive",
       "file_id": "1g3r5VFvpT6jdoLNj3Y4Al4_nRd-eSu1x"
+    },
+    {
+      "at": "2026-12-02T17:27:39+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
-  "image_public_url": "https://media.zernio.com/temp/1796211626835_23acb8c2656fd278_2026-12-07-mon.png",
-  "drive_file_id": "1g3r5VFvpT6jdoLNj3Y4Al4_nRd-eSu1x"
+  "image_public_url": "https://media.zernio.com/temp/1796212656705_775a5244f2dc625b_2026-12-07-mon.png",
+  "drive_file_id": "1g3r5VFvpT6jdoLNj3Y4Al4_nRd-eSu1x",
+  "zernio_validation": {
+    "valid": true,
+    "post_errors": [],
+    "post_warnings": [],
+    "media": {
+      "valid": true,
+      "format": "png",
+      "width": 2160,
+      "height": 2700,
+      "size": 4026919,
+      "code": null
+    },
+    "checked_at": "2026-12-02T17:27:39+05:30",
+    "text_sha": "20826f8e180ff114",
+    "image_path": "content/images/2026-12-07-mon.png"
+  }
 }
