@@ -99,6 +99,12 @@
       "at": "2026-12-02T17:10:09+05:30",
       "event": "image_rendered",
       "path": "content/images/2026-12-03-thu.png"
+    },
+    {
+      "at": "2026-12-02T17:10:21+05:30",
+      "event": "image_public_url",
+      "url": "https://media.zernio.com/temp/1796211620858_7bffc0947fd32ddc_2026-12-03-thu.png"
     }
-  ]
+  ],
+  "image_public_url": "https://media.zernio.com/temp/1796211620858_7bffc0947fd32ddc_2026-12-03-thu.png"
 }
