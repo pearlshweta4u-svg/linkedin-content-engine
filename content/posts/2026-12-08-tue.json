@@ -1,0 +1,130 @@
+{
+  "post_id": "2026-12-08-tue",
+  "date": "2026-12-08",
+  "scheduled_for": "2026-12-08T08:00:00+05:30",
+  "weekday": "Tuesday",
+  "category": "client_story",
+  "pillar": "mental_emotional",
+  "topic": "Fear of thyroid medication: she saw an endocrinologist first and agreed a supervised plan",
+  "angle": "Case C03 (HD): a client who strongly resisted thyroid medication. Instead of avoiding the doctor, she agreed to see an endocrinologist and asked for a supervised lifestyle window (gut, sleep, protein). Gut 9/10 and sleep 8/10 in ~6 weeks; TSH 7.03 -> 6.10 -> 4.5; her endo decided no medication for now and to retest. Framed explicitly as a doctor-led decision, never as 'avoid medication'.",
+  "format": "client story (STAR)",
+  "story_ids": [
+    "C03"
+  ],
+  "story_structure": {
+    "situation": "Woman with TSH around 7, poor sleep and gut, who strongly resisted thyroid medication.",
+    "task": "Respect her fear of medication without letting it turn into avoiding the doctor.",
+    "action": "She agreed to see an endocrinologist and asked for a supervised trial window; we worked on gut, sleep and protein.",
+    "result": "In about 6 weeks gut 9/10 and sleep 8/10 (self-rated); TSH 7.03 -> 6.10 -> 4.5; her endocrinologist decided no medication for now and to retest. Doctor-led decision.",
+    "lesson": "Fear of medication is real; say it to your doctor and agree a plan with a retest date, rather than avoiding the doctor."
+  },
+  "hook": "She didn't want thyroid tablets. So the first thing we agreed on was a visit to an endocrinologist.",
+  "hook_style": "curiosity_gap",
+  "draft": "She didn't want thyroid tablets. So the first thing we agreed on was a visit to an endocrinologist.\n\nHer TSH, the main thyroid blood test, was around 7. That's above the usual range. Her sleep was poor and so was her gut. And she was very firm: no medication.\n\nI hear this fear all the time. Women worry about being on a tablet for life. I take that fear seriously. But I don't let it turn into avoiding the doctor.\n\nSo we made a deal. She would see an endocrinologist. She asked for a short, supervised window to work on lifestyle first. We focused on gut, sleep and protein.\n\nIn about six weeks she rated her gut and sleep close to the top of the scale. Her TSH came down across the retests, to 4.5. Her endocrinologist looked at the results and decided: no medication for now, and retest later.\n\nTo be clear, this was her doctor's decision, based on her numbers. Many women in her place do need the tablet, and I support that fully.\n\nIf thyroid medicine scares you, tell your doctor. Ask what would need to happen to wait, and when you'd retest. A plan you both agreed on beats a fear you carry alone.\n\nWhat worries you most about starting a thyroid tablet?\n\n#ThyroidHealth #WomensHealth",
+  "final": "She didn't want thyroid tablets. So the first thing we agreed on was a visit to an endocrinologist.\n\nWhen she came to me, her TSH (the main thyroid blood test) was around 7, above the usual range. Her sleep was poor and so was her digestion. On medication she was firm: she didn't want to start.\n\nI hear this fear often. Women worry about taking a tablet for the rest of their lives. I take that seriously, and I still won't let it become a reason to stay away from the doctor.\n\nShe agreed to see an endocrinologist, and asked for a short, supervised window to work on her daily habits first. We worked on her gut and her sleep, and got more protein onto her plate.\n\nWithin about six weeks she was scoring her gut and her sleep near the top of the scale. Over her retests, her TSH came down to 4.5. Her endocrinologist looked at those results and decided on no medication for now, with another test later.\n\nThat was her doctor's call, made on her numbers. Plenty of women in her place do need the tablet, and when that's the advice, I back it fully.\n\nIf starting thyroid medicine scares you, say so to your doctor. Ask what would make it reasonable to wait, and when you'd test again. Then the plan is one you've both agreed to, with a date to check it.\n\nWhat worries you most about starting a thyroid tablet?\n\n#ThyroidHealth #WomensHealth",
+  "hashtags": [
+    "#ThyroidHealth",
+    "#WomensHealth"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-9.jpg",
+    "eyebrow": "Client story",
+    "title": "Scared of thyroid tablets?",
+    "subtitle": "Where we started instead",
+    "photo_right": -380,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta seated on a stone bench in a garden, hands resting on her knee, looking at the camera. Text: Client story. Scared of thyroid tablets? Where we started instead."
+  },
+  "image_path": "content/images/2026-12-08-tue.png",
+  "image_alt": "Shweta Mehta seated on a stone bench in a garden, hands resting on her knee, looking at the camera. Text: Client story. Scared of thyroid tablets? Where we started instead.",
+  "sources": [],
+  "claims_checked": [
+    {
+      "claim": "Client strongly resisted thyroid medication; TSH ~7; poor sleep and gut",
+      "status": "case C03 (HD) [ME], verbatim"
+    },
+    {
+      "claim": "Agreed to see an endocrinologist; asked for a supervised trial window; gut, sleep, protein",
+      "status": "case C03, verbatim"
+    },
+    {
+      "claim": "Gut and sleep near the top of the scale in about six weeks",
+      "status": "case C03: gut 9/10, sleep 8/10 in about 6 weeks (self-rated)"
+    },
+    {
+      "claim": "TSH came down to 4.5 over retests",
+      "status": "case C03: 7.03 -> 6.10 -> 4.5"
+    },
+    {
+      "claim": "Endocrinologist decided no medication for now and to retest",
+      "status": "case C03, verbatim; caveat 'doctor-led decision' stated in the post"
+    },
+    {
+      "claim": "'Above the usual range' for TSH ~7",
+      "status": "common lab reference ranges top out around 4-4.5 mIU/L; phrased loosely as 'usual range'"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"The client most scared of thyroid tablets was the one I sent to a specialist first.\" (b) \"Her TSH was around 7 and she wanted nothing to do with medication.\"",
+    "Case C03 (HD): ok to use with no identifiers (no age, city or job)? I left out her prolactin result (30.1 to 7.72) to keep it plain. Want it in?",
+    "Rule 6 check: the post says twice it was her doctor's decision and that many women do need the tablet. Happy with that framing?",
+    "Fathom: I couldn't match a recent call to this client with certainty, so only case-bank facts are used.",
+    "Auto-improve skipped: the Linkedin-auto-improve repo can't be attached in this session (no add_repo tool)."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-08T04:25:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed the 'To be clear' defensive opener, the 'But I don't let it...' staged contrast and the aphoristic closer ('A plan you both agreed on beats a fear you carry alone'); broke up the run of 'She...' openings and the gut/sleep/protein triad. No facts added."
+  },
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-08T04:10:16+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-08T04:09:13+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-08T04:10:16+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-08T04:10:28+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-08-tue.png"
+    },
+    {
+      "at": "2026-12-08T04:10:34+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-08-tue.png"
+    }
+  ],
+  "learning": {
+    "references": [],
+    "reused": "Auto-improve skipped (repo not attachable this session). Used the STAR beats and a curiosity_gap hook to rotate away from recent 'statement' openers.",
+    "improved": "Hook opens on the twist (a medication-fearful client sent to a specialist first); kept to 2 numbers and 1 medical term."
+  }
+}
