@@ -129,11 +129,17 @@
       "at": "2026-12-08T04:22:22+05:30",
       "event": "image_rendered",
       "path": "content/images/2026-12-14-mon.png"
+    },
+    {
+      "at": "2026-12-08T04:22:28+05:30",
+      "event": "image_public_url",
+      "url": "https://media.zernio.com/temp/1796683947373_cec2379e5e03338f_2026-12-14-mon.png"
     }
   ],
   "learning": {
     "references": [],
     "reused": "Auto-improve skipped (repo not attachable this session). Surprising_number hook to rotate away from the story_drop_in and contrarian openers used this week; story arc beats from the voice guide.",
     "improved": "Used a founder story to land a coaching point, and ended on a question readers can answer from their own kitchen."
-  }
+  },
+  "image_public_url": "https://media.zernio.com/temp/1796683947373_cec2379e5e03338f_2026-12-14-mon.png"
 }
