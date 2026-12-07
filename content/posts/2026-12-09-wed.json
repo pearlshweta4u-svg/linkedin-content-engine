@@ -128,6 +128,11 @@
       "at": "2026-12-08T04:13:11+05:30",
       "event": "copied_to_drive",
       "file_id": "11ZnzacnZOGyJQ6S_Qum4Ha56CsYc2IYO"
+    },
+    {
+      "at": "2026-12-08T04:13:15+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -135,6 +140,22 @@
     "reused": "Auto-improve skipped (repo not attachable this session). Contrarian hook to rotate away from recent statement/question openers; 'explainer + client example' format.",
     "improved": "One mechanism explained properly (T4 to T3 and iron) instead of the full six-cofactor list; evidence strength stated honestly."
   },
-  "image_public_url": "https://media.zernio.com/temp/1796683380041_16cdf4495e17d1ad_2026-12-09-wed.png",
-  "drive_file_id": "11ZnzacnZOGyJQ6S_Qum4Ha56CsYc2IYO"
+  "image_public_url": "https://media.zernio.com/temp/1796683393967_39e5498f16b90d79_2026-12-09-wed.png",
+  "drive_file_id": "11ZnzacnZOGyJQ6S_Qum4Ha56CsYc2IYO",
+  "zernio_validation": {
+    "valid": true,
+    "post_errors": [],
+    "post_warnings": [],
+    "media": {
+      "valid": true,
+      "format": "png",
+      "width": 2160,
+      "height": 2700,
+      "size": 5016390,
+      "code": null
+    },
+    "checked_at": "2026-12-08T04:13:15+05:30",
+    "text_sha": "26b9e50eb8d5bc3e",
+    "image_path": "content/images/2026-12-09-wed.png"
+  }
 }
