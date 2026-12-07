@@ -137,11 +137,17 @@
       "at": "2026-12-08T04:17:04+05:30",
       "event": "image_rendered",
       "path": "content/images/2026-12-10-thu.png"
+    },
+    {
+      "at": "2026-12-08T04:17:16+05:30",
+      "event": "image_public_url",
+      "url": "https://media.zernio.com/temp/1796683635442_148bc063b8e2e79e_2026-12-10-thu.png"
     }
   ],
   "learning": {
     "references": [],
     "reused": "Auto-improve skipped (repo not attachable this session). Story_drop_in opener, then a numbered 'ask your doctor' list, which is the save-worthy shape that gets saved.",
     "improved": "Opened on the client's own problem rather than the research, and stated the association limit in plain words with no numbers or study names."
-  }
+  },
+  "image_public_url": "https://media.zernio.com/temp/1796683635442_148bc063b8e2e79e_2026-12-10-thu.png"
 }
