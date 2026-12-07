@@ -15,7 +15,7 @@
   "hook": "Your thyroid tablet isn't the hormone your cells actually use. Your body has to finish the job.",
   "hook_style": "contrarian",
   "draft": "Your thyroid tablet isn't the hormone your cells actually use. Your body has to finish the job.\n\nMost thyroid tablets give you T4, which is mostly a storage form. Your body converts it into T3, the active form. That conversion depends on enzymes, and enzymes need raw materials.\n\nIron is one of them. A 2023 review of research on iron and thyroid function says iron is essential for making thyroid hormone. Animal studies show low iron can slow the T4 to T3 step. Human studies are less consistent, so I treat this as a strong reason to check iron, not a promise.\n\nOne of my clients shows what this looks like over time. She had low iron, a thyroid condition and perimenopause all at once. We worked on her iron and the other nutrients her thyroid relies on for more than 24 weeks. Her ferritin went from 14.4 to 49. Her free T3, the active hormone, went up by about a fifth.\n\nIt was slow. But slow is still progress.\n\nIf you're on thyroid medicine and still tired, ask your doctor whether your iron stores (ferritin) have been checked. If they're low, expect the rebuild to take months, and retest along the way.\n\nHas anyone ever checked your ferritin alongside your thyroid tests?\n\n#ThyroidHealth #Hashimotos",
-  "final": "Your thyroid tablet isn't the hormone your cells actually use. Your body has to finish the job.\n\nMost thyroid tablets give you T4, which is largely a storage form. Your body converts it into T3, the form your cells respond to. Enzymes do that conversion, and they need raw materials.\n\nIron is one of them. A 2023 review of the research on iron and thyroid function calls iron essential for making thyroid hormone, and animal studies show that low iron can slow the T4 to T3 step. Studies in people are less consistent, so I treat it as a strong reason to check iron, and I don't promise more than that.\n\nA client of mine had low iron, a thyroid condition and perimenopause at the same time. For more than 24 weeks we worked on her iron and the other nutrients her thyroid relies on. Her ferritin (the iron stores test) went from 14.4 to 49, and her free T3, the active hormone, rose by about a fifth. That took months, and both numbers kept moving the right way.\n\nIf you're on thyroid medicine and still tired, ask your doctor whether your ferritin has been checked. If it's low, expect the rebuild to take months, and retest along the way.\n\nHas anyone ever checked your ferritin alongside your thyroid tests?\n\n#ThyroidHealth #Hashimotos",
+  "final": "Your thyroid tablet isn't the hormone your cells actually use. Your body has to finish the job.\n\nMost thyroid tablets give you T4, which is largely a storage form. Your body converts it into T3, the form your cells respond to. Enzymes do that conversion, and they need raw materials.\n\nIron is one of them. A 2023 review of the research on iron and thyroid function calls iron essential for making thyroid hormone, and animal studies show that low iron can slow the T4 to T3 step. Studies in people are less consistent, so I treat it as a strong reason to check iron, and I don't promise more than that.\n\nA client of mine had low iron, a thyroid condition and perimenopause at the same time. For more than 24 weeks we worked on her iron and the other nutrients her thyroid relies on. Her ferritin (the iron stores test) went from 14.4 to 49, and her free T3, the active hormone, rose by about a fifth. It took months to get there.\n\nIf you're on thyroid medicine and still tired, ask your doctor whether your ferritin has been checked. If it's low, expect the rebuild to take months, and retest along the way.\n\nHas anyone ever checked your ferritin alongside your thyroid tests?\n\n#ThyroidHealth #Hashimotos",
   "hashtags": [
     "#ThyroidHealth",
     "#Hashimotos"
@@ -79,7 +79,7 @@
   "quality": {
     "passed": true,
     "issues": [],
-    "checked_at": "2026-12-08T04:12:44+05:30"
+    "checked_at": "2026-12-08T04:13:26+05:30"
   },
   "approval_status": "pending",
   "approval": {
@@ -133,6 +133,11 @@
       "at": "2026-12-08T04:13:15+05:30",
       "event": "zernio_validated",
       "detail": "ok"
+    },
+    {
+      "at": "2026-12-08T04:13:29+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -140,7 +145,7 @@
     "reused": "Auto-improve skipped (repo not attachable this session). Contrarian hook to rotate away from recent statement/question openers; 'explainer + client example' format.",
     "improved": "One mechanism explained properly (T4 to T3 and iron) instead of the full six-cofactor list; evidence strength stated honestly."
   },
-  "image_public_url": "https://media.zernio.com/temp/1796683393967_39e5498f16b90d79_2026-12-09-wed.png",
+  "image_public_url": "https://media.zernio.com/temp/1796683406668_0b70bf102af7fbf1_2026-12-09-wed.png",
   "drive_file_id": "11ZnzacnZOGyJQ6S_Qum4Ha56CsYc2IYO",
   "zernio_validation": {
     "valid": true,
@@ -154,8 +159,8 @@
       "size": 5016390,
       "code": null
     },
-    "checked_at": "2026-12-08T04:13:15+05:30",
-    "text_sha": "26b9e50eb8d5bc3e",
+    "checked_at": "2026-12-08T04:13:29+05:30",
+    "text_sha": "5a75298150973025",
     "image_path": "content/images/2026-12-09-wed.png"
   }
 }
