@@ -1,0 +1,128 @@
+{
+  "post_id": "2026-12-09-wed",
+  "date": "2026-12-09",
+  "scheduled_for": "2026-12-09T08:00:00+05:30",
+  "weekday": "Wednesday",
+  "category": "educational",
+  "pillar": "thyroid_hashimotos",
+  "topic": "Your thyroid tablet is mostly T4: converting it to active T3 needs iron, and rebuilding iron takes months",
+  "angle": "Her core model (T4->T3 conversion environment; iron is the best-supported cofactor) explained through C12 (AM): iron and thyroid cofactors over 24+ weeks, ferritin 14.4 -> 49, free T3 up 19%. Research: Garofalo et al. 2023 systematic review (iron essential for thyroid hormone biosynthesis and TPO activity; animal studies show ID reduces T4->T3 deiodination; human data mixed). Action: ask about ferritin, expect months, retest.",
+  "format": "explainer + client example",
+  "story_ids": [
+    "C12"
+  ],
+  "story_structure": {},
+  "hook": "Your thyroid tablet isn't the hormone your cells actually use. Your body has to finish the job.",
+  "hook_style": "contrarian",
+  "draft": "Your thyroid tablet isn't the hormone your cells actually use. Your body has to finish the job.\n\nMost thyroid tablets give you T4, which is mostly a storage form. Your body converts it into T3, the active form. That conversion depends on enzymes, and enzymes need raw materials.\n\nIron is one of them. A 2023 review of research on iron and thyroid function says iron is essential for making thyroid hormone. Animal studies show low iron can slow the T4 to T3 step. Human studies are less consistent, so I treat this as a strong reason to check iron, not a promise.\n\nOne of my clients shows what this looks like over time. She had low iron, a thyroid condition and perimenopause all at once. We worked on her iron and the other nutrients her thyroid relies on for more than 24 weeks. Her ferritin went from 14.4 to 49. Her free T3, the active hormone, went up by about a fifth.\n\nIt was slow. But slow is still progress.\n\nIf you're on thyroid medicine and still tired, ask your doctor whether your iron stores (ferritin) have been checked. If they're low, expect the rebuild to take months, and retest along the way.\n\nHas anyone ever checked your ferritin alongside your thyroid tests?\n\n#ThyroidHealth #Hashimotos",
+  "final": "Your thyroid tablet isn't the hormone your cells actually use. Your body has to finish the job.\n\nMost thyroid tablets give you T4, which is largely a storage form. Your body converts it into T3, the form your cells respond to. Enzymes do that conversion, and they need raw materials.\n\nIron is one of them. A 2023 review of the research on iron and thyroid function calls iron essential for making thyroid hormone, and animal studies show that low iron can slow the T4 to T3 step. Studies in people are less consistent, so I treat it as a strong reason to check iron, and I don't promise more than that.\n\nA client of mine had low iron, a thyroid condition and perimenopause at the same time. For more than 24 weeks we worked on her iron and the other nutrients her thyroid relies on. Her ferritin (the iron stores test) went from 14.4 to 49, and her free T3, the active hormone, rose by about a fifth. That took months, and both numbers kept moving the right way.\n\nIf you're on thyroid medicine and still tired, ask your doctor whether your ferritin has been checked. If it's low, expect the rebuild to take months, and retest along the way.\n\nHas anyone ever checked your ferritin alongside your thyroid tests?\n\n#ThyroidHealth #Hashimotos",
+  "hashtags": [
+    "#ThyroidHealth",
+    "#Hashimotos"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-23.jpg",
+    "eyebrow": "Thyroid",
+    "title": "On thyroid tablets and still tired?",
+    "subtitle": "The step after the tablet",
+    "photo_right": -450,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta seated outdoors among green plants, smiling at the camera. Text: Thyroid. On thyroid tablets and still tired? The step after the tablet."
+  },
+  "image_path": "content/images/2026-12-09-wed.png",
+  "image_alt": "Shweta Mehta seated outdoors among green plants, smiling at the camera. Text: Thyroid. On thyroid tablets and still tired? The step after the tablet.",
+  "sources": [
+    {
+      "title": "Garofalo V, Condorelli RA, Cannarella R, Aversa A, Calogero AE, La Vignera S. Relationship between Iron Deficiency and Thyroid Function: A Systematic Review and Meta-Analysis. Nutrients 2023;15(22):4790",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10675576/",
+      "publisher": "Nutrients (MDPI), via PMC",
+      "published": "2023-11",
+      "accessed": "2026-12-08",
+      "claim": "'Iron is an essential trace element for the biosynthesis and function of thyroid hormones'; 'Iron is also essential for the activity of thyroid peroxidase'; animal studies: 'ID can interfere with thyroxine deiodinase activity by reducing the conversion of thyroxine (T4) to triiodothyronine (T3)'; conclusion: 'a possible relationship between ID, thyroid function' (human evidence not fully consistent)."
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "Most thyroid tablets give T4, largely a storage/inactive form, converted to active T3",
+      "status": "beliefs-and-methodology.md core model; established physiology (levothyroxine = T4; peripheral deiodination to T3)"
+    },
+    {
+      "claim": "2023 review: iron essential for making thyroid hormone",
+      "status": "verified, PMC10675576"
+    },
+    {
+      "claim": "Animal studies: low iron can slow T4 to T3",
+      "status": "verified, PMC10675576 (attributed to animal studies)"
+    },
+    {
+      "claim": "Human studies less consistent",
+      "status": "PMC10675576 conclusion says 'possible relationship'; beliefs file: iron 'well supported' mechanistically, honest hedge kept"
+    },
+    {
+      "claim": "Client: low iron + thyroid + perimenopause; 24+ weeks of iron and thyroid cofactors; ferritin 14.4 -> 49; free T3 up ~a fifth (19%)",
+      "status": "case C12 (AM) [ME]; injuries omitted; single case, no causation claimed beyond 'both numbers moved'"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"It took her more than 24 weeks to rebuild her iron. Her active thyroid hormone rose along the way.\" (b) \"Most women on thyroid tablets don't know the tablet isn't the active hormone.\"",
+    "Case C12 (AM): ok to use with 'thyroid condition' and 'perimenopause' as the only identifiers? I left out her injuries. Was her thyroid condition Hashimoto's, and was she on medication? I kept it general because the case bank doesn't say.",
+    "Friday's post (heavy periods and iron) also mentions ferritin. If two iron-related posts in one week feel like too much, reply EDIT and I'll swap one.",
+    "Auto-improve skipped: the Linkedin-auto-improve repo can't be attached in this session (no add_repo tool)."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-08T04:40:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Cut the one-line closer ('It was slow. But slow is still progress.') and folded it into a factual sentence; removed the staged 'One of my clients shows what this looks like' run-up; softened the 'not a promise' contrast; varied sentence length. No facts added."
+  },
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-08T04:12:44+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-08T04:12:41+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-08T04:12:44+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-08T04:12:45+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-09-wed.png"
+    },
+    {
+      "at": "2026-12-08T04:12:53+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-09-wed.png"
+    }
+  ],
+  "learning": {
+    "references": [],
+    "reused": "Auto-improve skipped (repo not attachable this session). Contrarian hook to rotate away from recent statement/question openers; 'explainer + client example' format.",
+    "improved": "One mechanism explained properly (T4 to T3 and iron) instead of the full six-cofactor list; evidence strength stated honestly."
+  }
+}
