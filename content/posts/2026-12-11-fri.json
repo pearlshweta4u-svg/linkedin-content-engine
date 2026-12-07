@@ -1,0 +1,152 @@
+{
+  "post_id": "2026-12-11-fri",
+  "date": "2026-12-11",
+  "scheduled_for": "2026-12-11T08:00:00+05:30",
+  "weekday": "Friday",
+  "category": "health_wellness",
+  "pillar": "iron_b12_vitd",
+  "topic": "Heavy periods are the biggest driver of low iron, and a normal haemoglobin doesn't rule it out",
+  "angle": "Friday health post: menstrual loss as the main contributor to iron deficiency in women; heavy menstrual bleeding under-reported and under-diagnosed; a normal CBC does not exclude non-anaemic iron deficiency (ferritin shows stores); diet alone cannot correct an existing deficiency; heavy bleeding has causes that need a doctor's work-up. Anchored in C13 (woman with ferritin 4.7 who needed iron infusions, exhausted). No numbers, links or study names in the post; no dosing; treatment left to her doctor.",
+  "format": "explainer + what to ask",
+  "story_ids": [
+    "C13"
+  ],
+  "story_structure": {},
+  "hook": "One of my clients was so low on iron that she needed infusions. She had been exhausted for a long time before anyone looked.",
+  "hook_style": "story_drop_in",
+  "draft": "One of my clients was so low on iron that she needed infusions. She had been exhausted for a long time before anyone looked.\n\nWhen iron is that low, the question I ask early is where it's going out. For women who still have periods, the answer is often the period itself. Heavy menstrual bleeding is the biggest contributor to low iron in women, and it is well established in the medical literature. It's also under-recognised, partly because many women assume their own bleeding is normal, and partly because nobody asks.\n\nSo here's what counts as heavy. Soaking through a pad or tampon in an hour or two. Needing double protection. Passing large clots. Bleeding that lasts more than a week. Periods that make you plan your work, your travel or your clothes around them.\n\nHere's the part that catches women out: a normal haemoglobin doesn't rule out low iron. Your body can run its stores almost empty while the routine blood count still reads normal. That's why ferritin, the test for iron stores, matters. Low stores without anaemia can still leave you tired, foggy and unable to do what you used to.\n\nFood alone usually can't refill stores that are already low. That part is your doctor's call, so please don't start iron on your own.\n\nAnd heavy bleeding has its own causes worth checking, including fibroids, polyps, bleeding disorders, and thyroid or ovulation problems. Treating the iron without asking why it keeps dropping leaves you back in the same place next year.\n\nIf your periods are heavy, say it out loud at your next appointment. Ask whether ferritin should be tested alongside the usual blood count.\n\n#WomensHealth #IronDeficiency",
+  "final": "One of my clients was so low on iron that she needed infusions. She had been exhausted for a long time before anyone looked.\n\nWhen iron is that low, the question I ask early is where it's going out. For women who still have periods, the answer is often the period itself. Heavy menstrual bleeding is the biggest contributor to low iron in women, and that's well established. It also goes unrecognised, partly because many women assume their own bleeding is normal, and partly because nobody asks.\n\nWhat counts as heavy: soaking through a pad or tampon in an hour or two, needing double protection, passing large clots, bleeding that lasts more than a week, or periods you have to plan your work, your travel and your clothes around.\n\nThe part that catches women out is that a normal haemoglobin doesn't rule out low iron. Your body can run its stores almost empty while the routine blood count still reads normal. Ferritin is the test that shows those stores, and low stores on their own can leave you tired, foggy and unable to do what you used to.\n\nFood alone usually won't refill stores that are already low. What to do about it is your doctor's call, so please don't start iron by yourself.\n\nHeavy bleeding also has causes worth checking, among them fibroids, polyps, bleeding disorders and thyroid or ovulation problems. Treat the iron without asking why it keeps dropping, and you're back in the same place next year.\n\nIf your periods are heavy, say so out loud at your next appointment. Ask whether ferritin should be tested alongside the usual blood count.\n\n#WomensHealth #IronDeficiency",
+  "hashtags": [
+    "#WomensHealth",
+    "#IronDeficiency"
+  ],
+  "image_spec": {
+    "template": "scene",
+    "photo": "content/photos/scenes/river-leaning-tree-dusk.jpg",
+    "focus": "50% center",
+    "text_position": "bottom",
+    "eyebrow": "Iron",
+    "title": "Normal blood count, empty stores?",
+    "subtitle": "The question nobody asks about periods",
+    "alt": "A bent tree leaning low over still water at dusk. Text: Iron. Normal blood count, empty stores? The question nobody asks about periods."
+  },
+  "image_path": "content/images/2026-12-11-fri.png",
+  "image_alt": "A bent tree leaning low over still water at dusk. Text: Iron. Normal blood count, empty stores? The question nobody asks about periods.",
+  "sources": [
+    {
+      "title": "Sholzberg M, Hillis C, Crowther M, Selby R. Diagnosis and management of iron deficiency in females. CMAJ 2025;197(24):E680-E687",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12237530/",
+      "publisher": "CMAJ (Canadian Medical Association Journal), via PMC",
+      "published": "2025-07-02",
+      "accessed": "2026-12-08",
+      "claim": "'Menstrual bleeding contributes overwhelmingly to iron deficiency'; 'Among females, 18%-50% meet criteria for heavy menstrual bleeding, but it is underdiagnosed and undertreated'; 'The CBC is typically normal in the case of NAID' (non-anaemic iron deficiency); iron deficiency 'typically diagnosed when serum ferritin levels are below 30 ug/L in adults'; 'Dietary modifications alone do not provide adequate amounts of elemental iron to treat iron deficiency'; 'Iron deficiency without resulting anemia, or NAID, is associated with fatigue'."
+    },
+    {
+      "title": "James AH. Heavy menstrual bleeding: work-up and management. Hematology Am Soc Hematol Educ Program 2016;2016(1):236-242",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6142441/",
+      "publisher": "American Society of Hematology Education Program, via PMC",
+      "published": "2016-12-02",
+      "accessed": "2026-12-08",
+      "claim": "Signs of heavy bleeding: 'flooding' = 'a change of pad or tampon more frequently than hourly'; 'clots of >=1 inch diameter'; 'Duration of menses >=7 days and flooding or impairment of daily activities with most periods'; 'Initial laboratory studies should include a complete blood count (CBC) and ferritin'; causes include uterine abnormality (polyps, leiomyoma/fibroids), coagulation abnormality, and endocrine causes (thyroid disease, PCOS)."
+    },
+    {
+      "title": "Akpan IJ, et al. Iron deficiency anemia in patients with heavy menstrual bleeding: the patients' perspective from diagnosis to treatment. Womens Health (Lond) 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11869313/",
+      "publisher": "Women's Health (SAGE), via PMC",
+      "published": "2025",
+      "accessed": "2026-12-08",
+      "claim": "'ID without anemia is also common in HMB and is associated with nonspecific symptoms, such as weakness, fatigue, restless leg syndrome, and decreased concentration'; 'Many women with HMB assume their bleeding patterns are normal'. (Reported by the research subagent from PMC; supports the same points as the CMAJ review.)"
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "Heavy menstrual bleeding is the biggest contributor to low iron in women; well established",
+      "status": "verified verbatim, CMAJ 2025 (PMC12237530): 'Menstrual bleeding contributes overwhelmingly to iron deficiency'"
+    },
+    {
+      "claim": "Under-recognised; women assume their bleeding is normal; nobody asks",
+      "status": "verified: CMAJ 'underdiagnosed and undertreated'; Womens Health 2025 'many women with HMB assume their bleeding patterns are normal'"
+    },
+    {
+      "claim": "Signs of heavy bleeding (pad/tampon in an hour or two, double protection, large clots, more than a week, disrupts daily life)",
+      "status": "verified, ASH 2016 (PMC6142441); clot size given in words ('large') because Friday posts carry no figures"
+    },
+    {
+      "claim": "A normal haemoglobin/blood count doesn't rule out low iron; ferritin shows stores",
+      "status": "verified verbatim, CMAJ 2025: 'The CBC is typically normal in the case of NAID'; ASH 2016: initial labs should include CBC and ferritin"
+    },
+    {
+      "claim": "Low stores without anaemia can cause tiredness and poor concentration",
+      "status": "verified, CMAJ 2025 (NAID associated with fatigue) and Womens Health 2025 (weakness, fatigue, restless legs, decreased concentration)"
+    },
+    {
+      "claim": "Food alone usually won't refill low stores",
+      "status": "verified verbatim, CMAJ 2025: 'Dietary modifications alone do not provide adequate amounts of elemental iron to treat iron deficiency'"
+    },
+    {
+      "claim": "Causes of heavy bleeding worth checking: fibroids, polyps, bleeding disorders, thyroid or ovulation problems",
+      "status": "verified, ASH 2016 (leiomyoma/fibroids, polyps, coagulation abnormality, endocrine: thyroid disease, PCOS)"
+    },
+    {
+      "claim": "Client so low on iron that she needed infusions, exhausted",
+      "status": "case C13 (EM) [ME]: ferritin 4.7, needed iron infusions, Hashimoto's, exhausted. No outcome claimed (the case has none). Her periods are NOT mentioned in the case bank, and the post does not say hers were heavy."
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"Most women never get asked the one question that explains their low iron.\" (b) \"Your blood count can read normal while your iron stores are nearly empty.\"",
+    "Case C13 (EM) is used only for the opening fact (iron so low she needed infusions, exhausted). The post deliberately does NOT say her periods were heavy, because the case bank doesn't record that. Is the mention still ok?",
+    "Wednesday's post also talks about ferritin (thyroid angle). If two ferritin posts in one week is too much, reply EDIT on either and I'll swap.",
+    "No dosing, no brands, and treatment is left to her doctor. Worth checking that the 'don't start iron by yourself' line sounds like you.",
+    "Auto-improve skipped: the Linkedin-auto-improve repo can't be attached in this session (no add_repo tool)."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-08T05:10:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed 'So here's what counts' and 'Here's the part that catches women out' staging, cut the 'That's why...' signpost, turned the symptom list into one flowing sentence instead of a run of fragments, and varied sentence length. No facts added."
+  },
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-08T04:19:29+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-08T04:18:00+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-08T04:19:29+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-08T04:19:48+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-11-fri.png"
+    }
+  ],
+  "learning": {
+    "references": [],
+    "reused": "Auto-improve skipped (repo not attachable this session). Story_drop_in opener on a client's extreme number, then plain explanation, which is her best-performing shape.",
+    "improved": "Gave the reader a concrete way to judge their own bleeding instead of abstract advice, and kept every figure out of the post."
+  }
+}
