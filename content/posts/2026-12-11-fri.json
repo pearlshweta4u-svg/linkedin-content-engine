@@ -142,11 +142,17 @@
       "at": "2026-12-08T04:19:48+05:30",
       "event": "image_rendered",
       "path": "content/images/2026-12-11-fri.png"
+    },
+    {
+      "at": "2026-12-08T04:19:58+05:30",
+      "event": "image_public_url",
+      "url": "https://media.zernio.com/temp/1796683797682_522bb37c9b3cd488_2026-12-11-fri.png"
     }
   ],
   "learning": {
     "references": [],
     "reused": "Auto-improve skipped (repo not attachable this session). Story_drop_in opener on a client's extreme number, then plain explanation, which is her best-performing shape.",
     "improved": "Gave the reader a concrete way to judge their own bleeding instead of abstract advice, and kept every figure out of the post."
-  }
+  },
+  "image_public_url": "https://media.zernio.com/temp/1796683797682_522bb37c9b3cd488_2026-12-11-fri.png"
 }
