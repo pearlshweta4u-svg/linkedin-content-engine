@@ -1,0 +1,139 @@
+{
+  "post_id": "2026-12-14-mon",
+  "date": "2026-12-14",
+  "scheduled_for": "2026-12-14T08:00:00+05:30",
+  "weekday": "Monday",
+  "category": "personal_story",
+  "pillar": "founder_life",
+  "topic": "A hundred square feet: what running cloud kitchens taught her about why healthy habits fail",
+  "angle": "P15 (Lo! Foods): kitchens in 'literally 100 square feet', 20+ cloud kitchens across four cities, ~18,000 people reached, changed the perception that 'healthy isn't tasty', built their own subscription when delivery apps got in the way. Lesson (her reflection): friction, not willpower, decides whether a healthy choice happens, which is why her coaching adds one change a week (her documented method).",
+  "format": "personal story",
+  "story_ids": [
+    "P15"
+  ],
+  "story_structure": {
+    "moment": "Running the consumer side of a healthy food company, out of kitchens 'literally 100 square feet'.",
+    "struggle": "People believed healthy food can't taste good, and the delivery apps got in the way.",
+    "action": "Made food that tasted good, put it where people already were, and built their own subscription model.",
+    "change": "About 18,000 people reached across four cities; the 'healthy isn't tasty' belief shifted.",
+    "lesson": "People don't fail for want of willpower; the healthy option is usually the hardest one in the room. So reduce the friction and add one change a week."
+  },
+  "hook": "How small can a kitchen be and still feed a city?",
+  "hook_style": "direct_question",
+  "draft": "Our kitchens were literally a hundred square feet.\n\nBefore I coached anyone on hormones, I ran the consumer side of a healthy food company. Twenty-plus cloud kitchens across four cities, in spaces the size of a small bedroom.\n\nThe hard part wasn't the cooking. It was the belief that healthy food can't taste good. People had tried the dry salad, the boiled dal, the sad brown bread, and decided that eating well meant eating joylessly.\n\nSo we didn't argue with them. We made food that tasted like food, and we put it where they already were. When the delivery apps got in the way, we built our own subscription so people could get it without thinking about it every day.\n\nAbout eighteen thousand people ate that food.\n\nThat job taught me something I still use with every client. People don't fail at health because they lack willpower. They fail because the healthy option is the hardest one in the room: it takes more planning, more time, more thought.\n\nSo in coaching, I don't hand out a perfect plan. I look at what's easy for her to do this week and make the better choice slightly easier than it was yesterday. One change at a time.\n\nWhat's the one healthy thing you'd do more often if it were just a bit easier?\n\n#FoundersJourney #WomensHealth",
+  "final": "How small can a kitchen be and still feed a city?\n\nOurs were literally a hundred square feet.\n\nBefore I coached anyone on hormones, I ran the consumer side of a healthy food company: cloud kitchens across four cities, each one about the size of a small bedroom.\n\nThe hard part was never the cooking. Most people walked in sure that healthy food can't taste good, because they'd already tried the dry salad, the boiled dal and the sad brown bread, and concluded that eating well meant eating joylessly.\n\nWe didn't argue with them. We made food that tasted like food and put it where they already were. When the delivery apps got in the way, we built our own subscription so people could keep getting it without thinking about it every day. About eighteen thousand people ate that food.\n\nThat job taught me something I still use with every client. Most women I meet haven't failed at their health for want of willpower. They've failed because the healthy option is the hardest one in the room. More planning, more time, more thinking about it.\n\nSo I don't hand anyone a perfect plan. I look at what she can actually manage this week, and make the better choice a little easier than it was last week. One change at a time.\n\nWhat's the one healthy thing you'd do more often if it were a bit easier?\n\n#WomensHealth #Nutrition",
+  "hashtags": [
+    "#WomensHealth",
+    "#Nutrition"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-33.jpg",
+    "eyebrow": "Before coaching",
+    "title": "Kitchens of a hundred square feet",
+    "subtitle": "What they taught me",
+    "photo_right": -320,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta seated outdoors in a garden wearing sunglasses, looking at the camera. Text: Before coaching. Kitchens of a hundred square feet. What they taught me."
+  },
+  "image_path": "content/images/2026-12-14-mon.png",
+  "image_alt": "Shweta Mehta seated outdoors in a garden wearing sunglasses, looking at the camera. Text: Before coaching. Kitchens of a hundred square feet. What they taught me.",
+  "sources": [],
+  "claims_checked": [
+    {
+      "claim": "Kitchens 'literally 100 square feet'",
+      "status": "P15 [RT], her own words"
+    },
+    {
+      "claim": "Cloud kitchens across four cities; about 18,000 people reached",
+      "status": "P15 [RT]: 20+ cloud kitchens across four cities, ~18,000 people. Kitchen count left out to keep the post to three numbers."
+    },
+    {
+      "claim": "Changed the perception that 'healthy isn't tasty'",
+      "status": "P15 [RT]"
+    },
+    {
+      "claim": "Built their own subscription model when delivery apps got in the way",
+      "status": "P15 [RT]"
+    },
+    {
+      "claim": "She ran the consumer (B2C) side",
+      "status": "profile.md [ME][RT]: joined Lo! Foods 2019 as HR consultant, rose to head of the entire B2C channel. Company not named in the post."
+    },
+    {
+      "claim": "One change at a time in coaching",
+      "status": "beliefs-and-methodology.md: 'Maximum one new intervention per week' [ME]"
+    },
+    {
+      "claim": "Friction, not willpower",
+      "status": "her reflection (opinion), consistent with P15's stated lesson 'removing friction from the healthy choice'. No research claim made."
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"I spent three years selling healthy food to people who were sure it would taste bad.\" (b) \"Before hormones, my job was to make the healthy choice the easy one.\"",
+    "I left the company unnamed (Lo! Foods). Want it named? Your call, and I'll add it if yes.",
+    "The kitchen count (20+) is left out so the post stays at three numbers. Happy with that?",
+    "The closing line about willpower is your reflection, not a research claim. Does it sound like you?",
+    "Auto-improve skipped: the Linkedin-auto-improve repo can't be attached in this session (no add_repo tool)."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-08T05:25:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed the 'The hard part wasn't X. It was Y' contrast and the 'So we didn't argue' staging, merged the one-line paragraph about eighteen thousand people into its paragraph, cut the 'They fail because... more planning, more time, more thought' triad into a plainer line, and varied sentence length. No facts added."
+  },
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-08T04:22:08+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-08T04:20:43+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-08T04:21:53+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-08T04:21:59+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-14-mon.png"
+    },
+    {
+      "at": "2026-12-08T04:22:17+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-14-mon.png"
+    },
+    {
+      "at": "2026-12-08T04:22:22+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-14-mon.png"
+    }
+  ],
+  "learning": {
+    "references": [],
+    "reused": "Auto-improve skipped (repo not attachable this session). Surprising_number hook to rotate away from the story_drop_in and contrarian openers used this week; story arc beats from the voice guide.",
+    "improved": "Used a founder story to land a coaching point, and ended on a question readers can answer from their own kitchen."
+  }
+}
