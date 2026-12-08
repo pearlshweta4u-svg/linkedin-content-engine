@@ -98,14 +98,20 @@
     "message_id": "1a252b5e7528f58d",
     "reminder_message_id": "1a2535095f8e8875"
   },
-  "publish_status": "not_ready",
+  "publish_status": "scheduling",
   "linkedin": {
     "urn": null,
     "url": null,
     "image_urn": null
   },
   "published_at": null,
-  "attempts": [],
+  "attempts": [
+    {
+      "at": "2026-12-08T11:12:40+05:30",
+      "outcome": null,
+      "kind": "schedule"
+    }
+  ],
   "errors": [],
   "analytics": {},
   "history": [
@@ -166,6 +172,10 @@
       "at": "2026-12-08T10:12:57+05:30",
       "event": "zernio_validated",
       "detail": "ok"
+    },
+    {
+      "at": "2026-12-08T11:12:41+05:30",
+      "event": "schedule_started"
     }
   ],
   "learning": {
