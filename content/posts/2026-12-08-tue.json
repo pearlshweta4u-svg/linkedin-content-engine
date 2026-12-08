@@ -94,17 +94,18 @@
     "message_id": "1a252ab1f7707752",
     "reminder_message_id": "1a2535095f8e8875"
   },
-  "publish_status": "publishing",
+  "publish_status": "published",
   "linkedin": {
-    "urn": null,
-    "url": null,
-    "image_urn": null
+    "urn": "urn:li:share:7535941788256182272",
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7535941788256182272/",
+    "image_urn": "https://media.zernio.com/temp/1796708522955_a64b92d5ae045ad2_2026-12-08-tue.png",
+    "via": "zernio"
   },
-  "published_at": null,
+  "published_at": "2026-12-08T11:12:00+05:30",
   "attempts": [
     {
       "at": "2026-12-08T11:12:00+05:30",
-      "outcome": null
+      "outcome": "published"
     }
   ],
   "errors": [],
@@ -166,6 +167,11 @@
     {
       "at": "2026-12-08T11:12:00+05:30",
       "event": "publish_started"
+    },
+    {
+      "at": "2026-12-08T11:12:14+05:30",
+      "event": "published",
+      "urn": "urn:li:share:7535941788256182272"
     }
   ],
   "learning": {
