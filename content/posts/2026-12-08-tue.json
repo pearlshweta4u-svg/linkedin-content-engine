@@ -152,6 +152,11 @@
       "at": "2026-12-08T10:12:26+05:30",
       "event": "decision_approve",
       "by": "shweta"
+    },
+    {
+      "at": "2026-12-08T10:12:39+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -159,7 +164,7 @@
     "reused": "Auto-improve skipped (repo not attachable this session). Used the STAR beats and a curiosity_gap hook to rotate away from recent 'statement' openers.",
     "improved": "Hook opens on the twist (a medication-fearful client sent to a specialist first); kept to 2 numbers and 1 medical term."
   },
-  "image_public_url": "https://media.zernio.com/temp/1796683256550_13260d237824c103_2026-12-08-tue.png",
+  "image_public_url": "https://media.zernio.com/temp/1796704958138_6b736edd83fe3482_2026-12-08-tue.png",
   "drive_file_id": "1KzG2ZL8aa3eGlw66Z0dRiS3FEteStPTH",
   "zernio_validation": {
     "valid": true,
@@ -173,7 +178,7 @@
       "size": 4919880,
       "code": null
     },
-    "checked_at": "2026-12-08T04:10:58+05:30",
+    "checked_at": "2026-12-08T10:12:39+05:30",
     "text_sha": "d715fa4324fb546d",
     "image_path": "content/images/2026-12-08-tue.png"
   }
