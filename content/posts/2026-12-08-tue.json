@@ -109,7 +109,19 @@
     }
   ],
   "errors": [],
-  "analytics": {},
+  "analytics": {
+    "impressions": 61,
+    "reach": 48,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "sends": 0,
+    "engagementRate": 0,
+    "reactions": 0,
+    "reposts": 0,
+    "updated_at": "2026-12-08T12:12:09+05:30"
+  },
   "history": [
     {
       "at": "2026-12-08T04:09:13+05:30",
