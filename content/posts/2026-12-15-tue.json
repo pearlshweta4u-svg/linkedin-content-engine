@@ -125,6 +125,11 @@
       "at": "2026-12-15T04:14:29+05:30",
       "event": "image_public_url",
       "url": "https://media.zernio.com/temp/1797288267872_1de9f60465743a06_2026-12-15-tue.png"
+    },
+    {
+      "at": "2026-12-15T04:14:40+05:30",
+      "event": "copied_to_drive",
+      "file_id": "14rhhpPhfn4dEk5J2AUZaUhw1C9mLc9Yk"
     }
   ],
   "learning": {
@@ -132,5 +137,6 @@
     "reused": "Auto-improve skipped (repo not attachable this session). Curiosity-gap opener with a good-news-then-twist structure, as in her best client stories.",
     "improved": "Kept it to three medical terms and no digits in the story, and said plainly that it is one case, not a rule."
   },
-  "image_public_url": "https://media.zernio.com/temp/1797288267872_1de9f60465743a06_2026-12-15-tue.png"
+  "image_public_url": "https://media.zernio.com/temp/1797288267872_1de9f60465743a06_2026-12-15-tue.png",
+  "drive_file_id": "14rhhpPhfn4dEk5J2AUZaUhw1C9mLc9Yk"
 }
