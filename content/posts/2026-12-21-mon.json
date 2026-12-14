@@ -1,0 +1,130 @@
+{
+  "post_id": "2026-12-21-mon",
+  "date": "2026-12-21",
+  "scheduled_for": "2026-12-21T08:00:00+05:30",
+  "weekday": "Monday",
+  "category": "personal_story",
+  "pillar": "gut",
+  "topic": "Why I stepped back from US functional-medicine influencer content and now look for an infection first",
+  "angle": "Story P05: she once followed US functional-medicine influencer content closely, has distanced herself, and now leads with finding infections first. Her method (beliefs-and-methodology.md): when inflammation won't budge with diet alone, look for an infection first; find what is overgrowing (e.g. H. pylori with stubborn acidity) before eliminating foods; diet manages symptoms. Reflection on changing her mind publicly. No new events; the trigger for the change is unknown and asked in questions_for_shweta.",
+  "format": "personal story",
+  "story_ids": [
+    "P05"
+  ],
+  "story_structure": {
+    "moment": "She used to follow American functional-medicine influencer content closely.",
+    "struggle": "That genre leans on cutting foods, supplement stacks and protocols (her own description of the genre she distances herself from).",
+    "action": "She stepped away from it.",
+    "change": "Now, when inflammation won't settle with diet alone, she looks for an infection first; with stubborn acidity she checks for H. pylori before more foods are removed.",
+    "lesson": "Diet manages symptoms but may not settle an untreated infection; if you've cut food after food, ask your doctor whether an infection has been looked for. Changing your mind publicly is part of being honest."
+  },
+  "hook": "I used to follow American functional-medicine influencers closely. These days my first question about a stubborn gut is a different one.",
+  "hook_style": "curiosity_gap",
+  "draft": "I used to follow American functional-medicine influencers closely. Today my first question about a stubborn gut is a different one.\n\nA lot of that content is built around taking things out and putting things in. Cut this food. Take this stack. Try this detox.\n\nI've stepped away from it.\n\nWhat I lead with now is simpler. When a client's inflammation won't settle with diet alone, I look for an infection first. Stubborn acidity, for example, makes me want to know whether H. pylori, a common stomach bacterium, is involved, before anyone removes another food from her plate.\n\nDiet still matters. It can manage symptoms. But if something is overgrowing in the gut, changing the plate may not be enough to settle it.\n\nChanging my mind in public is a little uncomfortable. I'd still rather do that than keep repeating something I no longer believe.\n\nIf you've cut out food after food and your gut still isn't settling, ask your doctor whether an infection has been looked for.\n\nWhat's one food you cut out that you're still not sure you needed to?\n\n#GutHealth #WomensHealth",
+  "final": "I used to follow American functional-medicine influencers closely. These days my first question about a stubborn gut is a different one.\n\nSo much of that content is about taking things out and putting things in: cut this food, take this stack of supplements, start this protocol.\n\nI've stepped away from it.\n\nNow I start somewhere simpler. When a client's inflammation won't settle with diet alone, I look for an infection first. With stubborn acidity, for example, I want to know whether H. pylori, a common stomach bacterium, is involved before anyone takes another food off her plate.\n\nDiet still matters, and it can manage symptoms. If something is overgrowing in the gut, though, changing the plate may not be enough to settle it.\n\nIt's a little uncomfortable to change my mind in public. I'd still rather do that than keep repeating something I no longer believe.\n\nIf you've cut out food after food and your gut still hasn't settled, ask your doctor whether anyone has looked for an infection.\n\nWhat's one food you cut out that you're still not sure you needed to?\n\n#GutHealth #WomensHealth",
+  "hashtags": [
+    "#GutHealth",
+    "#WomensHealth"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-7.jpg",
+    "eyebrow": "Changing my mind",
+    "title": "A stubborn gut?",
+    "subtitle": "My first question is different now",
+    "photo_right": -420,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta in a brown top sitting outdoors among green plants, smiling and looking to the side. Text: Changing my mind. A stubborn gut? My first question is different now."
+  },
+  "image_path": "content/images/2026-12-21-mon.png",
+  "image_alt": "Shweta Mehta in a brown top sitting outdoors among green plants, smiling and looking to the side. Text: Changing my mind. A stubborn gut? My first question is different now.",
+  "sources": [],
+  "claims_checked": [
+    {
+      "claim": "Used to follow American functional-medicine influencers closely; has stepped away",
+      "status": "P05 [ME], verbatim"
+    },
+    {
+      "claim": "That content is about cutting foods, supplement stacks and detoxes",
+      "status": "beliefs-and-methodology.md: 'Don't imitate that genre (detox hype, supplement stacks)'; framed as her view of the genre"
+    },
+    {
+      "claim": "When inflammation won't settle with diet alone, I look for an infection first",
+      "status": "beliefs-and-methodology.md, suggested wording, verbatim sense"
+    },
+    {
+      "claim": "Stubborn acidity: check H. pylori before eliminating foods",
+      "status": "beliefs-and-methodology.md: 'Find what is overgrowing (e.g. H. pylori with stubborn acidity) before eliminating foods'; H. pylori-symptom link established"
+    },
+    {
+      "claim": "Diet can manage symptoms; may not be enough if something is overgrowing",
+      "status": "beliefs-and-methodology.md (softened from 'won't resolve' to 'may not be enough'); no percentage used"
+    },
+    {
+      "claim": "'Uncomfortable to change my mind in public'",
+      "status": "reflection (opinion), allowed by story-bank rules; please confirm it sounds like you"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"I've changed my mind about a lot of the gut advice I used to follow online.\" (b) \"Before I take another food off a client's plate, I ask one question first.\"",
+    "Detail needed (P05): what made you step back from that content? A moment or a client would make this much stronger. I didn't invent one, so the post doesn't say why.",
+    "The line about it being uncomfortable to change your mind in public is my wording of your reflection, not something from your notes. Keep, change or cut?",
+    "Okay to name 'American functional-medicine influencers' as a group (no names)? Some readers may follow them; the post doesn't criticise any person.",
+    "Auto-improve skipped: the Linkedin-auto-improve repo can't be attached in this session (no add_repo tool)."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-15T05:35:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Folded the triple fragment list ('Cut this food. Take this stack. Try this detox.') into one sentence, removed the 'But if...' staged contrast and the 'What I lead with now is simpler' staged opener, and smoothed the closing reflection. No facts added. Round 2: replaced 'try this detox' with 'start this protocol' (quality gate flags the word)."
+  },
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-15T04:23:47+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-15T04:23:42+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-15T04:23:47+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-15T04:23:57+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-21-mon.png"
+    },
+    {
+      "at": "2026-12-15T04:24:06+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-21-mon.png"
+    }
+  ],
+  "learning": {
+    "references": [],
+    "reused": "Auto-improve skipped (repo not attachable this session). A short, honest 'I used to... now I...' arc, which matches her best-performing personal posts (changing course, career walk-away).",
+    "improved": "Kept to the one verified fact and her stated method, put the missing 'why' into a question for her instead of inventing a scene."
+  }
+}
