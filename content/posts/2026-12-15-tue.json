@@ -90,12 +90,13 @@
   },
   "approval_status": "pending",
   "approval": {
-    "requested_at": null,
+    "requested_at": "2026-12-15T04:15:05+05:30",
     "reminder_sent_at": null,
     "decided_at": null,
     "decided_by": null,
     "channel": null,
-    "note": null
+    "note": null,
+    "message_id": "1a276bb142bd8f7d"
   },
   "publish_status": "not_ready",
   "linkedin": {
@@ -135,6 +136,11 @@
       "at": "2026-12-15T04:14:45+05:30",
       "event": "zernio_validated",
       "detail": "ok"
+    },
+    {
+      "at": "2026-12-15T04:15:05+05:30",
+      "event": "approval-requested",
+      "message_id": "1a276bb142bd8f7d"
     }
   ],
   "learning": {
