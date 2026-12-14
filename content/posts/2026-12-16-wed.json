@@ -144,6 +144,11 @@
       "at": "2026-12-15T04:18:13+05:30",
       "event": "image_public_url",
       "url": "https://media.zernio.com/temp/1797288492597_1878726d05646cea_2026-12-16-wed.png"
+    },
+    {
+      "at": "2026-12-15T04:18:27+05:30",
+      "event": "copied_to_drive",
+      "file_id": "10cTUainhOrmmVjoo27WLbDMs5MTgIMGN"
     }
   ],
   "learning": {
@@ -151,5 +156,6 @@
     "reused": "Auto-improve skipped (repo not attachable this session). Relatable everyday-habit opener, then the mechanism in plain words, then one client example, as in her best educational posts.",
     "improved": "Included the result that didn't go our way (her TSH rose) so the post doesn't oversell a timing tip."
   },
-  "image_public_url": "https://media.zernio.com/temp/1797288492597_1878726d05646cea_2026-12-16-wed.png"
+  "image_public_url": "https://media.zernio.com/temp/1797288492597_1878726d05646cea_2026-12-16-wed.png",
+  "drive_file_id": "10cTUainhOrmmVjoo27WLbDMs5MTgIMGN"
 }
