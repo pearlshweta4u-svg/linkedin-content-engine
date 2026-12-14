@@ -130,6 +130,11 @@
       "at": "2026-12-15T04:24:30+05:30",
       "event": "copied_to_drive",
       "file_id": "1yKRZwVOdKZrXx5ULhBLRBLDuCl456j1F"
+    },
+    {
+      "at": "2026-12-15T04:24:34+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -137,6 +142,22 @@
     "reused": "Auto-improve skipped (repo not attachable this session). A short, honest 'I used to... now I...' arc, which matches her best-performing personal posts (changing course, career walk-away).",
     "improved": "Kept to the one verified fact and her stated method, put the missing 'why' into a question for her instead of inventing a scene."
   },
-  "image_public_url": "https://media.zernio.com/temp/1797288857110_9c0a355578fc93b6_2026-12-21-mon.png",
-  "drive_file_id": "1yKRZwVOdKZrXx5ULhBLRBLDuCl456j1F"
+  "image_public_url": "https://media.zernio.com/temp/1797288872928_0f67c1aebe25ac4c_2026-12-21-mon.png",
+  "drive_file_id": "1yKRZwVOdKZrXx5ULhBLRBLDuCl456j1F",
+  "zernio_validation": {
+    "valid": true,
+    "post_errors": [],
+    "post_warnings": [],
+    "media": {
+      "valid": true,
+      "format": "png",
+      "width": 2160,
+      "height": 2700,
+      "size": 5283226,
+      "code": null
+    },
+    "checked_at": "2026-12-15T04:24:34+05:30",
+    "text_sha": "11438d948b4fbba1",
+    "image_path": "content/images/2026-12-21-mon.png"
+  }
 }
