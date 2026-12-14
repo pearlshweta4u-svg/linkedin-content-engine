@@ -1,0 +1,149 @@
+{
+  "post_id": "2026-12-16-wed",
+  "date": "2026-12-16",
+  "scheduled_for": "2026-12-16T08:00:00+05:30",
+  "weekday": "Wednesday",
+  "category": "educational",
+  "pillar": "iron_b12_vitd",
+  "topic": "Iron and thyroid tablets taken together: why the timing matters, shown through a client whose iron finally rose",
+  "angle": "Concept from case-bank pattern 'iron taken at the same time as levothyroxine (absorption clash)': iron and calcium bind levothyroxine in the gut and raise TSH; standard advice is the thyroid tablet on an empty stomach 30-60 min before breakfast, iron/calcium separated (studies 2-8 h). Client example C06 (RP): iron timing moved away from levothyroxine plus gut work; ferritin ~6 -> ~35 in ~2 months. Honest caveat from the case bank: her TSH rose in the same period and her endo increased her dose, so timing is not presented as a thyroid fix.",
+  "format": "explainer + client example",
+  "story_ids": [
+    "C06"
+  ],
+  "story_structure": {},
+  "hook": "Iron and thyroid tablets, swallowed together first thing in the morning. I see it all the time, and it works against the thyroid tablet.",
+  "hook_style": "relatable_moment",
+  "draft": "Iron tablet and thyroid tablet, swallowed together first thing in the morning. I see this habit all the time, and it gets in the way of the thyroid tablet.\n\nHere's the thing. Your thyroid tablet, levothyroxine, is absorbed in the gut, and it's fussy. Iron binds to it there. In the lab, the two form a complex that barely dissolves. In a small study where people took iron with their thyroid tablet for 12 weeks, their TSH went up. Calcium tablets do something similar.\n\nThat's why the standard advice is to take the thyroid tablet on an empty stomach, 30 to 60 minutes before breakfast, and keep iron and calcium for a different part of the day. Studies have used gaps of anywhere from 2 to 8 hours, so ask your doctor or pharmacist what gap suits you.\n\nOne of my clients had iron stores that stayed close to empty for over two years, despite supplements. Part of what we changed was timing: her iron moved away from her thyroid tablet. We also looked into her gut. In about two months her ferritin, the test for iron stores, went from around 6 to around 35.\n\nBut her thyroid number didn't follow. Her TSH went up in the same period, and her endocrinologist increased her dose. So timing isn't a magic fix. It's just one simple thing worth checking.\n\nIf you take both, write down when you take each one this week and show it to your doctor. And never stop or change your thyroid tablet on your own.\n\nWhat time of day do you take yours?\n\n#ThyroidHealth #IronDeficiency",
+  "final": "Iron and thyroid tablets, swallowed together first thing in the morning. I see it all the time, and it works against the thyroid tablet.\n\nYour thyroid tablet, levothyroxine, is absorbed in the gut, and it's easily disturbed. Iron binds to it there. In the lab, the two form a complex that barely dissolves. In a small study where people took iron with their thyroid tablet for 12 weeks, their TSH went up. Calcium tablets cause a similar problem.\n\nSo the standard advice is to take the thyroid tablet on an empty stomach, 30 to 60 minutes before breakfast, and keep iron and calcium for another part of the day. Studies have used gaps of anywhere from 2 to 8 hours, so ask your doctor or pharmacist what gap fits your routine.\n\nOne of my clients had iron stores close to empty for over two years, even on supplements. One of the things we changed was timing, moving her iron away from her thyroid tablet. We also looked into her gut. In about two months her ferritin, the test for iron stores, went from around 6 to around 35.\n\nHer thyroid number went the other way. Her TSH rose in the same period, and her endocrinologist increased her dose. Timing helped her iron, as one part of a bigger plan, and it didn't sort out her thyroid on its own.\n\nIf you take both, note down this week when you take each one and show your doctor. Please don't stop or change your thyroid tablet by yourself.\n\nWhat time of day do you take yours?\n\n#ThyroidHealth #IronDeficiency",
+  "hashtags": [
+    "#ThyroidHealth",
+    "#IronDeficiency"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-58.jpg",
+    "eyebrow": "Thyroid + iron",
+    "title": "Two tablets, swallowed together?",
+    "subtitle": "Why the timing matters",
+    "photo_right": -260,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta in a grey dress sitting on a wooden bench in a garden, arms folded, smiling. Text: Thyroid plus iron. Two tablets, swallowed together? Why the timing matters."
+  },
+  "image_path": "content/images/2026-12-16-wed.png",
+  "image_alt": "Shweta Mehta in a grey dress sitting on a wooden bench in a garden, arms folded, smiling. Text: Thyroid plus iron. Two tablets, swallowed together? Why the timing matters.",
+  "sources": [
+    {
+      "title": "Liu H, et al. Medications and Food Interfering with the Bioavailability of Levothyroxine: A Systematic Review. Therapeutics and Clinical Risk Management 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10295503/",
+      "publisher": "Therapeutics and Clinical Risk Management (Dove), via PMC",
+      "published": "2023",
+      "accessed": "2026-12-15",
+      "claim": "'ferrous sulfate is another common drug interfering with LT4'; 'In 1992, Campbell et al recruited 14 hypothyroid patients and ordered them to ingest ferrous sulfate with LT4 for 12 weeks. The serum TSH rose from 1.6±0.4 to 5.4±2.8 mU/L'; 'An in vitro experiment mixing iron with thyroxine observed a poorly soluble purple complex'; calcium supplements also interfere; 'LT4 tablets should be ingested on empty stomach early in the morning, 30–60 mins before breakfast'; listed strategy: 'separation the times of ingestion (2–8h)'."
+    },
+    {
+      "title": "Liwanpo L, Hershman JM. Conditions and drugs interfering with thyroxine absorption. Best Pract Res Clin Endocrinol Metab 2009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19942153/",
+      "publisher": "Best Practice & Research Clinical Endocrinology & Metabolism, via PubMed",
+      "published": "2009",
+      "accessed": "2026-12-15",
+      "claim": "'Many commonly used drugs, such as bile acid sequestrants, ferrous sulphate, sucralfate, calcium carbonate, aluminium-containing antacids... have also been shown to interfere with the absorption of levothyroxine.' (abstract, via search result)"
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "Iron binds levothyroxine in the gut; forms a poorly soluble complex",
+      "status": "PMC10295503 (in vitro 'poorly soluble purple complex')"
+    },
+    {
+      "claim": "Small study: iron with thyroid tablet for 12 weeks raised TSH",
+      "status": "PMC10295503 citing Campbell 1992 (14 patients, TSH 1.6 -> 5.4)"
+    },
+    {
+      "claim": "Calcium tablets cause a similar problem",
+      "status": "PMC10295503; PubMed 19942153"
+    },
+    {
+      "claim": "Empty stomach, 30-60 minutes before breakfast",
+      "status": "PMC10295503, verbatim"
+    },
+    {
+      "claim": "Gaps of 2 to 8 hours used in studies",
+      "status": "PMC10295503 '(2–8h)'"
+    },
+    {
+      "claim": "Client: iron stores close to empty for over two years despite supplements; timing moved away from levothyroxine; gut investigated; ferritin ~6 -> ~35 in ~2 months",
+      "status": "case C06 (RP): ferritin 5-6 for 2+ years; 6.30 -> 34.62 in ~2 months"
+    },
+    {
+      "claim": "Her TSH rose and her endocrinologist increased her dose",
+      "status": "case C06 caveat, verbatim"
+    },
+    {
+      "claim": "'I see this habit all the time'",
+      "status": "case-bank pattern 'Iron taken at the same time as levothyroxine (absorption clash)'"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"Your iron tablet can make your thyroid tablet work less well. It depends on when you take them.\" (b) \"What time do you take your thyroid tablet, and what else goes down with it?\"",
+    "Client example is C06 (RP), the same client as your own 2 Nov post (ferritin that wouldn't move). That was just over six weeks ago. This post only uses her as a short example about timing. OK, or would you rather I swap her out?",
+    "I kept the caveat that her TSH went up and her endo raised the dose, so nobody reads timing as a thyroid fix. Happy with that?",
+    "The post names levothyroxine once (to explain what the thyroid tablet is). Want 'Thyronorm/Eltroxin' style wording instead, or leave the generic name?",
+    "Auto-improve skipped: the Linkedin-auto-improve repo can't be attached in this session (no add_repo tool)."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-15T04:45:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed the stock 'Here's the thing' opener and the 'isn't a magic fix. It's just...' not-X-but-Y line, cut the 'But her thyroid number didn't follow' staged contrast, softened 'fussy' and replaced 'And never...' with a plain request. No facts added."
+  },
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-15T04:17:56+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-15T04:17:25+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-15T04:17:25+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-15T04:17:57+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-16-wed.png"
+    },
+    {
+      "at": "2026-12-15T04:18:09+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-16-wed.png"
+    }
+  ],
+  "learning": {
+    "references": [],
+    "reused": "Auto-improve skipped (repo not attachable this session). Relatable everyday-habit opener, then the mechanism in plain words, then one client example, as in her best educational posts.",
+    "improved": "Included the result that didn't go our way (her TSH rose) so the post doesn't oversell a timing tip."
+  }
+}
