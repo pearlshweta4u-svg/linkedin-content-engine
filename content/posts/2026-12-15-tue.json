@@ -1,0 +1,130 @@
+{
+  "post_id": "2026-12-15-tue",
+  "date": "2026-12-15",
+  "scheduled_for": "2026-12-15T08:00:00+05:30",
+  "weekday": "Tuesday",
+  "category": "client_story",
+  "pillar": "thyroid_hashimotos",
+  "topic": "A negative thyroid antibody test isn't forever: her period came back, then a retest showed new Hashimoto's antibodies",
+  "angle": "Case C08 (CT): no period for about 4 months; gut work, fat-loss plan, retests. Period returned and stayed regular for 4 months; a later retest showed new Hashimoto's antibodies (previously negative), so she was referred to an endocrinologist. Single case, framed as one story, not a rule. Lesson: a negative antibody result is a snapshot; ask your doctor whether to repeat it.",
+  "format": "client story (STAR)",
+  "story_ids": [
+    "C08"
+  ],
+  "story_structure": {
+    "situation": "Woman with no period for about four months.",
+    "task": "Get to the bottom of the missing periods and support fat loss, with retests so nothing was guessed.",
+    "action": "Gut work, a fat-loss plan, and scheduled retests.",
+    "result": "Period returned and was regular for four months; a later retest showed new Hashimoto's antibodies that had previously been negative, so she was referred to an endocrinologist. Single case.",
+    "lesson": "A negative antibody test describes one day; if cycles or symptoms don't add up, ask your doctor whether to repeat it."
+  },
+  "hook": "Her period had been missing for four months when she started with me. The surprise came later, from a test that had once come back negative.",
+  "hook_style": "curiosity_gap",
+  "draft": "Her period had been missing for four months when she started with me. The surprise came later, from a test that had once come back negative.\n\nGoing months without a period is something many women quietly put up with. So we started with her gut, set up a fat-loss plan she could actually follow, and booked retests so we weren't guessing.\n\nHer period came back. Then it stayed regular, month after month, for four months. That alone would have been a good story.\n\nBut then came the later retest. And this time her thyroid antibodies showed up. These are the markers of Hashimoto's, where the immune system works against the thyroid. Earlier, the same test had been negative.\n\nShe was referred to an endocrinologist, which is where a finding like this belongs.\n\nWhat I took from her case: a negative antibody test tells you about that day. It isn't a promise for the years after. If your cycles come and go, or your symptoms don't add up, ask your doctor whether it's worth repeating.\n\nThis is one woman's story, so I won't turn it into a rule. It's one reason retests stay in my plans even when things are going well.\n\nHas anyone ever suggested you repeat a test that came back clean?\n\n#Hashimotos #ThyroidHealth",
+  "final": "Her period had been missing for four months when she started with me. The surprise came later, from a test that had once come back negative.\n\nMany women go months without a period and quietly live with it. With her, we started on her gut, set up a fat-loss plan she could follow, and booked retests so we weren't guessing.\n\nHer period came back, and it stayed regular for the next four months.\n\nThen came a later retest. This time it showed thyroid antibodies, the markers of Hashimoto's, where the immune system works against the thyroid. The same test had been negative before.\n\nShe was referred to an endocrinologist, which is where a finding like this belongs.\n\nWhat I took from her case is that a negative antibody result tells you about the day the blood was drawn. Things can change after that. If your cycles have been irregular or your symptoms don't add up, ask your doctor whether the test is worth repeating.\n\nThis is one woman's story, so I won't make a rule out of it. It is one reason retests stay in my plans even when things are going well.\n\nHas a doctor ever suggested repeating a test that came back clean?\n\n#Hashimotos #ThyroidHealth",
+  "hashtags": [
+    "#Hashimotos",
+    "#ThyroidHealth"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-8.jpg",
+    "eyebrow": "Client story",
+    "title": "Her test was negative. Then it wasn't.",
+    "subtitle": "Why we retested anyway",
+    "photo_right": -260,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta sitting on a stone bench in front of green plants, smiling at the camera. Text: Client story. Her test was negative. Then it wasn't. Why we retested anyway."
+  },
+  "image_path": "content/images/2026-12-15-tue.png",
+  "image_alt": "Shweta Mehta sitting on a stone bench in front of green plants, smiling at the camera. Text: Client story. Her test was negative. Then it wasn't. Why we retested anyway.",
+  "sources": [],
+  "claims_checked": [
+    {
+      "claim": "No period for about four months",
+      "status": "case C08 (CT) [ME], verbatim"
+    },
+    {
+      "claim": "Gut work, fat-loss plan, retests",
+      "status": "case C08, verbatim"
+    },
+    {
+      "claim": "Period returned and stayed regular for four months",
+      "status": "case C08, verbatim"
+    },
+    {
+      "claim": "Later retest showed new Hashimoto's antibodies, previously negative; referred to an endocrinologist",
+      "status": "case C08, verbatim"
+    },
+    {
+      "claim": "Hashimoto's antibodies mean the immune system is working against the thyroid",
+      "status": "standard definition (autoimmune thyroiditis; anti-TPO antibodies), plain-words"
+    },
+    {
+      "claim": "'Many women go months without a period and quietly live with it'",
+      "status": "phrased as general observation; case-bank pattern 'Women managing symptoms privately'"
+    },
+    {
+      "claim": "'Retests stay in my plans'",
+      "status": "profile.md: lab retests at month 3 [ME]"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"Her thyroid antibody test was negative. A few months later, it wasn't.\" (b) \"The good news came first: after four months without a period, hers came back.\"",
+    "Case C08 (CT): okay to use with no identifiers (no age, city, job)? The case bank doesn't say what the earlier antibody test was or when the later retest happened, so the post stays vague on timing. Want to add how long between the two tests?",
+    "The post doesn't credit the coaching for her period returning (it just says it came back during our work). Is there anything else that changed for her at the same time (a doctor's medicine, for example) I should know about?",
+    "Topic overlap check: 18 Nov post asked 'have your antibodies ever been tested?'. This one is about repeating a test that was negative. Different enough for you?",
+    "Fathom: no recent call matched this client, so only case-bank facts are used.",
+    "Auto-improve skipped: the Linkedin-auto-improve repo can't be attached in this session (no add_repo tool)."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-15T04:30:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed the 'But then...' staged contrast and the 'That alone would have been a good story' closer, rewrote the 'It isn't a promise' not-X-but-Y line, cut the colon-led lesson label and the 'month after month' padding. No facts added."
+  },
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-15T04:13:37+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-15T04:12:52+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-15T04:13:37+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-15T04:14:14+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-15-tue.png"
+    }
+  ],
+  "learning": {
+    "references": [],
+    "reused": "Auto-improve skipped (repo not attachable this session). Curiosity-gap opener with a good-news-then-twist structure, as in her best client stories.",
+    "improved": "Kept it to three medical terms and no digits in the story, and said plainly that it is one case, not a rule."
+  }
+}
