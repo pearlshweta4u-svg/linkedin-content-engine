@@ -1,0 +1,163 @@
+{
+  "post_id": "2026-12-18-fri",
+  "date": "2026-12-18",
+  "scheduled_for": "2026-12-18T08:00:00+05:30",
+  "weekday": "Friday",
+  "category": "health_wellness",
+  "pillar": "pcos_insulin",
+  "topic": "A short walk soon after dinner lowers the blood sugar rise from that meal: what's established and what isn't",
+  "angle": "Health & wellness, evidence in words only. Post-meal light walking lowers postprandial glucose (well established short term, several meta-analyses); post-meal beats pre-meal and sooner is better (Engeroff 2023); after-dinner effect largest in one trial (Reynolds 2016); ADA 2026: interrupt sitting at least every 30 min. Honest limits: no weight/belly-fat evidence, not a treatment, small short trials, no PCOS trials found; hypoglycaemia caution for insulin/secretagogue users. Linked to Shweta's own habit (P17: dinner early, steps mostly from walking after dinner or during calls).",
+  "format": "explainer + easy ways to start",
+  "story_ids": [
+    "P17"
+  ],
+  "story_structure": {},
+  "hook": "Most of my walking happens after dinner. It turns out the timing is the useful part.",
+  "hook_style": "story_drop_in",
+  "draft": "Most of my walking happens after dinner. It turns out the timing is the useful part.\n\nMy dinner is early on most days, and a good share of my daily steps comes from walking afterwards or pacing during calls. Here's what the research says about that habit.\n\nAfter you eat, your blood sugar rises. A light walk soon after the meal lowers that rise over the next few hours. Several reviews of trials agree on this, so for the short term I'd call it well established. Walking before the meal doesn't seem to do the same job. And the longer you wait after eating, the weaker the effect.\n\nAfter dinner may matter most. In one trial, short walks after each meal beat one longer daily walk, and the biggest difference came after the evening meal, when people tend to eat the most carbohydrate and sit the most.\n\nWhat it won't do: there's no good evidence it melts belly fat, and it isn't a treatment for PCOS or prediabetes on its own. Most trials were small and short. Long-term benefit is still early evidence, and I haven't found trials yet in women with PCOS.\n\nEasy ways to start:\n- Walk soon after dinner, even indoors or around your building.\n- Take phone calls on your feet.\n- Keep the pace easy. You don't need to sweat.\n- If you sit all day, get up every half hour.\n\nIf you take insulin or other medicines that lower blood sugar, check with your doctor first, because activity can push your sugar too low.\n\nWhen do you usually get your steps in?\n\n#Prediabetes #PCOS",
+  "final": "Most of my walking happens after dinner. It turns out the timing is the useful part.\n\nOn most days I eat dinner early, and a good share of my steps comes from walking afterwards or pacing during calls. Here's what the research says about that habit.\n\nBlood sugar rises after you eat. A light walk soon after the meal lowers that rise over the next few hours. Several reviews of trials agree on this, so for the short term I'd call it well established. A walk before the meal doesn't seem to have the same effect, and the longer you wait after eating, the weaker it gets.\n\nThe walk after dinner may count the most. In one trial, short walks after each meal did better than one longer walk a day, and the gap was biggest after the evening meal, which is usually when people eat the most carbohydrate and sit the most.\n\nThere's no good evidence that it melts belly fat, and on its own it doesn't treat PCOS or prediabetes. Most of the trials were small and short, the long-term benefit is still early evidence, and I haven't yet found trials in women with PCOS.\n\nSome easy ways to start:\n- Go for a walk soon after dinner, even indoors or around your building.\n- Take phone calls on your feet.\n- Keep the pace easy. You don't need to sweat.\n- If you sit all day, get up every half hour.\n\nIf you take insulin or another medicine that lowers blood sugar, check with your doctor first, because activity can push your sugar too low.\n\nWhen do you usually get your steps in?\n\n#Prediabetes #PCOS",
+  "hashtags": [
+    "#Prediabetes",
+    "#PCOS"
+  ],
+  "image_spec": {
+    "template": "scene",
+    "photo": "content/photos/scenes/pink-sunset-sea.jpg",
+    "focus": "50% center",
+    "text_position": "bottom",
+    "eyebrow": "Blood sugar",
+    "title": "The walk after dinner",
+    "subtitle": "Why the timing is the useful part",
+    "alt": "A calm sea under a pink sunset sky. Text: Blood sugar. The walk after dinner. Why the timing is the useful part."
+  },
+  "image_path": "content/images/2026-12-18-fri.png",
+  "image_alt": "A calm sea under a pink sunset sky. Text: Blood sugar. The walk after dinner. Why the timing is the useful part.",
+  "sources": [
+    {
+      "title": "Engeroff T, Groneberg DA, Wilke J. After Dinner Rest a While, After Supper Walk a Mile? A Systematic Review with Meta-analysis on the Acute Postprandial Glycemic Response to Exercise Before and After Meal Ingestion in Healthy Subjects and Patients with Impaired Glucose Tolerance. Sports Medicine 2023;53(4):849-869",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10036272/",
+      "publisher": "Sports Medicine (Springer), via PMC",
+      "published": "2023-01-30",
+      "accessed": "2026-12-15",
+      "claim": "Exercise after a meal lowered post-meal glucose; exercise before the meal did not; exercise should start 'as soon as possible after a meal'; 'Longer intervals between eating and exercising weaken the effect on glucose levels.' Duration did not significantly moderate the effect. Healthy subjects and people with impaired glucose tolerance."
+    },
+    {
+      "title": "Buffey AJ, Herring MP, Langley CK, Donnelly AE, Carson BP. The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis. Sports Medicine 2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9325803/",
+      "publisher": "Sports Medicine (Springer), via PMC",
+      "published": "2022-02-11",
+      "accessed": "2026-12-15",
+      "claim": "Light walking breaks lowered post-meal glucose and insulin versus prolonged sitting; 'light-intensity walking was found to represent a superior physical activity break' compared with standing."
+    },
+    {
+      "title": "Reynolds AN, Mann JI, Williams S, Venn BJ. Advice to walk after meals is more effective for lowering postprandial glycaemia in type 2 diabetes mellitus than advice that does not specify timing: a randomised crossover study. Diabetologia 2016;59(12):2572-2578",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27747394/",
+      "publisher": "Diabetologia, via PubMed",
+      "published": "2016",
+      "accessed": "2026-12-15",
+      "claim": "41 adults with type 2 diabetes: 10 min walking after each meal vs 30 min once a day; post-meal glucose about 12% lower overall, effect 'particularly striking after the evening meal' (about 22% lower); evening meal had the most carbohydrate and highest sedentary time. (Abstract figures via search summary; full text not reachable from this session.)"
+    },
+    {
+      "title": "American Diabetes Association. Standards of Care in Diabetes 2026, Section 5: Facilitating Positive Health Behaviors. Diabetes Care 2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690188/",
+      "publisher": "Diabetes Care (ADA), via PMC",
+      "published": "2025-12-08",
+      "accessed": "2026-12-15",
+      "claim": "Rec 5.34: 'Counsel that prolonged sitting should be interrupted at least every 30 min for blood glucose and other benefits.' 'physical activity may cause hypoglycemia if the medication dose or carbohydrate consumption is not adjusted'; 'Hypoglycemia is not common in those who are not treated with insulin or insulin secretagogues.'"
+    },
+    {
+      "title": "Pahra D, Sharma N, Ghai S, et al. Impact of post-meal and one-time daily exercise in patient with type 2 diabetes mellitus: a randomized crossover study. Diabetology & Metabolic Syndrome 2017;9:64",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5580296/",
+      "publisher": "Diabetology & Metabolic Syndrome, via PMC (PGIMER Chandigarh)",
+      "published": "2017-08-31",
+      "accessed": "2026-12-15",
+      "claim": "Indian trial, 64 adults with T2D: 15 min brisk walk after each meal improved HbA1c more than one 45-min walk before breakfast. Used only as background (Indian population); not quoted in the post."
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "Dinner early on most days; steps mostly from walking after dinner or during calls",
+      "status": "P17 [LI], Shweta confirmed reuse 20 Nov 2026: 'dinner by 8 pm (most days 7:30)', '8,000-10,000 steps a day, mostly walking after dinner or during calls'"
+    },
+    {
+      "claim": "Light walk soon after a meal lowers the rise over the next few hours; several reviews agree; well established short term",
+      "status": "Engeroff 2023, Buffey 2022, Zhang 2022 meta-analyses"
+    },
+    {
+      "claim": "Walk before the meal doesn't have the same effect; longer wait weakens it",
+      "status": "Engeroff 2023"
+    },
+    {
+      "claim": "One trial: short walks after each meal beat one longer daily walk; biggest gap after evening meal (most carbs, most sitting)",
+      "status": "Reynolds 2016 (abstract via search summary)"
+    },
+    {
+      "claim": "No good evidence for belly fat loss; not a treatment on its own; trials small and short; long-term benefit early; no PCOS trials found",
+      "status": "research notes: no supporting evidence for weight claims; only a registered PCOS trial without results (ACTRN12618000239268)"
+    },
+    {
+      "claim": "If you sit all day, get up every half hour",
+      "status": "ADA Standards 2026 rec 5.34"
+    },
+    {
+      "claim": "Insulin/blood-sugar-lowering medicines: check with doctor; activity can push sugar too low",
+      "status": "ADA Standards 2026 hypoglycaemia caution"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"A walk after dinner lowers the sugar rise from that meal. The same walk before dinner doesn't seem to.\" (b) \"When you walk may matter as much as how much you walk.\"",
+    "P17 check: I used only 'dinner early on most days' and 'most of my steps come from walking after dinner or during calls' from your 18 Dec 2025 post. Still true today?",
+    "Evidence honesty: the post says it's well established for the short-term sugar rise, early for long-term benefit, and that I found no trials in women with PCOS. OK to keep #PCOS as a hashtag given that?",
+    "Auto-improve skipped: the Linkedin-auto-improve repo can't be attached in this session (no add_repo tool)."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-15T05:20:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed the 'What it won't do:' bold-label style lead-in and the 'And the longer you wait' sentence-initial And, merged short choppy sentences, replaced 'beat' with plainer wording and cut the 'Easy ways to start' header punchiness. No facts added."
+  },
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-15T04:22:10+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-15T04:22:10+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-15T04:22:10+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-15T04:22:16+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-18-fri.png"
+    }
+  ],
+  "learning": {
+    "references": [],
+    "reused": "Auto-improve skipped (repo not attachable this session). Her own habit as a story drop-in, then plain evidence and a short how-to list.",
+    "improved": "Spelled out what the habit won't do (belly fat, treating PCOS) and the medicine caution, so the advice stays honest."
+  }
+}
