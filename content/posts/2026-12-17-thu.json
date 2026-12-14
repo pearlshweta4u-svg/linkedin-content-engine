@@ -1,0 +1,140 @@
+{
+  "post_id": "2026-12-17-thu",
+  "date": "2026-12-17",
+  "scheduled_for": "2026-12-17T08:00:00+05:30",
+  "weekday": "Thursday",
+  "category": "save_worthy",
+  "pillar": "perimenopause",
+  "topic": "HRT started around menopause doesn't protect against dementia (new review, Dec 2026): what it does and doesn't mean, and what to ask",
+  "angle": "New systematic review and meta-analysis (Alzheimer's & Dementia, 8 Dec 2026): MHT started at 45-60 / around menopause showed no clear association with later dementia or Alzheimer's; authors: should not be prescribed to prevent dementia; moderate-certainty evidence. Paired with the fact (same paper) that MHT eases vasomotor symptoms, so the post does not discourage HRT. Save-worthy list of things to write down before an appointment. Linked to Shweta being in her forties herself (profile.md; her 13 Oct 2026 perimenopause post).",
+  "format": "recent research explained + what to write down",
+  "story_ids": [],
+  "story_structure": {},
+  "hook": "Starting HRT around menopause won't protect you from dementia. A large new review says it shouldn't be prescribed for that.",
+  "hook_style": "contrarian",
+  "draft": "Starting HRT around menopause won't protect you from dementia. A large new review says it shouldn't be prescribed for that.\n\nBrain fog seems to be common around menopause, and a lot of women quietly fear what it means. So it's tempting to hope HRT doubles as brain insurance.\n\nWhat the review found, in plain words: women who started hormone therapy around menopause had about the same later risk of dementia as women who didn't. It didn't clearly go up. It didn't clearly go down. The researchers rated the evidence as moderate and said more good studies are needed.\n\nWhat it doesn't mean: it's not a reason to avoid HRT. Hormone therapy eases hot flushes, and that hasn't changed. This review answers the memory question only.\n\nOn brain fog itself, the researchers note it didn't look like the memory loss of Alzheimer's and generally got better over time.\n\nBefore your next appointment, write down:\n\n1. The symptoms that bother you most: hot flushes, sleep, mood, brain fog, dryness.\n2. Why you're thinking about HRT. If protecting your memory is the main reason, say so and ask what the evidence supports.\n3. Your own and your family's health history, so your doctor can weigh benefits and risks for you.\n4. What other options there are if HRT isn't right for you.\n5. When you'll review how it's going.\n\nI'm in my forties myself. I'd want this decision made for the right reasons. For symptoms, HRT can be a good choice. For memory, right now the honest answer is no clear effect either way.\n\nWorth keeping for the next time you're in your doctor's room.\n\n#Perimenopause #Menopause",
+  "final": "Starting HRT around menopause won't protect you from dementia. A large new review says it shouldn't be prescribed for that.\n\nBrain fog seems to be common around menopause, and many women worry about what it means. It's tempting to hope HRT will look after your brain as well.\n\nIn plain words, here is what the review found. Women who started hormone therapy around menopause had much the same later risk of dementia as women who didn't, with no clear rise and no clear fall. The researchers rated the evidence as moderate and asked for more good studies.\n\nThis is no reason to avoid HRT. Hormone therapy eases hot flushes, and nothing here changes that. The review only answers the memory question.\n\nAbout brain fog itself, the researchers note that it didn't look like the memory loss of Alzheimer's, and that it generally got better over time.\n\nBefore your next appointment, write down:\n\n1. The symptoms that bother you most, whether that's hot flushes, sleep, mood, brain fog or dryness.\n2. Why you're thinking about HRT. If protecting your memory is the main reason, say so and ask what the evidence supports.\n3. Your own and your family's health history, so your doctor can weigh benefits and risks for you.\n4. What other options there are if HRT isn't right for you.\n5. When you'll review how it's going.\n\nI'm in my forties myself, and I'd want this decision made for the right reasons. HRT can be a good choice for symptoms. For memory, the current answer is that it makes no clear difference either way.\n\nIt's worth keeping this list for the next time you see your doctor.\n\n#Perimenopause #Menopause",
+  "hashtags": [
+    "#Perimenopause",
+    "#Menopause"
+  ],
+  "image_spec": {
+    "template": "scene",
+    "photo": "content/photos/scenes/orange-sunset-waves.jpg",
+    "focus": "50% center",
+    "text_position": "bottom",
+    "eyebrow": "Menopause",
+    "title": "Will HRT protect your memory?",
+    "subtitle": "What a large new review found",
+    "alt": "Waves rolling onto a beach under an orange sunset. Text: Menopause. Will HRT protect your memory? What a large new review found."
+  },
+  "image_path": "content/images/2026-12-17-thu.png",
+  "image_alt": "Waves rolling onto a beach under an orange sunset. Text: Menopause. Will HRT protect your memory? What a large new review found.",
+  "sources": [
+    {
+      "title": "Law SYR, Mukadam N, Pourhadi N, Chaudry A, Shiakalli A, Rai U, Livingston G. Menopausal hormone therapy at age 45 to 60 years old, future dementia or cognitive decline: Systematic review and meta-analysis. Alzheimer's & Dementia 2026;22(12):e72067",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13845717/",
+      "publisher": "Alzheimer's & Dementia (Wiley, Alzheimer's Association), via PMC",
+      "published": "2026-12-08",
+      "accessed": "2026-12-15",
+      "claim": "13 studies, 353,711 participants. All-cause dementia (women with a uterus) 'HR = 1.04 (95% CI 0.87, 1.23)'; Alzheimer's '1.08 (0.97, 1.21)'. 'Moderate-certainty evidence suggests no clear association between initiating MHT around menopause and dementia or AD risk.' 'There is no evidence that MHT initiated around menopause prevents dementia and it should not be prescribed for this.' 'There are few high-quality studies, so further research would inform recommendations.' Background: 'Menopausal hormone therapy (MHT) alleviates vasomotor symptoms through estrogen replacement.' 'self-reported brain fog and evidence of memory decline seem common during menopause'. Discussion on brain fog: 'it does not present with memory impairment characteristic of AD and generally improved over time.' Symptoms listed: vasomotor, vaginal dryness, sleep disturbances."
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "HRT started around menopause won't protect from dementia; shouldn't be prescribed for that",
+      "status": "Law et al. 2026 conclusion, verbatim sense"
+    },
+    {
+      "claim": "'A large new review'",
+      "status": "13 studies, 353,711 participants; published 8 Dec 2026"
+    },
+    {
+      "claim": "Much the same later risk; no clear rise and no clear fall",
+      "status": "HR 1.04 (0.87-1.23) dementia; 1.08 (0.97-1.21) AD: non-significant both ways"
+    },
+    {
+      "claim": "Evidence rated moderate; asked for more good studies",
+      "status": "'Moderate-certainty evidence'; 'few high-quality studies, so further research would inform recommendations'"
+    },
+    {
+      "claim": "Brain fog seems common around menopause",
+      "status": "Background: 'self-reported brain fog ... seem common during menopause'"
+    },
+    {
+      "claim": "Hormone therapy eases hot flushes",
+      "status": "Background: 'MHT alleviates vasomotor symptoms'"
+    },
+    {
+      "claim": "Brain fog didn't look like Alzheimer's memory loss and generally got better over time",
+      "status": "Discussion, verbatim sense"
+    },
+    {
+      "claim": "Symptom list: hot flushes, sleep, mood, brain fog, dryness",
+      "status": "Paper lists vasomotor, vaginal dryness, sleep; mood is a common menopause symptom (general knowledge, not a claim of effect)"
+    },
+    {
+      "claim": "'I'm in my forties myself'",
+      "status": "profile.md: Shweta is 41 [ME]"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"Many women hope HRT will protect their memory. A large new review says it won't.\" (b) \"Should HRT be taken to prevent dementia? The newest answer is no.\"",
+    "Rule 6 check: the post says plainly that this is no reason to avoid HRT and that it eases hot flushes. Happy with that balance?",
+    "No client case is used: the two perimenopause cases (C10, C12) are resting after last week. I tied it to you being in your forties. If you have your own view on HRT you'd like in, tell me and I'll add it.",
+    "Pillar balance: sleep & stress hasn't had a post since 19 Nov (over four weeks). I couldn't fit it this week without a fresh story or case; worth a sleep post next week?",
+    "Auto-improve skipped: the Linkedin-auto-improve repo can't be attached in this session (no add_repo tool)."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-15T05:05:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed the 'What it doesn't mean: it's not...' not-X-but-Y frame, the bold-label style 'What the review found, in plain words:' colon lead-in, the choppy 'It didn't clearly go up. It didn't clearly go down.' parallel pair and the 'brain insurance' cliché; turned the closing 'Worth keeping...' fragment into a plain sentence. No facts added."
+  },
+  "quality": {
+    "passed": true,
+    "issues": [
+      "WARN: Thursday post isn't linked to a client problem or personal story (story_ids empty)"
+    ],
+    "checked_at": "2026-12-15T04:20:12+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-15T04:20:12+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-15T04:20:12+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-15T04:20:18+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-17-thu.png"
+    }
+  ],
+  "learning": {
+    "references": [],
+    "reused": "Auto-improve skipped (repo not attachable this session). Contrarian opener on a belief the research challenges, then a numbered list to save, which suits her Thursday save-worthy slot.",
+    "improved": "Balanced the 'no' with what HRT is good for, so the post can't be read as anti-medication; kept all figures in the email only."
+  }
+}
