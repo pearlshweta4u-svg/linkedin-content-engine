@@ -86,7 +86,8 @@ python3 -m engine alerts <date>     # stale post / wrong or missing image
 python3 -m engine check <date>      # quality gate
 python3 -m engine email-body <date> # approval email (ALERT block first)
 python3 -m engine publish <date> --git
-python3 -m unittest                 # 56 tests, must pass before any commit
+python3 -m engine decide <date> --reply-file f --reply-at <time> --git   # also handles APPROVE ALL / APPROVE ALL EXCEPT Fri / APPROVE Wed, Thu / SKIP Fri
+python3 -m unittest                 # 68 tests, must pass before any commit
 
 # in /home/user/Linkedin-auto-improve
 python3 -m autoimprove refresh --git           # fresh numbers + comments, re-rank, playbook, push main
@@ -94,13 +95,16 @@ python3 -m autoimprove rank                    # top 10 (no network)
 python3 -m autoimprove brief <date>            # what the next post learns from
 python3 -m autoimprove import-history --days 90 --git
 python3 -m autoimprove playbook --git          # rebuild after editing LEARNINGS.md
-python3 -m unittest                            # 19 tests
+python3 -m autoimprove review --git             # insights/REVIEW.md: last 30 days vs the 30 before (--email: 3 lines)
+python3 -m unittest                            # 20 tests
 ```
 Push only to `main` in both repos: `git push origin HEAD:main` (`--git` in both tools already does this).
 
 ## 6. Changes since launch (newest first)
 | Date | Change |
 |---|---|
+| 15 Dec | 30-day review: median score 24 vs 50 the month before, reader comments halved, Fridays weakest (median 8), playbook never used (batch couldn't attach the auto-improve repo; user added it 15 Dec). Fixes: story-first Fridays (`story_ids` now BLOCK on Fri), Mon opens inside one moment, Tue as a story not a lab report; one-reply batch approval (`APPROVE ALL [EXCEPT Fri]`, `APPROVE Wed, Thu`, `SKIP Fri`); `autoimprove review` in the Tuesday 12:00 run + weekly email; weekly email asks for new client stories when fewer than 2 cases are free |
+| 15 Dec | Shweta: "Use my pictures alone. Scenic pictures are not required." All days use the `photo` template |
 | 20 Nov | New repo `Linkedin-auto-improve`: analytics + comments store, top 10, playbook, brief; generate step 1b, `learning` field, 12:00 refresh, Friday lessons. 90-day import of pre-engine posts |
 | 20 Nov | Story bank P17: her 18 Dec 2025 "I turned 40" transformation (Shweta OK'd reuse); open: 14 kg vs 20+ kg, medication framing |
 | 20 Nov | 7 more posts (Nov–Dec 2025) incl. the 18 Dec 2025 breakout; score ignores 1–2-word (CTA keyword) comments; `knowledge/profile.md` names the 18 Dec post |
@@ -128,8 +132,11 @@ Push only to `main` in both repos: `git push origin HEAD:main` (`--git` in both 
 ## 8. Open items
 - [x] Post history import finished 20 Nov (Shweta: no more posts to send). 47 posts tracked. The LinkedIn "Basic"
       export has no posts and holds private data (messages, connections, phones): never commit it.
-- [ ] **Sun 22 Nov 18:34: first generation run using the playbook.** Check that it attached `Linkedin-auto-improve`,
-      filled `learning`, and that Monday's approval email has "What this post learned from".
+- [ ] **Tue 22 Dec 04:00: first batch that should use the playbook** (repo added to the scheduled tasks 15 Dec). Check that
+      the five records have non-empty `learning.references` and the emails have "What this post learned from".
+- [ ] Case bank exhausted: on 15 Dec all 13 client cases were on cool-down. Ask Shweta for new client stories.
+- [ ] Comment replies (review item C): she replied to 1 comment in 30 days; automation option discussed 15 Dec, not decided.
+- [ ] CTA: next chat (15 Dec).
 - [ ] Re-check lesson 8 (direct-question hooks, 18 and 20 Nov) after 27 Nov.
 - [ ] Lesson 10: test a Monday family photo with no text on the image, only if Shweta agrees.
 - [ ] **CTA for Shweta (profile + posts): goal = bring in clients** (Shweta, 20 Nov: her old "comment MYSTORY/belly/

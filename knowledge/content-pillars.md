@@ -8,7 +8,7 @@ All times are Asia/Kolkata (IST). Posts go out Monday–Friday at 08:00. Nothing
 | Tue | `client_story` | Credibility | `case-bank-clients.md` (+ Fathom once it works) | When the lesson makes a factual claim |
 | Wed | `educational` | Authority | `beliefs-and-methodology.md`, explained through a client example from `case-bank-clients.md` | Yes, for any factual claim |
 | Thu | `save_worthy` | Bookmarks and shares | Current topic (last 7–30 days), told through a client problem or her own story; no numbers, links or study names in the post | **Required**, deep research (sources stay in the record and email) |
-| Fri | `health_wellness` | Awareness, healthier decisions | Credible medical sources, told through a client problem or her own story; no numbers, links or study names in the post | **Required** (sources stay in the record and email) |
+| Fri | `health_wellness` | Awareness, healthier decisions | **Story first** (since 15 Dec 2026): a personal story or client case opens the post, then credible medical sources in plain words; no numbers, links or study names in the post; `story_ids` required | **Required** (sources stay in the record and email) |
 
 ## Topic pillars (rotate, track balance in the index)
 1. **Thyroid & Hashimoto's**: conversion, antibodies, labs beyond TSH, medication timing, iodine.

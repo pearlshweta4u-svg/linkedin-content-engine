@@ -144,6 +144,8 @@ class TestQuality(unittest.TestCase):
         r = self.rec(GOOD_TEXT, category="health_wellness")
         self.assertFalse(quality.passed(quality.check(r, settings())))
         r["sources"] = [{"title": "NIH", "url": "https://ods.od.nih.gov/"}]
+        self.assertIn("story_ids empty", " ".join(quality.check(r, settings())))  # Friday is story-first (15 Dec 2026)
+        r["story_ids"] = ["P05"]
         self.assertTrue(quality.passed(quality.check(r, settings())))
 
     def test_story_and_hook_repetition(self):
@@ -167,6 +169,43 @@ class TestApproval(unittest.TestCase):
         self.assertEqual(approval.parse_reply("EDIT\n" + long)["decision"], "edit")
         self.assertEqual(approval.parse_reply("EDIT\nshorter please")["decision"], "unclear")
         self.assertEqual(approval.parse_reply("")["decision"], "unclear")
+
+
+class TestBatchReply(unittest.TestCase):
+    def test_parse(self):
+        p = approval.parse_batch_reply
+        self.assertEqual(p("APPROVE ALL"), {"all": "approve", "days": {}})
+        self.assertEqual(p("Approve all, except Fri and Mon\nthanks!"), {"all": "approve", "days": {4: "skip", 0: "skip"}})
+        self.assertEqual(p("APPROVE Wed, Thu"), {"all": None, "days": {2: "approve", 3: "approve"}})
+        self.assertEqual(p("APPROVE ALL\nSKIP Fri"), {"all": "approve", "days": {4: "skip"}})
+        self.assertEqual(p("Approve Wed\n\nOn Tue, X wrote:\n> APPROVE ALL"), {"all": None, "days": {2: "approve"}})
+        for single in ("APPROVE", "SKIP.", "APPROVE WITH EDIT\n" + "word " * 30, "approve all of them pls",
+                       "Approve all except the gut one", ""):
+            self.assertIsNone(p(single), single)
+        # single-post replies still work as before
+        self.assertEqual(approval.parse_reply("APPROVE ALL")["decision"], "unclear")
+
+    def test_apply_to_batch(self):
+        from unittest import mock
+        from engine import __main__ as cli
+        tmp = Path(tempfile.mkdtemp())
+        tue = date(2026, 12, 15)
+        days = schedule.batch_slots(tue)
+        for d in days:
+            r = make(tmp, d=d, approval_status="pending")
+            r["approval"]["requested_at"] = "2026-12-15T04:30:00+05:30"
+            store.save(r, tmp)
+        thu = store.load(schedule.post_id_for(days[2]), tmp); thu["approval_status"] = "draft"; store.save(thu, tmp)
+        fri = store.load(schedule.post_id_for(days[3]), tmp)
+        fri.update(approval_status="approved", publish_status="scheduled"); store.save(fri, tmp)
+        with mock.patch.object(store, "POSTS_DIR", tmp):
+            out = cli._apply_batch(approval.parse_batch_reply("APPROVE ALL EXCEPT Fri"), tue, "shweta", False,
+                                   "2026-12-15T06:00:00+05:30")
+        st = {d.strftime("%a"): store.load(schedule.post_id_for(d), tmp)["approval_status"] for d in days}
+        self.assertEqual(st, {"Tue": "approved", "Wed": "approved", "Thu": "draft", "Fri": "skipped", "Mon": "approved"})
+        self.assertEqual(out["unschedule"], [days[3].isoformat()])
+        self.assertEqual(cli._batch_tuesday_of(days[4]), tue)
+        self.assertEqual(cli._batch_tuesday_of(days[2]), tue)
 
 
 class TestEscaping(unittest.TestCase):

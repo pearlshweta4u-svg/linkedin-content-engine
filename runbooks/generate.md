@@ -44,12 +44,18 @@ Nothing runs from Wednesday to Monday; Zernio publishes the scheduled posts.
    - If the repo or Zernio is unavailable, carry on without it and add one line to the approval email: "Auto-improve skipped: <reason>".
 
 2. **Pick the topic**
+   **Weekly mix (15 Dec 2026 review):** her all-time top 10 are all personal or family stories told through one moment;
+   list-like posts, lab-report client posts and research-first Friday posts scored lowest (median score 8 on Fridays).
+   So every day leads with a person and a moment, and the information comes second. Details per day below.
    - Mon: one story from `story-bank-personal.md` that isn't on cool-down. Use only its verified facts. Put any missing detail into `questions_for_shweta`.
+     Prefer family and life-turning stories with **one vivid moment** (a place, a time, words someone said); work and founder stories at most 1 in 4 Mondays.
+     The hook opens inside that moment (`story_drop_in`, or a line someone actually said, if the story bank records it). No question or general-statement openers on Mondays.
    - Tue: one case from `case-bank-clients.md`. Respect its confounders and caveats. Fathom (if the connector works) may add verbatim phrasing; anonymize it.
+     **Tell it as a story about a woman, not a lab report:** one turning moment, at most one lab value in the whole post, the result told as what changed in her life (what she could do again, how she felt), then one memorable line. A test result can be part of the story but never the hook.
    - Wed: one concept from `beliefs-and-methodology.md` / the pillars, **explained through a client example** from `case-bank-clients.md` (anonymized, verified facts only; put its id in `story_ids`). The idea leads; the client example shows it in real life. Research any factual claim. (Shweta, 18 Nov 2026.) A case used as a Wed/Thu example rests 14 days (`example_cooldown_days`); a full Tuesday story still rests 56.
    - Thu: **use the `deep-research` skill** (anthropic-skills:deep-research). Find a development from the last 7–30 days relevant to her pillars (a new study, guideline, Indian health news). Pick a save-worthy format (checklist, step-by-step, mistakes).
      **In the post (Shweta, 18 Nov 2026): no exact numbers, no links, no study or journal names.** Say what the research means in plain words ("most women", "in your forties", "newer guidance says") and relate it to a client problem or her own story (add the C/P id to `story_ids`). The research goes in `sources` and the approval email only. List numbering (1. 2. 3.) is fine. `engine check` blocks digits, links and citation phrases on Thursdays.
-   - Fri: **use the `deep-research` skill**. Pick one general-health topic (see the Friday pool), sourced from credible bodies. State evidence strength honestly, in words.
+   - Fri: **story first (15 Dec 2026).** First choose a free personal story (P) or client case (C), then the general-health topic it naturally raises (see the Friday pool), then **use the `deep-research` skill** on that topic. Post order: two or three lines of the story (a moment), what the evidence says in plain words, one practical step, then a question about the reader's own life. `story_ids` is required on Fridays (`engine check` blocks without it). If no story fits a well-sourced topic, change the topic, not the facts. State evidence strength honestly, in words.
      **Same rule as Thursday (Shweta, 20 Nov 2026): no exact numbers, no links, no study or journal names in the post.** Say what the evidence means in plain words and relate it to a client problem or her own story (C/P id in `story_ids`). Sources stay in `sources` and the approval email. `engine check` blocks digits, links and citation phrases on Fridays too.
    - If research doesn't support the planned angle, change the angle. Never stretch the evidence.
 

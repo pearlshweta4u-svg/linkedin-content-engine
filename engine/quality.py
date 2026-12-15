@@ -192,7 +192,9 @@ def check(record: dict, settings: dict, history: list[dict] | None = None) -> li
         if nums:
             issues.append(f"BLOCK: {day} post has exact numbers ({', '.join(nums[:5])}); use plain words (\"most\", \"in your forties\")")
         if not ids:
-            issues.append(f"WARN: {day} post isn't linked to a client problem or personal story (story_ids empty)")
+            # Friday is story-first since 15 Dec 2026 (Fridays scored lowest for five weeks): a story is required.
+            level = "BLOCK" if cat == "health_wellness" else "WARN"
+            issues.append(f"{level}: {day} post isn't linked to a client problem or personal story (story_ids empty)")
 
     # Repetition against history
     history = [h for h in (history or []) if h.get("post_id") != record.get("post_id")]

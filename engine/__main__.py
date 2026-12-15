@@ -87,6 +87,8 @@ def cmd_email_body(a):
         "  APPROVE WITH EDIT      (then paste your full edited post below; published as you wrote it)",
         "  EDIT                   (then paste the full post or describe changes; I'll revise and re-send)",
         "  SKIP                   (no post in this slot)",
+        "  APPROVE ALL            (approves every post in this week's batch with one reply; also works:",
+        "                          APPROVE ALL EXCEPT Fri  /  APPROVE Wed, Thu  /  SKIP Fri)",
         f"Approve by {deadline}. Once approved it is scheduled to go live at 08:00 IST on {rec['weekday']} {rec['date']};",
         "if it isn't approved by then, it is skipped.",
         "", "=" * 60, "", rec["final"], "", "=" * 60, "",
@@ -199,9 +201,70 @@ def cmd_mark(a):
     print("ok")
 
 
+def _batch_tuesday_of(d: date) -> date:
+    """The batch a slot belongs to: Tue-Fri -> that week's Tuesday; Monday -> the Tuesday before."""
+    return d - timedelta(days=(d.weekday() - 1) % 7)
+
+
+def _apply_batch(batch: dict, tuesday: date, by: str, git: bool, reply_at: str | None = None) -> dict:
+    """Apply an APPROVE ALL / APPROVE Wed, Thu / SKIP Fri reply to every post in one batch.
+
+    Approves only posts that are `pending` (passed the quality gate and were emailed). Never touches a
+    published post. A skip of an already-scheduled post is reported in `unschedule` for the run to cancel
+    with `engine unschedule`. With reply_at, posts emailed after the reply are left alone."""
+    ts = now_ist().isoformat(timespec="seconds")
+    out = {"batch": tuesday.isoformat(), "applied": [], "unchanged": [], "unschedule": []}
+    for d in schedule.batch_slots(tuesday):
+        rec = store.load(schedule.post_id_for(d))
+        act = batch["days"].get(d.weekday(), batch["all"])
+        if rec is None or act is None:
+            continue
+        pid = rec["post_id"]
+        req = rec["approval"].get("requested_at")
+        if rec["publish_status"] == "published":
+            out["unchanged"].append({"post_id": pid, "why": "already published"}); continue
+        if reply_at and (not req or req > reply_at):
+            out["unchanged"].append({"post_id": pid, "why": "emailed after this reply"}); continue
+        if act == "approve":
+            if rec["approval_status"] != "pending" or not req:
+                out["unchanged"].append({"post_id": pid, "why": f"not waiting for approval ({rec['approval_status']})"}); continue
+            rec["approval_status"] = "approved"
+            if rec["publish_status"] != "failed":
+                rec["publish_status"] = "not_ready"
+        else:
+            if rec["approval_status"] == "skipped":
+                out["unchanged"].append({"post_id": pid, "why": "already skipped"}); continue
+            if rec["publish_status"] == "scheduled":
+                out["unschedule"].append(d.isoformat())
+            rec["approval_status"] = "skipped"
+            if rec["publish_status"] in ("not_ready", "failed"):
+                rec["publish_status"] = "skipped"
+        rec["approval"].update(decided_at=ts, decided_by=by, channel="email", note="batch reply")
+        store.log_event(rec, f"decision_{act}", by=by, via="batch_reply")
+        _git_persist(git)(rec, f"{pid}: {act} (batch reply)")
+        out["applied"].append({"post_id": pid, "decision": act})
+    return out
+
+
+def cmd_decide_batch(a):
+    body = open(a.reply_file, encoding="utf-8").read() if a.reply_file else sys.stdin.read()
+    batch = approval.parse_batch_reply(body)
+    if batch is None:
+        _print({"decision": "unclear", "applied": False,
+                "note": "not a batch reply; use APPROVE ALL, APPROVE ALL EXCEPT Fri, APPROVE Wed, Thu or SKIP Fri"})
+        return
+    t = _date(a.tuesday) if a.tuesday else schedule.batch_tuesday(now_ist().date())
+    _print({"decision": "batch", **_apply_batch(batch, t, a.by, a.git, a.reply_at)})
+
+
 def cmd_decide(a):
     rec = store.load(schedule.post_id_for(_date(a.date))) or sys.exit("no record")
     body = open(a.reply_file, encoding="utf-8").read() if a.reply_file else sys.stdin.read()
+    batch = approval.parse_batch_reply(body)
+    if batch is not None:  # "APPROVE ALL" etc. in any post's thread applies to that post's whole batch
+        _print({"decision": "batch", **_apply_batch(batch, _batch_tuesday_of(_date(rec["date"])), a.by, a.git,
+                                                     getattr(a, "reply_at", None))})
+        return
     res = approval.parse_reply(body)
     ts = now_ist().isoformat(timespec="seconds")
     if rec["publish_status"] == "published":
@@ -501,7 +564,8 @@ def main(argv=None):
     sp = sub.add_parser("unschedule"); sp.add_argument("date"); g(sp); sp.set_defaults(f=cmd_unschedule)
     sp = sub.add_parser("alerts"); sp.add_argument("date"); sp.set_defaults(f=cmd_alerts)
     sp = sub.add_parser("mark"); sp.add_argument("date"); sp.add_argument("what", choices=["approval-requested", "reminded"]); sp.add_argument("--message-id", help="Gmail message id returned by send_message"); g(sp); sp.set_defaults(f=cmd_mark)
-    sp = sub.add_parser("decide"); sp.add_argument("date"); sp.add_argument("--reply-file"); sp.add_argument("--by", default="shweta"); g(sp); sp.set_defaults(f=cmd_decide)
+    sp = sub.add_parser("decide"); sp.add_argument("date"); sp.add_argument("--reply-file"); sp.add_argument("--by", default="shweta"); sp.add_argument("--reply-at", help="ISO time the reply was sent (batch replies skip posts emailed after it)"); g(sp); sp.set_defaults(f=cmd_decide)
+    sp = sub.add_parser("decide-batch"); sp.add_argument("--reply-file"); sp.add_argument("--tuesday", help="batch Tuesday (default: this week's)"); sp.add_argument("--by", default="shweta"); sp.add_argument("--reply-at"); g(sp); sp.set_defaults(f=cmd_decide_batch)
     sp = sub.add_parser("publish"); sp.add_argument("date"); sp.add_argument("--dry-run", action="store_true"); sp.add_argument("--now"); sp.add_argument("--via", choices=["api", "composio"], default="api"); g(sp); sp.set_defaults(f=cmd_publish)
     sp = sub.add_parser("record"); sp.add_argument("date"); sp.add_argument("outcome", choices=["published", "failed", "ambiguous"]); sp.add_argument("--urn"); sp.add_argument("--error"); g(sp); sp.set_defaults(f=cmd_record)
     sp = sub.add_parser("mark-published"); sp.add_argument("date"); sp.add_argument("--url", required=True); g(sp); sp.set_defaults(f=cmd_resolve)
