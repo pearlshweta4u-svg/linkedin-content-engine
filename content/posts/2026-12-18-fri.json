@@ -185,6 +185,11 @@
       "at": "2026-12-15T08:02:42+05:30",
       "event": "decision_approve",
       "by": "shweta"
+    },
+    {
+      "at": "2026-12-15T08:03:01+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -192,7 +197,7 @@
     "reused": "Auto-improve skipped (repo not attachable this session). Her own habit as a story drop-in, then plain evidence and a short how-to list.",
     "improved": "Spelled out what the habit won't do (belly fat, treating PCOS) and the medicine caution, so the advice stays honest."
   },
-  "image_public_url": "https://media.zernio.com/temp/1797288762809_f1686f18632d5426_2026-12-18-fri.png",
+  "image_public_url": "https://media.zernio.com/temp/1797301979802_9b94f19e53c9e7cd_2026-12-18-fri.png",
   "drive_file_id": "14BNN6VbnRbeUsHmtt3HIqTawBn98EMHJ",
   "zernio_validation": {
     "valid": true,
@@ -206,7 +211,7 @@
       "size": 4130611,
       "code": null
     },
-    "checked_at": "2026-12-15T04:22:44+05:30",
+    "checked_at": "2026-12-15T08:03:01+05:30",
     "text_sha": "adab199318cba27e",
     "image_path": "content/images/2026-12-18-fri.png"
   }
