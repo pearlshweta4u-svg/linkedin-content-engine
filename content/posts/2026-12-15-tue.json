@@ -114,7 +114,19 @@
     }
   ],
   "errors": [],
-  "analytics": {},
+  "analytics": {
+    "impressions": 416,
+    "reach": 296,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "sends": 0,
+    "engagementRate": 0.72,
+    "reactions": 3,
+    "reposts": 0,
+    "updated_at": "2026-12-15T12:02:14+05:30"
+  },
   "history": [
     {
       "at": "2026-12-15T04:12:52+05:30",
