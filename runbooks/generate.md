@@ -21,7 +21,9 @@ Nothing runs from Wednesday to Monday; Zernio publishes the scheduled posts.
    - Budget: Tuesday's post must be emailed before ~07:00 so she can approve it before 08:00. If time is short, write
      Tuesday's post fully first and leave the rest for the 05:00 approvals run, which finishes any missing posts.
 
-0b. **Scene look-ahead** (Shweta, 10 Nov 2026: "let me know 24 hours before"). After choosing this batch's Thursday and
+**Update (Shweta, 15 Dec 2026, replying to the scene-photo request): "Use my pictures alone. Scenic pictures are not required."** From the next batch, every day (Thursday and Friday too) uses the `photo` template with her own photos from the album, and the scene look-ahead email in 0b is no longer sent. If she later says otherwise, follow her newer instruction.
+
+0b. **Scene look-ahead (paused 15 Dec 2026, see above)** (Shweta, 10 Nov 2026: "let me know 24 hours before"). After choosing this batch's Thursday and
     Friday scenes, check `engine history` → `scenes_unused_28d`. If fewer than 2 unused scenes will be left for **next**
     week's Thursday/Friday, email both addresses in this run:
     - subject `[LinkedIn] Need more scene photos for Thursday/Friday`;
@@ -79,7 +81,7 @@ Nothing runs from Wednesday to Monday; Zernio publishes the scheduled posts.
      4. `image_spec`: `{"template":"photo","photo":"content/photos/album-<n>.jpg","eyebrow" (1–3 words),"title" (serif headline that raises the question, ≤60 chars),"subtitle" (optional italic tease, ≤45 chars),"photo_right" (px; move until her face is clear of the cream panel, typically -200 to -350),"photo_scale" (~1.1–1.2),"alt"}`.
         **Less text, no answers** (Shweta, 10 Nov 2026): no list items, at most 18 words in total. The image creates curiosity; the solution stays in the post. Good: "Normal report. Still exhausted?" Bad: anything that lists the steps.
      5. Check that her face isn't under the cream panel and that the phone preview is readable.
-   - **Thursday and Friday: no photos of Shweta or other people** (Shweta, 10 Nov 2026). Use the `scene` template with a photo from `content/photos/scenes/` (see its README for the mood of each):
+   - *Superseded 15 Dec 2026 (Shweta: "Use my pictures alone. Scenic pictures are not required."): Thursday and Friday now use her own photos like the other days. Old rule kept for reference:* **Thursday and Friday: no photos of Shweta or other people** (Shweta, 10 Nov 2026). Use the `scene` template with a photo from `content/photos/scenes/` (see its README for the mood of each):
      `{"template":"scene","photo":"content/photos/scenes/<file>.jpg","focus":"<css position, e.g. 40% center>","text_position":"top|bottom","eyebrow","title" (≤60),"subtitle" (≤45),"alt"}`, with no list items and at most 18 words. Look at the render: the text must sit on the darker part and stay readable on a phone.
    - Fallback designed cards only when no photo or scene fits (Thu/Fri, or when no suitable photo): Mon/Tue `story` (a headline echoing the hook plus a one-line takeaway), Wed `steps` (2–4 short steps), Thu `checklist` (portrait 1080×1350, up to 7 one-line items of ≤45 characters), Fri `story` (a headline and one plain line; no numbers, since 20 Nov 2026). Cards are square 1080×1080 so they're readable on phones.
    - Check mobile legibility: `python3 -c "from engine import images; images.phone_preview('content/images/<id>.png','/tmp/p.png')"` and look at /tmp/p.png (360px wide = a phone feed). Body text must be easy to read there.
