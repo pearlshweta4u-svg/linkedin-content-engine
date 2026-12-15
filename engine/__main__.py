@@ -530,6 +530,31 @@ def cmd_fetch_analytics(a):
     _print(out)
 
 
+def cmd_comments(a):
+    """Read-only: Shweta's unanswered reader comments on a published post (for the reply-draft email)."""
+    from . import comments, zernio
+    rec = store.load(schedule.post_id_for(_date(a.date))) or sys.exit("no record")
+    urn = (rec.get("linkedin") or {}).get("urn")
+    if rec["publish_status"] != "published" or not urn:
+        _print({"post_id": rec["post_id"], "result": "not_published", "comments": []})
+        return
+    acct = (load_settings().get("zernio") or {}).get("account_id") or sys.exit("zernio.account_id not set")
+    sent = set((rec.get("comment_digest") or {}).get("ids") or []) if a.new_only else set()
+    out = comments.unanswered(zernio.Client().post_comments(acct, urn), sent)
+    _print({"post_id": rec["post_id"], "url": (rec.get("linkedin") or {}).get("url"), "count": len(out), "comments": out})
+
+
+def cmd_mark_comments(a):
+    rec = store.load(schedule.post_id_for(_date(a.date))) or sys.exit("no record")
+    d = rec.setdefault("comment_digest", {"ids": [], "emails": []})
+    d["ids"] = sorted(set(d.get("ids") or []) | set(a.ids))
+    d.setdefault("emails", []).append({"at": now_ist().isoformat(timespec="seconds"), "message_id": a.message_id,
+                                       "count": len(a.ids)})
+    store.log_event(rec, "comment_digest_sent", count=len(a.ids))
+    _git_persist(a.git)(rec, f"{rec['post_id']}: comment reply drafts sent ({len(a.ids)})")
+    print("ok")
+
+
 def cmd_analytics(a):
     rec = store.load(schedule.post_id_for(_date(a.date))) or sys.exit("no record")
     for k in ("impressions", "reactions", "comments", "reposts"):
@@ -566,6 +591,8 @@ def main(argv=None):
     sp = sub.add_parser("mark"); sp.add_argument("date"); sp.add_argument("what", choices=["approval-requested", "reminded"]); sp.add_argument("--message-id", help="Gmail message id returned by send_message"); g(sp); sp.set_defaults(f=cmd_mark)
     sp = sub.add_parser("decide"); sp.add_argument("date"); sp.add_argument("--reply-file"); sp.add_argument("--by", default="shweta"); sp.add_argument("--reply-at", help="ISO time the reply was sent (batch replies skip posts emailed after it)"); g(sp); sp.set_defaults(f=cmd_decide)
     sp = sub.add_parser("decide-batch"); sp.add_argument("--reply-file"); sp.add_argument("--tuesday", help="batch Tuesday (default: this week's)"); sp.add_argument("--by", default="shweta"); sp.add_argument("--reply-at"); g(sp); sp.set_defaults(f=cmd_decide_batch)
+    sp = sub.add_parser("comments"); sp.add_argument("date"); sp.add_argument("--new-only", action="store_true", help="leave out comments already sent in a digest"); sp.set_defaults(f=cmd_comments)
+    sp = sub.add_parser("mark-comments"); sp.add_argument("date"); sp.add_argument("--ids", nargs="+", required=True); sp.add_argument("--message-id"); g(sp); sp.set_defaults(f=cmd_mark_comments)
     sp = sub.add_parser("publish"); sp.add_argument("date"); sp.add_argument("--dry-run", action="store_true"); sp.add_argument("--now"); sp.add_argument("--via", choices=["api", "composio"], default="api"); g(sp); sp.set_defaults(f=cmd_publish)
     sp = sub.add_parser("record"); sp.add_argument("date"); sp.add_argument("outcome", choices=["published", "failed", "ambiguous"]); sp.add_argument("--urn"); sp.add_argument("--error"); g(sp); sp.set_defaults(f=cmd_record)
     sp = sub.add_parser("mark-published"); sp.add_argument("date"); sp.add_argument("--url", required=True); g(sp); sp.set_defaults(f=cmd_resolve)

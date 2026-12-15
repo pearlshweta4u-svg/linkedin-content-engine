@@ -208,6 +208,24 @@ class TestBatchReply(unittest.TestCase):
         self.assertEqual(cli._batch_tuesday_of(days[2]), tue)
 
 
+class TestCommentDrafts(unittest.TestCase):
+    def test_unanswered(self):
+        from engine import comments
+        me = {"name": "Shweta Mehta", "isOwner": True}
+        raw = [
+            {"id": "1", "message": "This is so true for me", "createdTime": "2026-12-15T09:00", "from": {"name": "Asha K", "headline": "Doctor"}},
+            {"id": "2", "message": "Loved it", "createdTime": "2026-12-15T08:30", "from": {"name": "Ravi"}},
+            {"id": "3", "message": "Answered already please", "createdTime": "2026-12-15T08:40", "from": {"name": "Meena"},
+             "replies": [{"id": "3a", "message": "Thank you!", "from": me}]},
+            {"id": "4", "message": "My own comment here", "createdTime": "2026-12-15T08:50", "from": me},
+            {"id": "5", "message": "Hidden spam comment", "createdTime": "2026-12-15T08:55", "from": {"name": "X"}, "isHidden": True},
+        ]
+        out = comments.unanswered(raw)
+        self.assertEqual([c["id"] for c in out], ["2", "1"])
+        self.assertEqual((out[0]["short"], out[1]["first_name"], out[1]["headline"]), (True, "Asha", "Doctor"))
+        self.assertEqual([c["id"] for c in comments.unanswered(raw, {"2"})], ["1"])
+
+
 class TestEscaping(unittest.TestCase):
     def test_reserved_and_hashtags(self):
         out = escape_commentary("TSH (thyroid) 50% #Hashimotos *bold* email@x")

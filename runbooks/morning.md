@@ -44,6 +44,15 @@ It is safe to run any number of times.
 
 4. **11:00 run only: last call** if anything is still pending: a short new email "Last call: <dates> will be skipped at 12:00 unless approved."
 
+4b. **10:00 and 11:00 runs only: reply drafts for Tuesday's comments** (15 Dec 2026, review item C, option 3: replies in the first hours lift comments and reach, and she had replied to 1 comment in 30 days). Only if today's Tuesday post is `published`:
+   - `python3 -m engine comments <Tuesday date> --new-only` (read-only Zernio call). It lists reader comments she hasn't answered and that weren't in an earlier digest. If `count` is 0, do nothing.
+   - Draft one reply per comment in her voice (`knowledge/voice-and-style.md`): 1–3 short sentences, warm and specific to what they wrote, first name if given. Ask a follow-up question when it fits (it keeps the conversation going). A 1–2-word comment ("Loved it") gets a short thank-you.
+   - Same rules as posts: no invented facts, stories or numbers, no medical advice to an individual, no dosing, never discourage medication. A comment asking for personal health advice: draft "Happy to talk about this. Could you send me a DM?" and nothing more. If the headline shows a clinician adding a caution, thank them and agree with the safety point. No selling, no links.
+   - Run each draft through the Humanizer.
+   - Email both addresses (new email, from trainwithshweta@gmail.com), subject `[LinkedIn] Reply drafts for today's comments (<n>)`. Body: the post URL, then for each comment `<first name>: "<comment>"` and below it `Suggested reply: <draft>`. Close with: "Copy the ones you like into LinkedIn yourself. Replying in the first few hours helps the post most." Don't reply on LinkedIn or through Zernio yourself.
+   - `python3 -m engine mark-comments <Tuesday date> --ids <the comment ids> --message-id <id from send_message> --git` (the 11:00 run then sends only newer comments).
+   - Commenter names go only in the email, never in a file or commit.
+
 5. Composio is the text-only fallback publisher and can't schedule: if `publisher` isn't `zernio`, email Shweta that this week's posts can't be scheduled ahead and stop.
 
 6. **12:00 run only**: `python3 -m engine expire-batch --git` (every batch post still not approved is skipped for good), then `python3 -m engine fetch-analytics --git` (impressions, reach, reactions, comments, shares, saves for posts from the last 30 days, via Zernio).

@@ -172,6 +172,22 @@ class Client:
         return self._json("GET", f"/v1/accounts/{account_id}/linkedin-post-analytics?{q}").get("analytics", {})
 
 
+    def post_comments(self, account_id: str, urn: str, max_pages: int = 10) -> list[dict]:
+        """Read-only: all top-level comments (with nested replies) on one LinkedIn post."""
+        out, cursor = [], None
+        for _ in range(max_pages):
+            q = {"accountId": account_id, "limit": 50}
+            if cursor:
+                q["cursor"] = cursor
+            data = self._json("GET", f"/v1/inbox/comments/{urllib.parse.quote(urn, safe='')}?{urllib.parse.urlencode(q)}")
+            out.extend(data.get("comments") or [])
+            page = data.get("pagination") or {}
+            cursor = page.get("cursor")
+            if not page.get("hasMore") or not cursor:
+                break
+        return out
+
+
 import urllib.parse  # noqa: E402  (used above; kept at end for readability of the module head)
 
 
