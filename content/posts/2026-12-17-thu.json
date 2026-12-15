@@ -162,6 +162,11 @@
       "at": "2026-12-15T08:02:41+05:30",
       "event": "decision_approve",
       "by": "shweta"
+    },
+    {
+      "at": "2026-12-15T08:02:58+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -169,7 +174,7 @@
     "reused": "Auto-improve skipped (repo not attachable this session). Contrarian opener on a belief the research challenges, then a numbered list to save, which suits her Thursday save-worthy slot.",
     "improved": "Balanced the 'no' with what HRT is good for, so the post can't be read as anti-medication; kept all figures in the email only."
   },
-  "image_public_url": "https://media.zernio.com/temp/1797288653856_cee08b94e6b47579_2026-12-17-thu.png",
+  "image_public_url": "https://media.zernio.com/temp/1797301976407_9244f869405bf824_2026-12-17-thu.png",
   "drive_file_id": "1-5UquAUFtGPeNAMLZtU3trNLCCICLUHW",
   "zernio_validation": {
     "valid": true,
@@ -183,7 +188,7 @@
       "size": 5261352,
       "code": null
     },
-    "checked_at": "2026-12-15T04:20:56+05:30",
+    "checked_at": "2026-12-15T08:02:58+05:30",
     "text_sha": "de8bed53d180daa8",
     "image_path": "content/images/2026-12-17-thu.png"
   }
