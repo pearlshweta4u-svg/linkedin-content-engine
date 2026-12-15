@@ -93,6 +93,9 @@ def cmd_email_body(a):
         "if it isn't approved by then, it is skipped.",
         "", "=" * 60, "", rec["final"], "", "=" * 60, "",
     ]
+    if rec.get("cta"):
+        lines += [f"Call to action: template {rec['cta'].get('template')} (knowledge/cta.md).",
+                  f"First comment, posted automatically when the post goes live: {rec['cta'].get('first_comment')}", ""]
     if rec.get("image_path"):
         lines.append(f"Image: {rec['image_path']}")
         if rec.get("drive_file_id"):
@@ -461,7 +464,7 @@ def cmd_validate(a):
         path = ROOT / rec["image_path"]
         url = c.upload_image("", path.read_bytes(), zernio.guess_type(str(path)), path.name)
         rec["image_public_url"] = url
-    res = c.validate_post(acct, rec["final"], url)
+    res = c.validate_post(acct, rec["final"], url, (rec.get("cta") or {}).get("first_comment"))
     media = c.validate_media(url) if url else None
     ok = res["valid"] and (media is None or media.get("valid", False))
     rec["zernio_validation"] = {"valid": ok, "post_errors": res["errors"], "post_warnings": res["warnings"],

@@ -97,7 +97,7 @@ python3 -m engine email-body <date> # approval email (ALERT block first)
 python3 -m engine publish <date> --git
 python3 -m engine decide <date> --reply-file f --reply-at <time> --git   # also handles APPROVE ALL / APPROVE ALL EXCEPT Fri / APPROVE Wed, Thu / SKIP Fri
 python3 -m engine comments <date> --new-only   # unanswered reader comments (read-only), for the 10:00/11:00 reply drafts
-python3 -m unittest                 # 69 tests, must pass before any commit
+python3 -m unittest                 # 72 tests, must pass before any commit
 
 # in /home/user/Linkedin-auto-improve
 python3 -m autoimprove refresh --git           # fresh numbers + comments, re-rank, playbook, push main
@@ -113,6 +113,7 @@ Push only to `main` in both repos: `git push origin HEAD:main` (`--git` in both 
 ## 6. Changes since launch (newest first)
 | Date | Change |
 |---|---|
+| 15 Dec | **CTA live from the 22 Dec batch**: Shweta's four templates in `knowledge/cta.md` (A short, B after client story, C keyword = off, D spots = only with her written confirmation); Tue B/A, Fri A/D, none Mon/Wed/Thu, max 2 per batch; link only in Zernio's first comment (`cta.first_comment` → `platformSpecificData.firstComment`); `engine check` blocks links in posts, comment-keyword asks, Monday CTAs. `profile.md`: 4-month programme, retest every 2 months, 10 new clients a month, 567 women / 5 years |
 | 15 Dec | 30-day review: median score 24 vs 50 the month before, reader comments halved, Fridays weakest (median 8), playbook never used (batch couldn't attach the auto-improve repo; user added it 15 Dec). Fixes: story-first Fridays (`story_ids` now BLOCK on Fri), Mon opens inside one moment, Tue as a story not a lab report; one-reply batch approval (`APPROVE ALL [EXCEPT Fri]`, `APPROVE Wed, Thu`, `SKIP Fri`); Tuesday comment reply drafts emailed at 10:00/11:00 (morning step 4b); `autoimprove review` in the Tuesday 12:00 run + weekly email; weekly email asks for new client stories when fewer than 2 cases are free |
 | 15 Dec | Shweta: "Use my pictures alone. Scenic pictures are not required." All days use the `photo` template |
 | 20 Nov | New repo `Linkedin-auto-improve`: analytics + comments store, top 10, playbook, brief; generate step 1b, `learning` field, 12:00 refresh, Friday lessons. 90-day import of pre-engine posts |
@@ -150,13 +151,9 @@ Push only to `main` in both repos: `git push origin HEAD:main` (`--git` in both 
       the five records have non-empty `learning.references` and the emails have "What this post learned from".
 - [ ] Case bank exhausted: on 15 Dec all 13 client cases were on cool-down. Ask Shweta for new client stories.
 - [x] Comment replies (review item C): option 3 chosen 15 Dec. The 10:00/11:00 Tuesday runs email reply drafts for Tuesday's post (`engine comments`, `mark-comments`, morning step 4b). Option 2 (drafts every posting day, about 5 extra short runs a week) needs Shweta's OK.
-- [ ] CTA: next chat (15 Dec).
+- [x] CTA templates from Shweta (15 Dec) implemented. Still open: her LinkedIn headline + About text (for new drafts), Premium yes/no (custom profile button), "LinkedIn" as a lead source in the Sales Master Tracker, Featured section with the booking link.
 - [ ] Re-check lesson 8 (direct-question hooks, 18 and 20 Nov) after 27 Nov.
 - [ ] Lesson 10: test a Monday family photo with no text on the image, only if Shweta agrees.
-- [ ] **CTA for Shweta (profile + posts): goal = bring in clients** (Shweta, 20 Nov: her old "comment MYSTORY/belly/
-      cycle" keyword CTAs brought no clients). Proposal sent 20 Nov; still waiting for: capacity (24 clients vs cap
-      20: book a call or waitlist?), the action and its links (booking link / WhatsApp / website / newsletter), which
-      offer to mention (15-day trial?), frequency, Premium yes/no, current headline + About text, prospect tracking.
 - [ ] Watch whether new `claude/*` branches still appear after the CLAUDE.md rule 8 change.
 - [ ] Monday 16 Nov questions still open: 10-week cut detail; "same tools" accuracy.
 - [ ] `docs/TODO.md`: LinkedIn API backup token, `knowledge/gaps.md` answers, quarterly review.

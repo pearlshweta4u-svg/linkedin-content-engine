@@ -85,10 +85,9 @@ class Client:
         return pre["publicUrl"]
 
     def create_post(self, account_id: str, commentary: str, image_url: str | None = None,
-                    image_alt: str | None = None, idempotency_key: str | None = None):
+                    image_alt: str | None = None, idempotency_key: str | None = None, first_comment: str | None = None):
         """Publish now. Returns (platform_post_id, url). Raises PublishError on failure."""
-        body = {"content": commentary, "publishNow": True,
-                "platforms": [{"platform": "linkedin", "accountId": account_id}]}
+        body = {"content": commentary, "publishNow": True, "platforms": [_target(account_id, first_comment)]}
         if image_url:
             item = {"type": "image", "url": image_url}
             if image_alt:
@@ -110,13 +109,13 @@ class Client:
 
     def schedule_post(self, account_id: str, commentary: str, scheduled_for: str, timezone: str = "Asia/Kolkata",
                       image_url: str | None = None, image_alt: str | None = None,
-                      idempotency_key: str | None = None) -> dict:
+                      idempotency_key: str | None = None, first_comment: str | None = None) -> dict:
         """Schedule a post for a future local time (Tuesday batch, 2 Dec 2026). Zernio publishes it
         at that time with no further run. `scheduled_for` is wall-clock 'YYYY-MM-DDTHH:MM:SS' in
         `timezone`. Returns {"zernio_post_id", "status", "scheduled_for"}. A time already passed
         publishes at once (Zernio behaviour), so callers publish-now instead for past slots."""
         body = {"content": commentary, "scheduledFor": scheduled_for, "timezone": timezone,
-                "platforms": [{"platform": "linkedin", "accountId": account_id}]}
+                "platforms": [_target(account_id, first_comment)]}
         if image_url:
             item = {"type": "image", "url": image_url}
             if image_alt:
@@ -147,10 +146,11 @@ class Client:
         return {"status": status, "urn": urn, "url": t.get("platformPostUrl") or (post_url(urn) if urn else None),
                 "error": t.get("errorMessage")}
 
-    def validate_post(self, account_id: str, commentary: str, image_url: str | None = None) -> dict:
+    def validate_post(self, account_id: str, commentary: str, image_url: str | None = None,
+                      first_comment: str | None = None) -> dict:
         """Zernio dry-run of the full post pipeline (no publishing). Returns
         {"valid": bool, "errors": [...], "warnings": [...], "raw": {...}}."""
-        body = {"content": commentary, "platforms": [{"platform": "linkedin", "accountId": account_id}]}
+        body = {"content": commentary, "platforms": [_target(account_id, first_comment)]}
         if image_url:
             body["mediaItems"] = [{"type": "image", "url": image_url}]
         try:
@@ -189,6 +189,14 @@ class Client:
 
 
 import urllib.parse  # noqa: E402  (used above; kept at end for readability of the module head)
+
+
+def _target(account_id: str, first_comment: str | None = None) -> dict:
+    """LinkedIn platform entry; the CTA link rides in Zernio's firstComment (posted right after publishing)."""
+    t = {"platform": "linkedin", "accountId": account_id}
+    if first_comment:
+        t["platformSpecificData"] = {"firstComment": first_comment}
+    return t
 
 
 def guess_type(path: str) -> str:

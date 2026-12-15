@@ -30,9 +30,9 @@ After her second pregnancy, with a demanding career, she gained significant weig
 
 ## Business [SM][ME]
 - Audience: women aged **30–50** (decided by [SM]); educated, busy, urban, Indian; living with PCOS, thyroid, Hashimoto's or other hormonal health issues.
-- Signature offer: 6-month coaching programme, **₹60,000** [SM]. Entry point: a paid 15-day trial. Prices are not to appear in posts unless Shweta asks.
-- About 24 active clients, which is above the cap of 20 she set herself. [ME]
-- Weekly check-ins; a WhatsApp support team; lab retests at month 3. [ME]
+- **Current offer (Shweta, 15 Dec 2026, in her CTA templates; see `cta.md`):** the "Report to Results System", a **4-month 1:1 programme**: weekly calls with her, WhatsApp support Monday to Saturday, a **retest every 2 months**. She takes **10 new clients a month**. Booking: 30-minute call at https://trainwithshweta.in/start. She has coached **567 women over 5 years** (thyroid, PCOS, perimenopause, prediabetes).
+- Older notes, superseded by the line above where they differ: 6-month coaching programme, **₹60,000** [SM]; entry point a paid 15-day trial; lab retests at month 3; about 24 active clients against a self-set cap of 20 [ME]. Prices are not to appear in posts unless Shweta asks.
+- Weekly check-ins; a WhatsApp support team. [ME]
 - A team is growing around her: a junior nutritionist, an Instagram consultant, interns, and a sleep specialist she consults. [ME]
 - Discovery-call trend: prospects increasingly book with **hair fall** as their first complaint. [ME]
 

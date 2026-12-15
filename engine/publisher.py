@@ -150,7 +150,8 @@ def run(d: date, now: datetime, settings: dict, client: Client | None = None,
         if backend == "zernio":
             from . import zernio
             urn, url = client.create_post(author, rec["final"], image_ref, rec.get("image_alt"),
-                                          idempotency_key=zernio.idempotency_key(rec["post_id"]))
+                                          idempotency_key=zernio.idempotency_key(rec["post_id"]),
+                                          **_first_comment(rec))
         else:
             urn = client.create_post(author, rec["final"], image_ref, rec.get("image_alt"))
             url = post_url(urn)
@@ -276,7 +277,7 @@ def schedule_run(d: date, now: datetime, settings: dict, client=None, posts_dir:
             ipath = ROOT / rec["image_path"]
             image_ref = client.upload_image(author, ipath.read_bytes(), zernio.guess_type(str(ipath)), ipath.name)
         res = client.schedule_post(author, rec["final"], wall, "Asia/Kolkata", image_ref, rec.get("image_alt"),
-                                   idempotency_key=zernio.idempotency_key(rec["post_id"]))
+                                   idempotency_key=zernio.idempotency_key(rec["post_id"]), **_first_comment(rec))
     except LinkedInError as e:
         rec["errors"].append({"at": now.isoformat(timespec="seconds"), "status": e.status, "message": str(e),
                               "body": (e.body or "")[:500]})
@@ -350,3 +351,9 @@ def unschedule(d: date, now: datetime, client=None, posts_dir: Path | None = Non
     store.log_event(rec, "unscheduled", zernio_post_id=rec["zernio"]["post_id"])
     persist(rec, f"{rec['post_id']}: unscheduled (skipped)")
     return {"result": "unscheduled", "post_id": rec["post_id"]}
+
+
+def _first_comment(rec: dict) -> dict:
+    """{'first_comment': ...} when the post has a CTA (knowledge/cta.md), else {} (keeps older clients/fakes working)."""
+    fc = (rec.get("cta") or {}).get("first_comment")
+    return {"first_comment": fc} if fc else {}

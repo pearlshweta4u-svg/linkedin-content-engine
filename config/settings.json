@@ -62,5 +62,22 @@
       "educational"
     ],
     "local_dir": "content/photos"
+  },
+  "cta": {
+    "url": "https://trainwithshweta.in/start",
+    "first_comment": "Book a 30-minute call with me here: https://trainwithshweta.in/start",
+    "keyword_cta": false,
+    "max_per_batch": 2,
+    "templates_by_category": {
+      "client_story": [
+        "B",
+        "A"
+      ],
+      "health_wellness": [
+        "A",
+        "D"
+      ]
+    },
+    "note": "Shweta's templates and rules: knowledge/cta.md (15 Dec 2026)"
   }
 }

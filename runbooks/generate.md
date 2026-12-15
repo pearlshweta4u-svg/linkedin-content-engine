@@ -69,8 +69,17 @@ Nothing runs from Wednesday to Monday; Zernio publishes the scheduled posts.
    - Mon/Tue: first fill `story_structure` (Tue STAR: situation, task, action, result, lesson; Mon story arc: moment, struggle, action, change, lesson), one or two lines per beat from verified facts only, then write the post in that order. Keep it plain: max 4 medical terms, max 3 numbers.
    - Tue: also check the client's recent Fathom calls (Composio tools `FATHOM_LIST_MEETINGS`, `FATHOM_GET_RECORDING_SUMMARY`, `FATHOM_GET_RECORDING_TRANSCRIPT`) for fresh, verified details and her own phrasing. Anonymize everything.
 
+4b. **Call to action** (Shweta's templates, 15 Dec 2026; read `knowledge/cta.md`):
+   - Tuesday: template B if the client's change came from reading her report and fixing things in order; otherwise A.
+   - Friday: template A. In the last batch of a month, D only if Shweta has confirmed in writing that spots are left this month (put her words and date in `cta.spots_confirmed`).
+   - Monday, Wednesday, Thursday: no CTA (`cta: null`). At most 2 per batch.
+   - Add the template after the post's closing question, before the hashtags, separated by a blank line, in Shweta's exact wording with the link line changed to "(link in the first comment)". Never put the link or a "comment KEYWORD" ask in the post.
+   - Set `cta = {"template": "A"|"B"|"D", "first_comment": <config/settings.json → cta.first_comment>, "spots_confirmed": null}`. Zernio posts the first comment when the post goes live.
+   - Count the CTA in the word limit. If the post goes over, shorten the post, not her CTA.
+
 5. **Humanize (mandatory)**
    - Apply the Humanizer skill to the draft. Write the result to `final`.
+   - Leave the CTA block (her own wording) as it is.
    - Then check `final` against `draft` line by line. Any fact, number, name or claim that is new in `final` is an error: remove it.
    - Set `humanizer = {"applied": true, "at": <now>, "version": "3.1.0", "changes_summary": "<the 2-4 main patterns removed>"}`.
 

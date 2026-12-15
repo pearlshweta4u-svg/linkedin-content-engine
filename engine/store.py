@@ -51,6 +51,7 @@ def new_record(d: date, settings: dict) -> dict:
         "claims_checked": [],
         "questions_for_shweta": [],
         "humanizer": {"applied": False, "at": None, "version": None, "changes_summary": ""},
+        "cta": None,   # {"template", "first_comment", "spots_confirmed"}; see knowledge/cta.md
         "quality": {"passed": False, "issues": [], "checked_at": None},
         "approval_status": "draft",
         "approval": {"requested_at": None, "reminder_sent_at": None, "decided_at": None,

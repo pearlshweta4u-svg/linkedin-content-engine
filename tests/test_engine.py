@@ -226,6 +226,46 @@ class TestCommentDrafts(unittest.TestCase):
         self.assertEqual([c["id"] for c in comments.unanswered(raw, {"2"})], ["1"])
 
 
+class TestCTA(unittest.TestCase):
+    FC = "Book a 30-minute call with me here: https://trainwithshweta.in/start"
+
+    def rec(self, cat, text, cta=None, d="2026-12-22"):
+        s = settings(); s["publisher"] = "zernio"
+        r = store.new_record(date.fromisoformat(d), s)
+        r.update(final=text, category=cat, cta=cta, post_id=f"{d}-x", date=d, approval_status="pending")
+        r["humanizer"]["applied"] = True
+        return r, s
+
+    def test_rules(self):
+        cta_line = "\n\nIf this sounds like you, book a 30-minute call (link in the first comment)."
+        r, s = self.rec("client_story", GOOD_TEXT + cta_line, {"template": "B", "first_comment": self.FC})
+        self.assertEqual(quality.cta_issues(r, s, []), [])
+        r["final"] = GOOD_TEXT + "\n\nBook here: https://trainwithshweta.in/start"
+        self.assertTrue(any("link in the post" in i for i in quality.cta_issues(r, s, [])))
+        r["final"] = GOOD_TEXT + '\n\nComment "REPORT" and I will send you the link.'
+        self.assertTrue(any("comment-keyword" in i for i in quality.cta_issues(r, s, [])))
+        r, s = self.rec("personal_story", GOOD_TEXT + cta_line, {"template": "A", "first_comment": self.FC}, "2026-12-28")
+        self.assertTrue(any("no CTA on Monday" in i for i in quality.cta_issues(r, s, [])))
+        r, s = self.rec("health_wellness", GOOD_TEXT + cta_line, {"template": "D", "first_comment": "Book a call"}, "2026-12-25")
+        iss = " ".join(quality.cta_issues(r, s, []))
+        self.assertIn("spots_confirmed", iss); self.assertIn("must contain", iss)
+
+    def test_max_two_per_batch(self):
+        cta = {"template": "A", "first_comment": self.FC}
+        others = [self.rec("client_story", GOOD_TEXT, cta, "2026-12-22")[0], self.rec("health_wellness", GOOD_TEXT, cta, "2026-12-25")[0]]
+        r, s = self.rec("client_story", GOOD_TEXT + " (link in the first comment)", {"template": "B", "first_comment": self.FC}, "2026-12-23")
+        r["category"] = "client_story"
+        self.assertTrue(any("more than 2 CTA" in i for i in quality.cta_issues(r, s, others)))
+
+    def test_first_comment_in_zernio_body(self):
+        from engine import zernio
+        self.assertEqual(zernio._target("acct", "hi https://x"), {"platform": "linkedin", "accountId": "acct",
+                         "platformSpecificData": {"firstComment": "hi https://x"}})
+        self.assertNotIn("platformSpecificData", zernio._target("acct"))
+        self.assertEqual(publisher._first_comment({"cta": {"first_comment": "x"}}), {"first_comment": "x"})
+        self.assertEqual(publisher._first_comment({"cta": None}), {})
+
+
 class TestEscaping(unittest.TestCase):
     def test_reserved_and_hashtags(self):
         out = escape_commentary("TSH (thyroid) 50% #Hashimotos *bold* email@x")

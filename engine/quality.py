@@ -196,6 +196,8 @@ def check(record: dict, settings: dict, history: list[dict] | None = None) -> li
             level = "BLOCK" if cat == "health_wellness" else "WARN"
             issues.append(f"{level}: {day} post isn't linked to a client problem or personal story (story_ids empty)")
 
+    issues += cta_issues(record, settings, history)
+
     # Repetition against history
     history = [h for h in (history or []) if h.get("post_id") != record.get("post_id")]
     # Posts written in the same Tuesday batch are still pending when the next one is checked
@@ -237,3 +239,45 @@ def check(record: dict, settings: dict, history: list[dict] | None = None) -> li
 
 def passed(issues: list[str]) -> bool:
     return not any(i.startswith("BLOCK") for i in issues)
+
+
+# Call to action (Shweta's templates, 15 Dec 2026; knowledge/cta.md)
+KEYWORD_CTA_RE = re.compile(r"\b(?i:comment|type|write|drop)\s+(?i:the\s+word\s+)?[\"“']?[A-Z]{3,}[\"”']?(?=[\s,.!]|$)")
+
+
+def cta_issues(record: dict, settings: dict, history: list[dict] | None = None) -> list[str]:
+    c = settings.get("cta") or {}
+    text = record.get("final") or ""
+    out = []
+    body = re.sub(r"(?<!\w)#\w+", "", text)
+    if URL_RE.search(body) and record.get("category") not in NO_STATS_CATEGORIES:
+        out.append("BLOCK: link in the post; links go in the first comment (record `cta.first_comment`)")
+    if KEYWORD_CTA_RE.search(text) and not c.get("keyword_cta"):
+        out.append("BLOCK: comment-keyword CTA (e.g. 'comment REPORT'); use template A or B from knowledge/cta.md")
+    cta = record.get("cta")
+    if not cta:
+        return out
+    cat = record.get("category")
+    allowed = (c.get("templates_by_category") or {}).get(cat, [])
+    if cat == "personal_story":
+        out.append("BLOCK: no CTA on Monday personal stories (knowledge/cta.md)")
+    elif cta.get("template") not in allowed:
+        out.append(f"BLOCK: CTA template {cta.get('template')!r} not allowed for {cat} (allowed: {', '.join(allowed) or 'none'})")
+    if cta.get("template") == "D" and not cta.get("spots_confirmed"):
+        out.append("BLOCK: template D ('only few spots left') needs Shweta's written confirmation in cta.spots_confirmed")
+    if c.get("url") and c["url"] not in (cta.get("first_comment") or ""):
+        out.append(f"BLOCK: cta.first_comment must contain {c['url']}")
+    if "first comment" not in text.lower():
+        out.append("WARN: CTA post doesn't say the link is in the first comment")
+    if settings.get("publisher") != "zernio":
+        out.append("WARN: first comment is posted only by the Zernio publisher; the link will be missing")
+    if history and record.get("date"):
+        from datetime import date as _d, timedelta as _td
+        d = _d.fromisoformat(record["date"])
+        tue = d - _td(days=(d.weekday() - 1) % 7)
+        batch = {(tue + _td(days=n)).isoformat() for n in (0, 1, 2, 3, 6)}
+        others = [h for h in history if h.get("post_id") != record.get("post_id") and h.get("date") in batch
+                  and h.get("cta") and h.get("approval_status") != "skipped"]
+        if len(others) + 1 > c.get("max_per_batch", 2):
+            out.append(f"BLOCK: more than {c.get('max_per_batch', 2)} CTA posts in this batch ({', '.join(h['post_id'] for h in others)})")
+    return out
