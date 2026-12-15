@@ -65,6 +65,6 @@ In **Edit intro → Contact info**, add the website `https://trainwithshweta.in/
 label like "Book a call". (Without Premium it shows under Contact info, not as a button.)
 
 ## Open
-- [ ] Shweta picks a headline and approves or edits the About draft.
+- [x] Profile updated 15 Dec (team). To do: copy the live headline and About into this file so posts and the CTA stay consistent with them.
 - [ ] Featured section with the booking link.
 - [ ] Later: "LinkedIn" as a lead source in the Sales Master Tracker (team said "nothing as of now", 15 Dec).

@@ -113,6 +113,7 @@ Push only to `main` in both repos: `git push origin HEAD:main` (`--git` in both 
 ## 6. Changes since launch (newest first)
 | Date | Change |
 |---|---|
+| 15 Dec | **LinkedIn profile updated by the team** (user, 15 Dec) using the drafts in `knowledge/linkedin-profile.md`. Which headline/About wording went live isn't recorded yet: paste the live text into that file next time |
 | 15 Dec | `knowledge/linkedin-profile.md`: current headline (from screenshot), 3 headline drafts, About draft, Featured + contact-info steps. Team: no Premium; Featured unsure; no lead-source tracking yet |
 | 15 Dec | **CTA live from the 22 Dec batch**: Shweta's four templates in `knowledge/cta.md` (A short, B after client story, C keyword = off, D spots = only with her written confirmation); Tue B/A, Fri A/D, none Mon/Wed/Thu, max 2 per batch; link only in Zernio's first comment (`cta.first_comment` → `platformSpecificData.firstComment`); `engine check` blocks links in posts, comment-keyword asks, Monday CTAs. `profile.md`: 4-month programme, retest every 2 months, 10 new clients a month, 567 women / 5 years |
 | 15 Dec | 30-day review: median score 24 vs 50 the month before, reader comments halved, Fridays weakest (median 8), playbook never used (batch couldn't attach the auto-improve repo; user added it 15 Dec). Fixes: story-first Fridays (`story_ids` now BLOCK on Fri), Mon opens inside one moment, Tue as a story not a lab report; one-reply batch approval (`APPROVE ALL [EXCEPT Fri]`, `APPROVE Wed, Thu`, `SKIP Fri`); Tuesday comment reply drafts emailed at 10:00/11:00 (morning step 4b); `autoimprove review` in the Tuesday 12:00 run + weekly email; weekly email asks for new client stories when fewer than 2 cases are free |
@@ -152,7 +153,7 @@ Push only to `main` in both repos: `git push origin HEAD:main` (`--git` in both 
       the five records have non-empty `learning.references` and the emails have "What this post learned from".
 - [ ] Case bank exhausted: on 15 Dec all 13 client cases were on cool-down. Ask Shweta for new client stories.
 - [x] Comment replies (review item C): option 3 chosen 15 Dec. The 10:00/11:00 Tuesday runs email reply drafts for Tuesday's post (`engine comments`, `mark-comments`, morning step 4b). Option 2 (drafts every posting day, about 5 extra short runs a week) needs Shweta's OK.
-- [x] CTA templates from Shweta (15 Dec) implemented. Profile drafts in `knowledge/linkedin-profile.md` (15 Dec): waiting for Shweta to pick a headline and approve the About; add Featured link (free). No Premium. Lead-source tracking: not for now.
+- [x] CTA templates from Shweta (15 Dec) implemented. Profile updated 15 Dec from the drafts in `knowledge/linkedin-profile.md` (record the live headline/About there); Featured link (free) still to confirm. No Premium. Lead-source tracking: not for now.
 - [ ] Re-check lesson 8 (direct-question hooks, 18 and 20 Nov) after 27 Nov.
 - [ ] Lesson 10: test a Monday family photo with no text on the image, only if Shweta agrees.
 - [ ] Watch whether new `claude/*` branches still appear after the CLAUDE.md rule 8 change.
