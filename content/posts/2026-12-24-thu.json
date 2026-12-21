@@ -1,0 +1,185 @@
+{
+  "post_id": "2026-12-24-thu",
+  "date": "2026-12-24",
+  "scheduled_for": "2026-12-24T08:00:00+05:30",
+  "weekday": "Thursday",
+  "category": "save_worthy",
+  "pillar": "sleep_stress",
+  "topic": "Exercise and deep sleep around menopause (new study, Dec 2026): what it shows, and what to ask if you're awake at night",
+  "angle": "Anchor: Menopause journal study, online 15 Dec 2026. Modest, cross-sectional link after menopause; no significant interaction with menopausal stage, so no 'only after menopause' claim. Told through Shweta's own training and sleep habits (P04), then a doctor-visit list.",
+  "format": "recent research explained + checklist",
+  "story_ids": [
+    "P04"
+  ],
+  "story_structure": {},
+  "hook": "I guard my sleep like a client appointment. New research suggests my workouts belong in the same diary.",
+  "hook_style": "relatable_moment",
+  "draft": "I guard my sleep like a client appointment. New research suggests my workouts belong in the same diary.\n\nI'm in my forties, I lift weights four days a week and I walk every day. So I read this one closely.\n\nWomen spent a night in a sleep lab. After menopause, those who were moderately or very active got a slightly bigger share of deep sleep than those who moved least. The difference was small, and nobody can say the exercise caused it. Before menopause no clear link showed up, though the gap between the two groups was too small to say exercise only helps later.\n\nTrials of exercise for sleep in midlife are mixed too. Women who already sleep badly seem to gain the most.\n\nExercise can help your nights. It can't tell you why you're awake.\n\nIf you're sleeping badly in your forties or fifties, here's a list to keep:\n\n1. Move on most days. Walking, yoga and weights all count, and nobody has shown that one type is best for sleep.\n2. For two weeks, note when you wake and what woke you: heat, worry, the bathroom, your legs.\n3. If it has gone on for months or is spoiling your days, see your doctor. Tidy bedtime habits alone don't usually fix long-running insomnia.\n4. Ask about CBT for insomnia, a structured programme that works on the thoughts and habits around sleep. Doctors' guidelines put it first for long-running insomnia.\n5. Ask about sleep apnoea, even if nobody says you snore. The risk rises around menopause, and in women it can look like tiredness, morning headaches or low mood.\n6. If your legs feel restless at night, ask whether your iron should be tested.\n7. Tell your doctor about night sweats that keep waking you, and go soon if they come with a fever or weight loss you can't explain.\n\nWhat wakes you most often at night?\n\n#Perimenopause #Menopause #Sleep",
+  "final": "I guard my sleep like a client appointment. New research suggests my workouts belong in the same diary.\n\nI'm in my forties, I lift weights four days a week and I walk every day, so I read this one closely.\n\nWomen spent a night in a sleep lab. After menopause, those who were moderately or very active got a slightly bigger share of deep sleep than those who moved least. The difference was small, and nobody can say the exercise caused it. Before menopause no clear link showed up, though the gap between the two groups was too small to say exercise only helps later.\n\nTrials of exercise for sleep in midlife are mixed too. Some women seem to benefit, mostly those who already sleep badly. So exercise may help your nights, but it won't tell you why you're awake.\n\nIf you're sleeping badly in your forties or fifties, this is worth keeping:\n\n1. Move on most days. Walking, yoga and weights all count, and nobody has shown that one type is best for sleep.\n2. For two weeks, note when you wake and what woke you: heat, worry, the bathroom, your legs.\n3. If it has gone on for months or is spoiling your days, see your doctor. Tidy bedtime habits alone don't usually fix long-running insomnia.\n4. Ask about CBT for insomnia, a structured programme that works on the thoughts and habits around sleep. Doctors' guidelines put it first for long-running insomnia.\n5. Ask about sleep apnoea, even if nobody says you snore. The risk rises around menopause, and in women it can look like tiredness, morning headaches or low mood.\n6. If your legs feel restless at night, ask whether your iron should be tested.\n7. Tell your doctor about night sweats that keep waking you, and go soon if they come with a fever or weight loss you can't explain.\n\nWhat wakes you most often at night?\n\n#Perimenopause #Menopause #Sleep",
+  "hashtags": [
+    "#Perimenopause",
+    "#Menopause",
+    "#Sleep"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-56.jpg",
+    "eyebrow": "Sleep after 40",
+    "title": "What keeps waking you up?",
+    "subtitle": "It's worth finding out",
+    "photo_right": -470,
+    "photo_scale": 1.5,
+    "alt": "Shweta Mehta sitting on a wooden bench, resting her head on her hand and smiling. Text: Sleep after 40. What keeps waking you up? It's worth finding out."
+  },
+  "image_path": "content/images/2026-12-24-thu.png",
+  "image_alt": "Shweta Mehta sitting on a wooden bench, resting her head on her hand and smiling. Text: Sleep after 40. What keeps waking you up? It's worth finding out.",
+  "sources": [
+    {
+      "title": "Are physical activity and menopause associated with objective sleep parameters in women?",
+      "url": "https://doi.org/10.1097/GME.0000000000002961",
+      "publisher": "Menopause (The Menopause Society)",
+      "published": "2026-12-15",
+      "accessed": "2026-12-22",
+      "claim": "214 women, lab sleep studies: moderate and high activity linked with a slightly larger deep-sleep share after menopause; no link before; no significant interaction with stage; cross-sectional. (PubMed abstract read, not the full text.)"
+    },
+    {
+      "title": "Exercise and insomnia/sleep quality in menopausal women: meta-analysis (Qian 2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10167708/",
+      "publisher": "PMC",
+      "published": "2023",
+      "accessed": "2026-12-22",
+      "claim": "Lower insomnia severity, no significant change in overall sleep quality; clearer in women with sleep disorders."
+    },
+    {
+      "title": "Exercise in women with vasomotor symptoms: systematic review (Correa 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40288155/",
+      "publisher": "PubMed",
+      "published": "2025",
+      "accessed": "2026-12-22",
+      "claim": "No significant gain in sleep quality or insomnia: the evidence is mixed."
+    },
+    {
+      "title": "Management of Chronic Insomnia Disorder in Adults: ACP guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27136449/",
+      "publisher": "American College of Physicians",
+      "published": "2016",
+      "accessed": "2026-12-22",
+      "claim": "CBT-I is the recommended initial treatment for chronic insomnia."
+    },
+    {
+      "title": "Behavioral and psychological treatments for insomnia: guideline",
+      "url": "https://aasm.org/new-guideline-supports-behavioral-psychological-treatments-for-insomnia/",
+      "publisher": "American Academy of Sleep Medicine",
+      "published": "2020",
+      "accessed": "2026-12-22",
+      "claim": "Sleep hygiene alone isn't an effective treatment for chronic insomnia."
+    },
+    {
+      "title": "Sleep apnea in women",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/women",
+      "publisher": "NHLBI (NIH)",
+      "published": "",
+      "accessed": "2026-12-22",
+      "claim": "Risk rises during and after menopause; women may not snore and report tiredness, morning headaches, low mood."
+    },
+    {
+      "title": "Restless legs syndrome: AASM guideline",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39324694/",
+      "publisher": "American Academy of Sleep Medicine",
+      "published": "2025",
+      "accessed": "2026-12-22",
+      "claim": "Test iron in people with restless legs."
+    },
+    {
+      "title": "Insomnia; Night sweats",
+      "url": "https://www.nhs.uk/conditions/night-sweats/",
+      "publisher": "NHS",
+      "published": "",
+      "accessed": "2026-12-22",
+      "claim": "When to see a doctor."
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "Lifts weights four days a week, walks daily, in her forties",
+      "status": "P04 [ME] and her 13 Oct 2026 post"
+    },
+    {
+      "claim": "Guards her sleep like a client appointment",
+      "status": "her own words, 13 Oct 2026 LinkedIn post [LI]"
+    },
+    {
+      "claim": "Study findings, including null results",
+      "status": "PubMed abstract, 22 Dec 2026"
+    },
+    {
+      "claim": "Checklist items 3 to 7",
+      "status": "AASM, ACP, NHLBI, NHS (sources above)"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"What woke you last night: heat, worry, the bathroom or your legs?\" (b) \"The women who moved more slept a little deeper. There's a catch.\"",
+    "'I guard my sleep like a client appointment' comes from your 13 October post, and 'four days a week' from your notes. Both still true?",
+    "Some news stories say exercise helps sleep only after menopause. The study's own summary doesn't support that, so the post says so. I read the summary, not the full paper.",
+    "This fills the gap in sleep and stress posts (none since 19 November)."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-22T04:08:25+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Merged the two-line slogan closer into the evidence paragraph, joined a staged 'So I read this' fragment, and cut the 'here's a list' signpost. No facts added."
+  },
+  "cta": null,
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-22T04:08:25+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-22T04:07:32+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-22T04:07:32+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-22T04:07:33+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-24-thu.png"
+    },
+    {
+      "at": "2026-12-22T04:08:26+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-24-thu.png"
+    }
+  ],
+  "learning": {
+    "references": [
+      "2026-10-13-pre-352641",
+      "2026-11-19-thu"
+    ],
+    "reused": "Opens with her own habit in her own words, then puts the list inside the story.",
+    "improved": "Ends on a question readers can answer in one word, and is plainer about weak evidence than the 19 November sleep post."
+  }
+}

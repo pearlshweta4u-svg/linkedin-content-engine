@@ -1,0 +1,160 @@
+{
+  "post_id": "2026-12-25-fri",
+  "date": "2026-12-25",
+  "scheduled_for": "2026-12-25T08:00:00+05:30",
+  "weekday": "Friday",
+  "category": "health_wellness",
+  "pillar": "self_advocacy",
+  "topic": "A medicines review for an ageing parent who takes many tablets a day",
+  "angle": "Her father's seven pills (P18, from her 8 Jan 2026 post), with a new angle: that post was about shared routines, this one is about getting the whole medicine list reviewed by a doctor. Never suggests stopping anything.",
+  "format": "personal story + one practical step",
+  "story_ids": [
+    "P18"
+  ],
+  "story_structure": {},
+  "hook": "\"I'm fine, don't overthink so much.\" My father says it every time I ask, and he takes seven pills a day.",
+  "hook_style": "story_drop_in",
+  "draft": "\"I'm fine, don't overthink so much.\" My father says it every time I ask, and he takes seven pills a day.\n\nHe has high blood pressure, type two diabetes, thyroid numbers that go up and down, and cholesterol that rarely gets mentioned. For a long time I corrected his plate and forwarded him articles. He listened, nodded, and went back to the same chair.\n\nIf your parents are like him, there's a more useful conversation than the one about sugar in their chai: a medicines review. One doctor goes through everything they take and checks that each one is still right for them.\n\nIn research from India, around half of older people were on several medicines together. Many also take something ayurvedic or herbal and never mention it, often because nobody asked. And dizziness, confusion or sleepiness can be put down to age when a medicine is part of the reason.\n\nHonestly, the evidence is mixed. Reviews do help tidy up what's prescribed. Whether they prevent falls or hospital stays isn't clear.\n\nIf you're home with your parents this week, put everything they take in one bag: strips, syrups, powders, supplements. Write down what each one is for and when they take it. Carry both to the next appointment and ask, \"Is each of these still needed, and do any of them clash?\" Nobody stops or skips a tablet at home. Changes are the doctor's job.\n\nDo you know what every tablet in your parents' box is for?\n\n#AgeingParents #FamilyHealth",
+  "final": "\"I'm fine, don't overthink so much.\" My father says it every time I ask, and he takes seven pills a day.\n\nHe has high blood pressure, type two diabetes, thyroid numbers that go up and down, and cholesterol that rarely gets mentioned. For a long time I corrected his plate and forwarded him articles. He listened, nodded, and went back to the same chair.\n\nIf your parents are like him, ask about a medicines review. One doctor goes through everything they take and checks that each one is still right for them.\n\nIn research from India, around half of older people were on several medicines together. Many also take something ayurvedic or herbal and never mention it, often because nobody asked. Dizziness, confusion or sleepiness can be put down to age when a medicine is part of the reason.\n\nThe evidence is mixed. Reviews do help tidy up what's prescribed, but it isn't clear that they prevent falls or hospital stays.\n\nIf you're home with your parents this week, put everything they take in one bag: strips, syrups, powders, supplements. Write down what each one is for and when they take it. Carry both to the next appointment and ask, \"Is each of these still needed, and do any of them clash?\" Please don't let anyone stop or skip a tablet at home, because changes are for the doctor to make.\n\nDo you know what every tablet in your parents' box is for?\n\n#AgeingParents #FamilyHealth",
+  "hashtags": [
+    "#AgeingParents",
+    "#FamilyHealth"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-36.jpg",
+    "eyebrow": "Ageing parents",
+    "title": "Seven pills a day. What is each one for?",
+    "subtitle": "My father says he's fine",
+    "photo_right": -290,
+    "photo_scale": 1.25,
+    "alt": "Black and white photo of Shweta Mehta seated at an outdoor table, looking at the camera. Text: Ageing parents. Seven pills a day. What is each one for? My father says he's fine."
+  },
+  "image_path": "content/images/2026-12-25-fri.png",
+  "image_alt": "Black and white photo of Shweta Mehta seated at an outdoor table, looking at the camera. Text: Ageing parents. Seven pills a day. What is each one for? My father says he's fine.",
+  "sources": [
+    {
+      "title": "Prevalence of Polypharmacy, Hyperpolypharmacy and Potentially Inappropriate Medication Use in Older Adults in India: systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8173298/",
+      "publisher": "Frontiers in Pharmacology",
+      "published": "2021",
+      "accessed": "2026-12-22",
+      "claim": "Pooled 49% on five or more medicines; very varied studies, not national data. (Page read.)"
+    },
+    {
+      "title": "Interventions to Address Potentially Inappropriate Prescribing for Older Primary Care Patients: systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12205406/",
+      "publisher": "JAMA Network Open",
+      "published": "2025",
+      "accessed": "2026-12-22",
+      "claim": "118 trials: fewer medicines without added harm; no clear effect on falls, hospital stays or deaths. (Page read.)"
+    },
+    {
+      "title": "Medicines optimisation (NG5)",
+      "url": "https://www.nice.org.uk/guidance/ng5/chapter/recommendations",
+      "publisher": "NICE",
+      "published": "2015",
+      "accessed": "2026-12-22",
+      "claim": "Structured review covering prescribed, over-the-counter and complementary medicines. (Search extract only.)"
+    },
+    {
+      "title": "Complementary medicine use among older outpatients, North India",
+      "url": "https://ijbcp.com/index.php/ijbcp/article/view/4366",
+      "publisher": "Int J Basic Clin Pharmacol",
+      "published": "2020",
+      "accessed": "2026-12-22",
+      "claim": "Over half used complementary medicine; about three in four users hadn't discussed it; commonest reason was not being asked. One hospital. (Search extract only.)"
+    },
+    {
+      "title": "5 Medication Safety Tips for Older Adults",
+      "url": "https://www.fda.gov/consumers/consumer-updates/5-medication-safety-tips-older-adults",
+      "publisher": "US FDA",
+      "published": "",
+      "accessed": "2026-12-22",
+      "claim": "Medicines can cause memory trouble, dizziness and sleepiness that look like other problems. (Search extract only.)"
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "Father: conditions, seven pills, his sentence, articles, same chair",
+      "status": "her own 8 Jan 2026 LinkedIn post [LI], now P18"
+    },
+    {
+      "claim": "Around half of older people in Indian research on several medicines",
+      "status": "Bhagavathula 2021, 49%"
+    },
+    {
+      "claim": "Reviews improve prescribing; falls and hospital stays unclear",
+      "status": "JAMA Netw Open 2025"
+    },
+    {
+      "claim": "Nobody should stop a tablet at home",
+      "status": "CLAUDE.md rule 6"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"My father takes seven pills a day. Do you know what every tablet in your parents' box is for?\" (b) \"This week, put everything your parents take in one bag.\"",
+    "The facts about your father come from your 8 January post. Is he comfortable with another post about his health, and is it still seven pills a day?",
+    "This goes out on Christmas Day, so it's written for people who are home with their parents.",
+    "No booking message this Friday. Your template A contains numbers (1:1, every 2 months, 10 clients, 30 minutes) and the Friday rule blocks all numbers, so the two rules clash. I didn't change your wording or the rule. Should the Friday number rule ignore your booking message? Reply yes and it can be fixed for next week."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-22T04:08:45+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed the 'Honestly' run-up, a staged comparison (sugar in chai) and a two-sentence slogan closer; joined choppy evidence lines. No facts added."
+  },
+  "cta": null,
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-22T04:08:45+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-22T04:08:26+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-22T04:08:27+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-25-fri.png"
+    },
+    {
+      "at": "2026-12-22T04:08:45+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-22T04:08:46+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-25-fri.png"
+    }
+  ],
+  "learning": {
+    "references": [
+      "2026-01-08-pre-548032",
+      "2026-08-13-pre-667200"
+    ],
+    "reused": "Her father's own line as the hook. Her post about him is one of her three best ever, and quote openings fill her top three.",
+    "improved": "New angle with one clear thing to do this week, no comment-keyword ask, and honest about what a review can't promise."
+  }
+}

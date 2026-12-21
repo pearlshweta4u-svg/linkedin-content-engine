@@ -1,0 +1,149 @@
+{
+  "post_id": "2026-12-23-wed",
+  "date": "2026-12-23",
+  "scheduled_for": "2026-12-23T08:00:00+05:30",
+  "weekday": "Wednesday",
+  "category": "educational",
+  "pillar": "pcos_insulin",
+  "topic": "Low iron can distort your HbA1c: why a borderline sugar report needs an iron check too",
+  "angle": "Concept: HbA1c depends on red cell turnover, so iron status can shift it. Shown through C11, whose HbA1c fell while her iron was being treated, so the fall can't be fully credited to lifestyle. Conflicting evidence stated.",
+  "format": "explainer + client example",
+  "story_ids": [
+    "C11"
+  ],
+  "story_structure": {},
+  "hook": "Your HbA1c can get your sugar wrong. Low iron is one reason why.",
+  "hook_style": "contrarian",
+  "draft": "Your HbA1c can get your sugar wrong. Low iron is one reason why.\n\nHbA1c isn't just a sugar test, it's a red blood cell test. It measures how much sugar has stuck to your red blood cells over roughly three months. So the result depends on your sugar, and also on how your body is making and replacing those cells. Low iron disturbs the second part.\n\nMost of the research finds that low iron pushes HbA1c up a little, which makes a report look worse than your actual sugar. It isn't settled. In a 2024 hospital study from central India, HbA1c went up after low iron was treated. The American Diabetes Association lists iron status among the things that can affect the test, and prefers a plain glucose test for diagnosis when that's a concern.\n\nOne of my clients, in her early forties, had both problems at once. Her HbA1c was 6.5, right at the line for diabetes, and her iron stores were very low. Her doctor cleared her to try lifestyle changes first. We worked on her gut, her iron, morning yoga, sunlight and walking.\n\nHer HbA1c went from 6.5 to 6.2 to 6.0. I'd love to give the walking all the credit. But her iron was being treated in the same months, so I can't say how much was better sugar and how much was a clearer reading. And 6.0 is still in the prediabetes range.\n\nTwo problems. One number.\n\nIf your HbA1c is borderline, ask your doctor whether your ferritin (iron stores) has been checked, and whether to confirm the result with a fasting glucose test. Low iron is never a reason to ignore a high sugar report. Get both looked at.\n\nWas your iron checked the last time your HbA1c was?\n\n#Prediabetes #IronDeficiency",
+  "final": "Your HbA1c can get your sugar wrong. Low iron is one reason why.\n\nHbA1c measures how much sugar has stuck to your red blood cells over roughly three months. So the result depends on your sugar and also on how your body is making and replacing those cells, which is where low iron gets in the way.\n\nMost of the research finds that low iron pushes HbA1c up a little, which makes a report look worse than your actual sugar. It isn't settled. In a 2024 hospital study from central India, HbA1c went up after low iron was treated. The American Diabetes Association lists iron status among the things that can affect the test, and prefers a plain glucose test for diagnosis when that's a concern.\n\nOne of my clients, in her early forties, had both problems at once. Her HbA1c was 6.5, right at the line for diabetes, and her iron stores were very low. Her doctor cleared her to try lifestyle changes first. We worked on her gut, her iron, morning yoga, sunlight and walking.\n\nHer HbA1c went from 6.5 to 6.2 to 6.0. I'd love to give the walking all the credit, but her iron was being treated in the same months, so I can't say how much was better sugar and how much was a clearer reading. Two problems were showing up in one number. And 6.0 is still in the prediabetes range, so it's progress with some way to go.\n\nIf your HbA1c is borderline, ask your doctor whether your ferritin (iron stores) has been checked, and whether to confirm the result with a fasting glucose test. Low iron is never a reason to ignore a high sugar report. Get both looked at.\n\nWas your iron checked the last time your HbA1c was?\n\n#Prediabetes #IronDeficiency",
+  "hashtags": [
+    "#Prediabetes",
+    "#IronDeficiency"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-41.jpg",
+    "eyebrow": "Borderline HbA1c?",
+    "title": "Is it your sugar, or your iron?",
+    "subtitle": "One report, two suspects",
+    "photo_right": -300,
+    "photo_scale": 1.25,
+    "alt": "Shweta Mehta at an outdoor table, chin resting on her hand, looking to the side. Text: Borderline HbA1c? Is it your sugar, or your iron? One report, two suspects."
+  },
+  "image_path": "content/images/2026-12-23-wed.png",
+  "image_alt": "Shweta Mehta at an outdoor table, chin resting on her hand, looking to the side. Text: Borderline HbA1c? Is it your sugar, or your iron? One report, two suspects.",
+  "sources": [
+    {
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes 2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183",
+      "publisher": "American Diabetes Association, Diabetes Care",
+      "published": "2025-12-08",
+      "accessed": "2026-12-22",
+      "claim": "Iron status and anaemia affect A1C; plasma glucose preferred when the A1C-glucose relationship is altered; diabetes from 6.5%, prediabetes 5.7 to 6.4%. (Relevant sections read on the page.)"
+    },
+    {
+      "title": "Increased Levels of Glycated Hemoglobin A1c and Iron Deficiency Anemia: A Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6857442",
+      "publisher": "Medical Science Monitor",
+      "published": "2019",
+      "accessed": "2026-12-22",
+      "claim": "Most studies link iron deficiency with slightly higher HbA1c; findings are inconsistent. (Page read.)"
+    },
+    {
+      "title": "The effect of anaemia and abnormalities of erythrocyte indices on HbA1c analysis: a systematic review",
+      "url": "https://doi.org/10.1007/s00125-015-3599-3",
+      "publisher": "Diabetologia",
+      "published": "2015",
+      "accessed": "2026-12-22",
+      "claim": "Iron deficiency may raise HbA1c even without anaemia. (Search extract only; the page was not opened.)"
+    },
+    {
+      "title": "Association Between Glycated Hemoglobin (HbA1c) Levels in Patients With Iron Deficiency Anemia in a Tertiary Care Hospital in Central India",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11370706",
+      "publisher": "Cureus",
+      "published": "2024",
+      "accessed": "2026-12-22",
+      "claim": "HbA1c rose after iron treatment in 141 non-diabetic adults, the opposite direction to most studies. (Page read; its discussion section contradicts its own results table.)"
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "Client: early forties, HbA1c 6.5 to 6.2 to 6.0, very low iron stores, doctor-cleared lifestyle first; gut, iron, yoga, sunlight, walking",
+      "status": "case C11 [ME] (41; ferritin 10)"
+    },
+    {
+      "claim": "6.5 is the diabetes line, 6.0 is in the prediabetes range",
+      "status": "ADA 2026"
+    },
+    {
+      "claim": "Direction of the iron effect is mostly upward but unsettled",
+      "status": "reviews vs the 2024 Wardha study"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"Her sugar report sat right on the line for diabetes. Her iron stores were almost empty.\" (b) \"One blood report, two problems, one number.\"",
+    "The case bank calls this client prediabetic, but an HbA1c of 6.5 is the usual cut-off for diabetes. The post says 'right at the line for diabetes'. Correct for her?",
+    "Do you know what her ferritin rose to? One number there would make the point stronger.",
+    "The 2024 Indian study points the other way from most research, so the post says the question isn't settled. Happy with that honesty, or too much detail?"
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-22T04:08:44+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed the 'isn't just X, it's Y' contrast, the 'Two problems. One number.' fragment closer; joined two choppy sentences. No facts added."
+  },
+  "cta": null,
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-22T04:08:44+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-22T04:07:31+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-22T04:07:31+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-22T04:07:31+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-23-wed.png"
+    },
+    {
+      "at": "2026-12-22T04:08:45+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-23-wed.png"
+    }
+  ],
+  "learning": {
+    "references": [
+      "2026-11-13-fri",
+      "2026-11-11-wed",
+      "2026-08-12-pre-217472"
+    ],
+    "reused": "A big familiar number readers have on their own reports, a belief it challenges in line one, and one repeatable line (two problems in one number), as in the 13 Nov and 11 Nov posts.",
+    "improved": "Less one-directional than earlier explainers: includes the Indian study that disagrees, and says what the client's result can't prove."
+  }
+}

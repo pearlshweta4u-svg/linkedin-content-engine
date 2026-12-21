@@ -1,0 +1,117 @@
+{
+  "post_id": "2026-12-28-mon",
+  "date": "2026-12-28",
+  "scheduled_for": "2026-12-28T08:00:00+05:30",
+  "weekday": "Monday",
+  "category": "personal_story",
+  "pillar": "strength_fatloss",
+  "topic": "I never said 'you should': how my husband and son picked up my health habits",
+  "angle": "P19, from her 20 Jan 2026 post, with a new angle for the last Monday of the year: write health resolutions for yourself, not for the family.",
+  "format": "personal story",
+  "story_ids": [
+    "P19"
+  ],
+  "story_structure": {
+    "moment": "Her husband starts walking with her after dinner and her son starts asking about macros, without being told.",
+    "struggle": "She was the tired one: work, home, guilt, a body that didn't feel like hers after two pregnancies.",
+    "action": "She changed only her own plate, movement and sleep, with familiar food and no rules for others.",
+    "change": "Her husband chose the same food and walks, and tracks his protein; her older son balances his plate, plans workouts and wants to get certified.",
+    "lesson": "Write the new-year health list for yourself and do it where they can see."
+  },
+  "hook": "I never once said, \"You should.\" Then my husband started walking with me after dinner, and my son started asking about macros.",
+  "hook_style": "story_drop_in",
+  "draft": "I never once said, \"You should.\" Then my husband started walking with me after dinner, and my son started asking about macros.\n\nWhen I began, I was the tired one. I was juggling work, home and guilt, in a body that didn't feel like mine after two pregnancies.\n\nSo I changed my own plate. It was food we already knew: paneer, dal, curd, sabzi, roti. I walked, did yoga and lifted weights. I slept when I could. There were no lectures and no new house rules.\n\nMy husband watched. Then he had questions. Then he chose the same food, and after that he was walking beside me after dinner. These days he tracks his protein and he's proud of his numbers.\n\nMy older son had been watching too. He's a teenager, so some days I have to ask twice to get a full sentence out of him. But he asks about macros, balances his own plate and plans his workouts. He wants to get certified, just like me.\n\nMy younger one is still learning.\n\nI didn't change my family. I changed myself, and they followed.\n\nA new year is a few days away, and many of us are about to write health resolutions for the whole house. Keep the list to one name, your own. Pick something small and do it where they can see you.\n\nWho at home has picked up a habit from you without being told?\n\n#WomensHealth #Motherhood",
+  "final": "I never once said, \"You should.\" Then my husband started walking with me after dinner, and my son started asking about macros.\n\nWhen I began, I was the tired one. I was juggling work, home and guilt, in a body that didn't feel like mine after two pregnancies.\n\nSo I changed my own plate. It was food we already knew: paneer, dal, curd, sabzi, roti. I walked, did yoga and lifted weights. I slept when I could. There were no lectures and no new house rules.\n\nMy husband watched for a while before the questions came. Then he chose the same food, and after that he was walking with me after dinner. These days he tracks his protein and he's proud of his numbers.\n\nMy older son had been watching too. He's a teenager, so some days I have to ask twice to get a full sentence out of him. He does ask about macros, though. He balances his own plate and plans his workouts, and he wants to get certified, just like me. My younger one is still learning.\n\nA new year is a few days away, and many of us are about to write health resolutions for the whole house. Keep the list to one name, your own. Pick something small and do it where they can see you.\n\nWho at home has picked up a habit from you without being told?\n\n#WomensHealth #Motherhood",
+  "hashtags": [
+    "#WomensHealth",
+    "#Motherhood"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-45.jpg",
+    "eyebrow": "At home",
+    "title": "I never once said “You should.”",
+    "subtitle": "They were watching anyway",
+    "photo_right": -300,
+    "photo_scale": 1.3,
+    "alt": "Shweta Mehta standing beside a wooden garden swing in a blue-grey dress, looking at the camera. Text: At home. I never once said \"You should.\" They were watching anyway."
+  },
+  "image_path": "content/images/2026-12-28-mon.png",
+  "image_alt": "Shweta Mehta standing beside a wooden garden swing in a blue-grey dress, looking at the camera. Text: At home. I never once said \"You should.\" They were watching anyway.",
+  "sources": [],
+  "claims_checked": [
+    {
+      "claim": "Husband, sons, food, her tiredness, 'You should'",
+      "status": "her own 20 Jan 2026 LinkedIn post [LI], now P19"
+    },
+    {
+      "claim": "Has to ask her son twice to get a full sentence",
+      "status": "her 13 Aug 2026 post [LI]"
+    },
+    {
+      "claim": "New-year advice",
+      "status": "reflection, no factual claim"
+    }
+  ],
+  "questions_for_shweta": [
+    "Alternative hooks: (a) \"My teenager wants to get certified, just like me. I never asked him to.\" (b) \"This year, keep the family's health resolutions to one name.\"",
+    "The facts come from your 20 January post. Are they still true today, and is your husband happy to be mentioned again?",
+    "Is there one moment you remember, such as the first evening he joined your walk or the first question your son asked? One real detail would lift this post a lot.",
+    "The new-year advice is my wording of your message. Does it sound like you?"
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-22T04:08:28+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed the 'I didn't change my family. I changed myself' contrast closer, broke up the 'Then... Then...' repetition and the triad of son's habits, and cut a staged 'But'. No facts added."
+  },
+  "cta": null,
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-22T04:08:28+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-22T04:08:27+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-22T04:08:28+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-22T04:08:28+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-28-mon.png"
+    }
+  ],
+  "learning": {
+    "references": [
+      "2026-01-20-pre-328064",
+      "2026-08-13-pre-667200",
+      "2026-09-10-pre-540545"
+    ],
+    "reused": "A family moment and a line she really said in the hook, with the health point growing out of home life, like her top family posts.",
+    "improved": "Much shorter than the January original, no emoji lists or comment-keyword ask, and one repeatable line: keep the list to one name."
+  }
+}
