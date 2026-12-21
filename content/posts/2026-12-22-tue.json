@@ -67,7 +67,7 @@
   ],
   "questions_for_shweta": [
     "Alternative hooks: (a) \"By week six, she didn't need her alarm.\" (b) \"Her energy went to nine out of ten, and I can't take all the credit.\"",
-    "This client was a two-line example in the 3 Dec post. Every other client story is still resting, so this is her first full story. OK to use? No age, city or job is given, and her skin condition isn't named.",
+    "This client was a two-line example in the 3 Dec post. Most other client stories are still resting or have no clear result, so this is her first full story. OK to use? No age, city or job is given, and her skin condition isn't named.",
     "I used CTA template A, not B: B says the results came from reading her report and fixing things in order, and her doctor started medicine at the same time, so B wouldn't be accurate here.",
     "New client stories needed: the case bank is almost used up. Two or three lines about any recent client (what was wrong, what changed, what else was going on) is enough for next Tuesday.",
     "Fathom: no recent call matched this client with certainty, so only case-bank facts are used."
@@ -132,6 +132,11 @@
       "at": "2026-12-22T04:05:25+05:30",
       "event": "zernio_validated",
       "detail": "ok"
+    },
+    {
+      "at": "2026-12-22T04:06:00+05:30",
+      "event": "copied_to_drive",
+      "file_id": "1pfAB62tvKlaJBrhJ4RsZ0H15xM02WPl-"
     }
   ],
   "learning": {
@@ -159,5 +164,6 @@
     "checked_at": "2026-12-22T04:05:25+05:30",
     "text_sha": "fc268f8fb755b8d8",
     "image_path": "content/images/2026-12-22-tue.png"
-  }
+  },
+  "drive_file_id": "1pfAB62tvKlaJBrhJ4RsZ0H15xM02WPl-"
 }
