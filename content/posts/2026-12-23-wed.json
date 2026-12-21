@@ -100,12 +100,13 @@
   },
   "approval_status": "pending",
   "approval": {
-    "requested_at": null,
+    "requested_at": "2026-12-22T04:10:48+05:30",
     "reminder_sent_at": null,
     "decided_at": null,
     "decided_by": null,
     "channel": null,
-    "note": null
+    "note": null,
+    "message_id": "1a29ac393e76c905"
   },
   "publish_status": "not_ready",
   "linkedin": {
@@ -150,6 +151,11 @@
       "at": "2026-12-22T04:10:28+05:30",
       "event": "copied_to_drive",
       "file_id": "13xNfSvmHHAcsoXVEp1svxGF_3jgmZplx"
+    },
+    {
+      "at": "2026-12-22T04:10:48+05:30",
+      "event": "approval-requested",
+      "message_id": "1a29ac393e76c905"
     }
   ],
   "learning": {
