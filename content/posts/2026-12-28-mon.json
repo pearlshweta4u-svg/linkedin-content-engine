@@ -103,6 +103,11 @@
       "at": "2026-12-22T04:08:28+05:30",
       "event": "image_rendered",
       "path": "content/images/2026-12-28-mon.png"
+    },
+    {
+      "at": "2026-12-22T04:09:18+05:30",
+      "event": "image_public_url",
+      "url": "https://media.zernio.com/temp/1797892757730_fd8952df59cffda2_2026-12-28-mon.png"
     }
   ],
   "learning": {
@@ -113,5 +118,6 @@
     ],
     "reused": "A family moment and a line she really said in the hook, with the health point growing out of home life, like her top family posts.",
     "improved": "Much shorter than the January original, no emoji lists or comment-keyword ask, and one repeatable line: keep the list to one name."
-  }
+  },
+  "image_public_url": "https://media.zernio.com/temp/1797892757730_fd8952df59cffda2_2026-12-28-mon.png"
 }
