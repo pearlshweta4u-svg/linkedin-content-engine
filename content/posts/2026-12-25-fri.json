@@ -152,6 +152,11 @@
       "at": "2026-12-22T04:09:10+05:30",
       "event": "image_public_url",
       "url": "https://media.zernio.com/temp/1797892749798_c092ca09be93e46b_2026-12-25-fri.png"
+    },
+    {
+      "at": "2026-12-22T04:09:15+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -162,5 +167,21 @@
     "reused": "Her father's own line as the hook. Her post about him is one of her three best ever, and quote openings fill her top three.",
     "improved": "New angle with one clear thing to do this week, no comment-keyword ask, and honest about what a review can't promise."
   },
-  "image_public_url": "https://media.zernio.com/temp/1797892749798_c092ca09be93e46b_2026-12-25-fri.png"
+  "image_public_url": "https://media.zernio.com/temp/1797892753644_b63ae8d627b8fdda_2026-12-25-fri.png",
+  "zernio_validation": {
+    "valid": true,
+    "post_errors": [],
+    "post_warnings": [],
+    "media": {
+      "valid": true,
+      "format": "png",
+      "width": 2160,
+      "height": 2700,
+      "size": 4546360,
+      "code": null
+    },
+    "checked_at": "2026-12-22T04:09:15+05:30",
+    "text_sha": "96fd299ff71e9725",
+    "image_path": "content/images/2026-12-25-fri.png"
+  }
 }
