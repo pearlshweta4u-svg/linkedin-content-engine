@@ -145,6 +145,11 @@
       "at": "2026-12-22T04:08:59+05:30",
       "event": "zernio_validated",
       "detail": "ok"
+    },
+    {
+      "at": "2026-12-22T04:10:28+05:30",
+      "event": "copied_to_drive",
+      "file_id": "13xNfSvmHHAcsoXVEp1svxGF_3jgmZplx"
     }
   ],
   "learning": {
@@ -172,5 +177,6 @@
     "checked_at": "2026-12-22T04:08:59+05:30",
     "text_sha": "bdf1b7770eb6d65b",
     "image_path": "content/images/2026-12-23-wed.png"
-  }
+  },
+  "drive_file_id": "13xNfSvmHHAcsoXVEp1svxGF_3jgmZplx"
 }
