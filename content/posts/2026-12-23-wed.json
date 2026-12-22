@@ -109,7 +109,7 @@
     "message_id": "1a29ac393e76c905",
     "reminder_message_id": "1a29b60aa0888187"
   },
-  "publish_status": "scheduling",
+  "publish_status": "scheduled",
   "linkedin": {
     "urn": null,
     "url": null,
@@ -119,7 +119,7 @@
   "attempts": [
     {
       "at": "2026-12-22T08:03:06+05:30",
-      "outcome": null,
+      "outcome": "scheduled",
       "kind": "schedule"
     }
   ],
@@ -183,6 +183,12 @@
     {
       "at": "2026-12-22T08:03:07+05:30",
       "event": "schedule_started"
+    },
+    {
+      "at": "2026-12-22T08:03:11+05:30",
+      "event": "scheduled",
+      "zernio_post_id": "6b29e166dde737ed2c8e24ef",
+      "detail": "2026-12-23T08:00:00+05:30"
     }
   ],
   "learning": {
@@ -211,5 +217,10 @@
     "text_sha": "bdf1b7770eb6d65b",
     "image_path": "content/images/2026-12-23-wed.png"
   },
-  "drive_file_id": "13xNfSvmHHAcsoXVEp1svxGF_3jgmZplx"
+  "drive_file_id": "13xNfSvmHHAcsoXVEp1svxGF_3jgmZplx",
+  "zernio": {
+    "post_id": "6b29e166dde737ed2c8e24ef",
+    "scheduled_for": "2026-12-23T08:00:00+05:30",
+    "status": "scheduled"
+  }
 }
