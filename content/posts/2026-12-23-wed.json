@@ -168,6 +168,11 @@
       "event": "decision_approve",
       "by": "shweta",
       "via": "batch_reply"
+    },
+    {
+      "at": "2026-12-22T08:02:26+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -179,7 +184,7 @@
     "reused": "A big familiar number readers have on their own reports, a belief it challenges in line one, and one repeatable line (two problems in one number), as in the 13 Nov and 11 Nov posts.",
     "improved": "Less one-directional than earlier explainers: includes the Indian study that disagrees, and says what the client's result can't prove."
   },
-  "image_public_url": "https://media.zernio.com/temp/1797892737074_8a8b81ee97e5ad98_2026-12-23-wed.png",
+  "image_public_url": "https://media.zernio.com/temp/1797906743919_3aea8b24f1cc9405_2026-12-23-wed.png",
   "zernio_validation": {
     "valid": true,
     "post_errors": [],
@@ -192,7 +197,7 @@
       "size": 5140256,
       "code": null
     },
-    "checked_at": "2026-12-22T04:08:59+05:30",
+    "checked_at": "2026-12-22T08:02:26+05:30",
     "text_sha": "bdf1b7770eb6d65b",
     "image_path": "content/images/2026-12-23-wed.png"
   },
