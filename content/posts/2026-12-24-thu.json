@@ -205,6 +205,11 @@
       "event": "decision_approve",
       "by": "shweta",
       "via": "batch_reply"
+    },
+    {
+      "at": "2026-12-22T08:02:30+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -215,7 +220,7 @@
     "reused": "Opens with her own habit in her own words, then puts the list inside the story.",
     "improved": "Ends on a question readers can answer in one word, and is plainer about weak evidence than the 19 November sleep post."
   },
-  "image_public_url": "https://media.zernio.com/temp/1797892744909_a3938ea0b989ebf8_2026-12-24-thu.png",
+  "image_public_url": "https://media.zernio.com/temp/1797906748639_3abec83d03993da5_2026-12-24-thu.png",
   "zernio_validation": {
     "valid": true,
     "post_errors": [],
@@ -228,7 +233,7 @@
       "size": 5358228,
       "code": null
     },
-    "checked_at": "2026-12-22T04:09:07+05:30",
+    "checked_at": "2026-12-22T08:02:30+05:30",
     "text_sha": "6b2b27ae90f307ae",
     "image_path": "content/images/2026-12-24-thu.png"
   },
