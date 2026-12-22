@@ -155,6 +155,11 @@
       "event": "decision_approve",
       "by": "shweta",
       "via": "batch_reply"
+    },
+    {
+      "at": "2026-12-22T08:02:21+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -166,7 +171,7 @@
     "reused": "Opens on one human before-and-after moment with a gap to close, and uses small physical details women recognise (baby hairs, waking without help) as in her best posts.",
     "improved": "No lab values at all, compared with recent client posts that read like reports; says openly what can't be credited to coaching."
   },
-  "image_public_url": "https://media.zernio.com/temp/1797892523092_cd773909e5d14547_2026-12-22-tue.png",
+  "image_public_url": "https://media.zernio.com/temp/1797906739477_e02e28e9c8564cbd_2026-12-22-tue.png",
   "zernio_validation": {
     "valid": true,
     "post_errors": [],
@@ -179,7 +184,7 @@
       "size": 4819985,
       "code": null
     },
-    "checked_at": "2026-12-22T04:05:25+05:30",
+    "checked_at": "2026-12-22T08:02:21+05:30",
     "text_sha": "fc268f8fb755b8d8",
     "image_path": "content/images/2026-12-22-tue.png"
   },
