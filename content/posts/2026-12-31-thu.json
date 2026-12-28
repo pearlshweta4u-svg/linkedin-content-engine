@@ -148,6 +148,11 @@
       "at": "2026-12-29T04:11:35+05:30",
       "event": "image_public_url",
       "url": "https://media.zernio.com/temp/1798497694759_19b849d4756e9ca1_2026-12-31-thu.png"
+    },
+    {
+      "at": "2026-12-29T04:11:39+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -159,5 +164,21 @@
     "reused": "A timely, big relevant fact with one clear action, like the strong 13 Nov post, and a client moment from her practice before the list (lesson 3: list inside a story).",
     "improved": "Opens on a question readers can answer from their own report, and gives one memorable line ('\"Normal\" on its own tells you very little') instead of a long explainer."
   },
-  "image_public_url": "https://media.zernio.com/temp/1798497694759_19b849d4756e9ca1_2026-12-31-thu.png"
+  "image_public_url": "https://media.zernio.com/temp/1798497697519_156e72c17e995622_2026-12-31-thu.png",
+  "zernio_validation": {
+    "valid": true,
+    "post_errors": [],
+    "post_warnings": [],
+    "media": {
+      "valid": true,
+      "format": "png",
+      "width": 2160,
+      "height": 2700,
+      "size": 4708264,
+      "code": null
+    },
+    "checked_at": "2026-12-29T04:11:39+05:30",
+    "text_sha": "f01ec4361357750f",
+    "image_path": "content/images/2026-12-31-thu.png"
+  }
 }
