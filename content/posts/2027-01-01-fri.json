@@ -83,7 +83,7 @@
   "questions_for_shweta": [
     "Client is C10 (AR), the same woman as the 3 and 10 Dec posts (short examples) and probably your 18 Sep post. This is the first time her story leads. OK, or would you rather rest her?",
     "Alternative hooks: (a) \"Six months, and her weight barely moved. I'd still call it one of my best results.\" (b) \"Her New Year win didn't show on the scale.\"",
-    "No CTA on this Friday: your template A contains digits (1:1, 2 months, 10, 30-minute), and the engine's Friday no-numbers check blocks them, the same reason the 18 and 25 Dec Fridays went out without one. Reply with a CTA wording in words (e.g. 'one-to-one', 'every two months', 'ten new clients', 'a half-hour call') if you want one here, or ask for the check to exempt CTA lines."
+    "No CTA on this Friday: your template A contains digits (1:1, 2 months, 10, 30-minute), and the engine's Friday no-numbers check blocks them, (the 18 and 25 Dec Fridays also went out without one). Reply with a CTA wording in words (e.g. 'one-to-one', 'every two months', 'ten new clients', 'a half-hour call') if you want one here, or ask for the check to exempt CTA lines."
   ],
   "humanizer": {
     "applied": true,
@@ -99,12 +99,13 @@
   },
   "approval_status": "pending",
   "approval": {
-    "requested_at": null,
+    "requested_at": "2026-12-29T04:14:52+05:30",
     "reminder_sent_at": null,
     "decided_at": null,
     "decided_by": null,
     "channel": null,
-    "note": null
+    "note": null,
+    "message_id": "1a2bed3ed9d3305a"
   },
   "publish_status": "not_ready",
   "linkedin": {
@@ -144,6 +145,11 @@
       "at": "2026-12-29T04:14:27+05:30",
       "event": "copied_to_drive",
       "file_id": "1gdQ8-SseN8OKzOvbSW831BNa-seBiCIy"
+    },
+    {
+      "at": "2026-12-29T04:14:52+05:30",
+      "event": "approval-requested",
+      "message_id": "1a2bed3ed9d3305a"
     }
   ],
   "learning": {
