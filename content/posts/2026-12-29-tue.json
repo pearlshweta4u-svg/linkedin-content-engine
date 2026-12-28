@@ -1,0 +1,146 @@
+{
+  "post_id": "2026-12-29-tue",
+  "date": "2026-12-29",
+  "scheduled_for": "2026-12-29T08:00:00+05:30",
+  "weekday": "Tuesday",
+  "category": "client_story",
+  "pillar": "self_advocacy",
+  "topic": "Her period came back, and the credit belongs mostly to her doctor's prescription: reading a before-and-after honestly",
+  "angle": "Case C14 told for the first time. Turning moment: the missing period returns. The post says plainly that her doctor's prescription brought the period back, and limits the coaching claim to vitamin D and routine. Lesson for readers: ask what else changed at the same time.",
+  "format": "client story (STAR)",
+  "story_ids": [
+    "C14"
+  ],
+  "story_structure": {
+    "situation": "A woman whose period had been missing for more than three months.",
+    "task": "Support her alongside her doctor's treatment without claiming results that came from it.",
+    "action": "Her doctor prescribed a hormone tablet (Duphaston, not named in the post). Coaching: gut work, structure around meals, raising a very low vitamin D.",
+    "result": "Period returned; vitamin D 15.9 to 52.8 (written as 'more than tripled'); TSH 3.1 with no thyroid medicine. The period is credited to the prescription, per the case caveat.",
+    "lesson": "When you read a before-and-after, ask what else changed at the same time."
+  },
+  "hook": "When a client's missing period comes back, I want to know what brought it back. For this woman, it was mostly her doctor's prescription.",
+  "hook_style": "contrarian",
+  "draft": "When a client's missing period comes back, I want to know what brought it back. For this woman, the biggest part of the answer was her doctor's, not mine.\n\nHer period had been missing for more than three months when we started working together. That is a long time to wait every month and wonder what your body is doing.\n\nHer doctor prescribed a hormone tablet to bring her cycle back. My work ran alongside it: settling her gut, giving her day more structure around meals, and bringing up a vitamin D level that was very low.\n\nHer period returned. Her vitamin D more than tripled. And her thyroid test stayed in range without any thyroid medicine.\n\nIt would be easy for me to post this as \"coaching brought her period back.\" That wouldn't be true. Her doctor's tablet did that part, and the credit for it is his or hers.\n\nWhat I can honestly claim is smaller: a vitamin D level that is no longer running on empty, and a daily routine she built herself.\n\nWhenever you read a before-and-after story, ask what else changed at the same time. A new medicine, a new doctor, a holiday. Most good results have more than one cause.\n\nWhen something in your health got better, did you know what actually did it?\n\nI work 1:1 with women who are tired of bad blood reports and no answers. My Report to Results System decodes your report, fixes what's underneath (gut, sleep, nutrients) and retests every 2 months, so you see the change on paper.\n\nI take only 10 new clients a month. Book a 30-minute call with me (link in the first comment).\n\n#WomensHealth #VitaminD",
+  "final": "When a client's missing period comes back, I want to know what brought it back. For this woman, it was mostly her doctor's prescription.\n\nHer period had been missing for more than three months when we started working together. That's a long time to spend wondering, month after month, what your body is doing.\n\nHer doctor prescribed a hormone tablet to bring her cycle back. My work ran alongside it. We settled her gut, gave her day more structure around meals, and worked on a vitamin D level that was very low.\n\nHer period returned. Her vitamin D more than tripled, and her thyroid test stayed in range without any thyroid medicine.\n\nI could post this as \"coaching brought her period back\", and it wouldn't be true. The tablet her doctor prescribed did that part.\n\nWhat I can claim is smaller. Her vitamin D is no longer running on empty, and she now has a daily routine she built herself.\n\nWhenever you read a before-and-after story, ask what else changed at the same time: a new medicine, a new doctor, a holiday. Most good results have more than one cause.\n\nWhen something in your health got better, did you know what actually did it?\n\nI work 1:1 with women who are tired of bad blood reports and no answers. My Report to Results System decodes your report, fixes what's underneath (gut, sleep, nutrients) and retests every 2 months, so you see the change on paper.\n\nI take only 10 new clients a month. Book a 30-minute call with me (link in the first comment).\n\n#WomensHealth #VitaminD",
+  "hashtags": [
+    "#WomensHealth",
+    "#VitaminD"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-24.jpg",
+    "eyebrow": "Client story",
+    "title": "Her period came back. What actually did it?",
+    "subtitle": "An honest before-and-after",
+    "photo_right": -400,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta sitting outdoors among green plants, smiling at the camera. Text: Client story. Her period came back. What actually did it? An honest before-and-after."
+  },
+  "image_path": "content/images/2026-12-29-tue.png",
+  "image_alt": "Shweta Mehta sitting outdoors among green plants, smiling at the camera. Text: Client story. Her period came back. What actually did it? An honest before-and-after.",
+  "sources": [],
+  "claims_checked": [
+    {
+      "claim": "Period missing for 3+ months, then returned",
+      "status": "case C14 [ME]"
+    },
+    {
+      "claim": "Doctor prescribed a hormone tablet to bring the cycle back; coaching not credited for the period",
+      "status": "case C14 caveat (Duphaston, a progestogen); stated in the post"
+    },
+    {
+      "claim": "Gut work, structure, vitamin D",
+      "status": "case C14"
+    },
+    {
+      "claim": "Vitamin D more than tripled (15.9 to 52.8)",
+      "status": "case C14; 52.8/15.9 = 3.3"
+    },
+    {
+      "claim": "Vitamin D was 'very low'",
+      "status": "15.9 ng/mL is below the 20 ng/mL deficiency line used by the Endocrine Society and IOM"
+    },
+    {
+      "claim": "Thyroid test in range without thyroid medicine",
+      "status": "case C14: TSH 3.1 off medication; inside the usual lab reference range (about 0.4 to 4.5)"
+    },
+    {
+      "claim": "'A daily routine she built herself'",
+      "status": "interpretation of 'structure' in C14; Shweta to confirm wording"
+    }
+  ],
+  "questions_for_shweta": [
+    "This is case C14 (SL), the only client case not resting: C01 to C13 were all used in the last eight weeks. No age, city or job is given. OK to use?",
+    "The post says her thyroid test 'stayed in range without any thyroid medicine' (TSH 3.1 off medication). Was she ever on thyroid medicine? If she stopped it under her doctor, I'd rather cut that line than risk it reading as 'stop your medicine'.",
+    "Is 'a daily routine she built herself' a fair description? If you remember how she felt (energy, sleep, mood) once her vitamin D came up, one real line would make this stronger.",
+    "Alternative hooks: (a) \"Her period came back after more than three months. I'm not the reason.\" (b) \"The most honest thing I can say about this client's result is who deserves the credit.\"",
+    "CTA template A, not B: her period came back with her doctor's prescription, so B ('came from reading her blood report and fixing things in order') wouldn't be accurate.",
+    "Fathom wasn't checked for this client: the case bank has only her initials. New client stories are needed: every other case is resting until mid-January."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-29T04:40:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed the 'doctor's, not mine' and 'That wouldn't be true' contrasts as staged lines, merged the three-item result row, cut 'It would be easy for me to' run-up and the tidy closer about credit being 'his or hers'. No facts added; CTA wording left as is."
+  },
+  "cta": {
+    "template": "A",
+    "first_comment": "Book a 30-minute call with me here: https://trainwithshweta.in/start",
+    "spots_confirmed": null
+  },
+  "quality": {
+    "passed": true,
+    "issues": [
+      "WARN: 5 numbers in a story post; keep the 3 that matter most"
+    ],
+    "checked_at": "2026-12-29T04:03:26+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-29T04:02:48+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-29T04:03:21+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-29T04:04:14+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-29-tue.png"
+    },
+    {
+      "at": "2026-12-29T04:04:25+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-29-tue.png"
+    }
+  ],
+  "learning": {
+    "references": [
+      "2025-12-18-pre-497538",
+      "2026-08-13-pre-667200",
+      "2026-01-08-pre-548032"
+    ],
+    "reused": "One honest human moment up front and a single memorable line readers can repeat ('Most good results have more than one cause'), as in her top posts.",
+    "improved": "Following lesson 15, the hook states the counter-intuitive thing (her doctor gets the credit) instead of a teaser, and the post carries no lab numbers at all."
+  }
+}
