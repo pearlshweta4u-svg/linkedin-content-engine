@@ -1,0 +1,157 @@
+{
+  "post_id": "2026-12-31-thu",
+  "date": "2026-12-31",
+  "scheduled_for": "2026-12-31T08:00:00+05:30",
+  "weekday": "Thursday",
+  "category": "save_worthy",
+  "pillar": "iron_b12_vitd",
+  "topic": "New ferritin cut-off for iron deficiency (ASH 2026 guideline, JAMA analysis Dec 2026): what to ask about your own iron report",
+  "angle": "A new guideline raises the ferritin threshold for iron deficiency in people who menstruate; a 14 Dec 2026 JAMA research letter shows it roughly doubles the share of US girls and women counted as iron deficient, mostly without anaemia. Told through a client (C09) whose ferritin would not be flagged by many lab ranges. Checklist of what to ask and note.",
+  "format": "recent guideline explained + checklist",
+  "story_ids": [
+    "C09"
+  ],
+  "story_structure": {},
+  "hook": "If your iron report says \"normal\", what is it actually being compared with?",
+  "hook_style": "direct_question",
+  "draft": "If your iron report says \"normal\", what is it actually being compared with?\n\nThat question got more important this month. A major society of blood specialists has raised the ferritin level it uses to call iron deficiency in women who have periods. Ferritin is your body's iron store. A ferritin that used to pass as fine can now count as low.\n\nResearchers in the US then applied the new cut-off to national survey data on girls and women of childbearing age. The share with iron deficiency went from about a quarter to close to half. Most of the newly counted women had normal haemoglobin, so they would never have shown up as anaemic.\n\nI see this in my practice too. One client in her forties, with Hashimoto's, had a ferritin result that many lab reports print without a flag. Under the newer cut-off, it is low.\n\nThe evidence behind the new line is still limited, and it's a US guideline, so your doctor may use a different one. Here's what you can do before your next blood test:\n\n1. Ask for ferritin by name. A haemoglobin or CBC alone can miss low iron stores.\n2. Write down your actual ferritin number, not just \"normal\".\n3. Ask your doctor which cut-off they use, and what they would do if you're close to it.\n4. Keep a simple note of your periods: how many days, and how heavy. Heavy periods are the most common reason for low iron at this age.\n5. Mention any recent fever, infection or illness. Ferritin goes up with inflammation, so it can look better than your stores really are.\n6. Don't start iron tablets on your own. Too much iron is harmful, and the reason your iron is low matters.\n\nWorth keeping for your next blood test.\n\nWhen did you last see your actual ferritin number?\n\n#IronDeficiency #WomensHealth",
+  "final": "If your iron report says \"normal\", what is it actually being compared with?\n\nA major society of blood specialists has just raised the ferritin level it uses to diagnose iron deficiency in women who have periods. Ferritin is your body's iron store, so a result that used to pass as fine can now count as low.\n\nUS researchers then applied the new cut-off to national survey data on girls and women of childbearing age. The share with iron deficiency went from about a quarter to close to half. Most of the women added had normal haemoglobin, which means a routine anaemia check would have missed them.\n\nI see this in my practice. One client in her forties, with Hashimoto's, had a ferritin result that many lab reports would print without a flag. By the newer cut-off, it's low.\n\nThe evidence behind the new line is still limited, and it's a US guideline, so your doctor may work with a different one. Before your next blood test:\n\n1. Ask for ferritin by name. A haemoglobin or CBC alone can miss low iron stores.\n2. Write down your actual ferritin number. \"Normal\" on its own tells you very little.\n3. Ask your doctor which cut-off they use, and what they would do if you're close to it.\n4. Keep a simple note of your periods: how many days, and how heavy. Heavy periods are the most common reason for low iron at this age.\n5. Mention any recent fever, infection or illness. Ferritin goes up with inflammation, so it can look better than your stores really are.\n6. Don't start iron tablets on your own. Too much iron is harmful, and the reason your iron is low matters.\n\nThis one is worth keeping for your next blood test.\n\nWhen did you last see your actual ferritin number?\n\n#IronDeficiency #WomensHealth",
+  "hashtags": [
+    "#IronDeficiency",
+    "#WomensHealth"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-57.jpg",
+    "eyebrow": "Iron check",
+    "title": "Normal ferritin, compared with what?",
+    "subtitle": "The line for low iron has moved",
+    "photo_right": -380,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta in a grey dress sitting on a bench among plants, smiling, one hand on her shoulder. Text: Iron check. Normal ferritin, compared with what? The line for low iron has moved."
+  },
+  "image_path": "content/images/2026-12-31-thu.png",
+  "image_alt": "Shweta Mehta in a grey dress sitting on a bench among plants, smiling, one hand on her shoulder. Text: Iron check. Normal ferritin, compared with what? The line for low iron has moved.",
+  "sources": [
+    {
+      "title": "American Society of Hematology 2026 guidelines for diagnosis of iron deficiency",
+      "url": "https://www.hematology.org/newsroom/press-releases/2026/new-approach-could-lead-to-earlier-diagnosis-of-iron-deficiency",
+      "publisher": "American Society of Hematology (Blood Advances; Powers JM, Lim MY, Achebe MO et al.)",
+      "published": "2026",
+      "accessed": "2026-12-29",
+      "claim": "Ferritin threshold of 30 ng/mL or less for diagnosing iron deficiency in menstruating people; advises against using 15 ng/mL or less. Conditional recommendation, low certainty of evidence. Diagnosis only, not screening or treatment."
+    },
+    {
+      "title": "American Society of Hematology Issues New Iron Deficiency Diagnostic Guidelines",
+      "url": "https://www.aabb.org/news-resources/news/article/2026/12/08/american-society-of-hematology-issues-new-iron-deficiency-diagnostic-guidelines",
+      "publisher": "AABB",
+      "published": "2026-12-08",
+      "accessed": "2026-12-29",
+      "claim": "Summary of the ASH thresholds and the low certainty of evidence."
+    },
+    {
+      "title": "Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines (research letter)",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858212",
+      "publisher": "JAMA (Abohashem S et al., Mass General Brigham); doi:10.1001/jama.2026.26764",
+      "published": "2026-12-14",
+      "accessed": "2026-12-29",
+      "claim": "NHANES 2021-23, 1,676 females aged 12-49: iron deficiency 26.4% under WHO 2020 thresholds vs 47.0% under ASH 2026; iron-deficiency anaemia 10.6% vs 12.7%; most newly classified had normal haemoglobin. Figures from secondary summaries (journal site not reachable from this session); post uses only 'about a quarter to close to half'."
+    },
+    {
+      "title": "Iron: Fact Sheet for Health Professionals",
+      "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
+      "publisher": "NIH Office of Dietary Supplements",
+      "published": "updated 2024",
+      "accessed": "2026-12-29",
+      "claim": "Ferritin is an acute-phase reactant (rises with inflammation); heavy menstrual bleeding is a leading cause of iron deficiency in women; excess iron is harmful."
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "A major blood-specialist society raised the ferritin cut-off for iron deficiency in people who menstruate",
+      "status": "ASH 2026 guideline (sources 1-2)"
+    },
+    {
+      "claim": "Share with iron deficiency went from about a quarter to close to half; most added had normal haemoglobin",
+      "status": "JAMA letter 14 Dec 2026 via secondary summaries (26.4% to 47.0%). Primary page not reachable; flagged for Shweta"
+    },
+    {
+      "claim": "Evidence still limited; US guideline",
+      "status": "ASH: conditional recommendation, low certainty"
+    },
+    {
+      "claim": "Client in her forties with Hashimoto's, ferritin many lab reports wouldn't flag",
+      "status": "case C09: ferritin 25 (then 36). Many Indian lab ranges for women start at about 10-15 ng/mL, so 25 prints unflagged; 25 is below the ASH 30 cut-off"
+    },
+    {
+      "claim": "Ferritin rises with inflammation; heavy periods most common cause of low iron in women of this age; too much iron is harmful",
+      "status": "NIH ODS iron fact sheet; well established"
+    }
+  ],
+  "questions_for_shweta": [
+    "Client example is C09 (BJ): 'ferritin 25, then 36' in the case bank. Was 25 her first result with you, or a mid-programme retest? The post only says her result 'many lab reports would print without a flag' and is low by the new cut-off. If 25 wasn't a real reading of hers, I'll change the line.",
+    "I couldn't open the JAMA page itself from here; the 'quarter to close to half' comes from summaries of it (26.4% to 47.0%). Worth a quick look before approving.",
+    "Alternative hooks: (a) \"The line for 'low iron' has just moved, and far more women are now below it.\" (b) \"Your ferritin may be 'normal' on paper and low by the newest guidance.\"",
+    "Wednesday's post is about B12, so this is the second deficiency post in a row. If that feels like too much, SKIP one of them."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-29T04:35:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Cut the staged run-up ('That question got more important this month'), the 'Here's what you can do' announcer and a not-X contrast in item 2; merged the definition of ferritin into the guideline sentence. No facts added."
+  },
+  "cta": null,
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-29T04:09:56+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-29T04:09:56+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-29T04:09:56+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-29T04:11:05+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-31-thu.png"
+    },
+    {
+      "at": "2026-12-29T04:11:17+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-31-thu.png"
+    }
+  ],
+  "learning": {
+    "references": [
+      "2026-11-13-fri",
+      "2026-12-02-wed",
+      "2026-08-12-pre-217472"
+    ],
+    "reused": "A timely, big relevant fact with one clear action, like the strong 13 Nov post, and a client moment from her practice before the list (lesson 3: list inside a story).",
+    "improved": "Opens on a question readers can answer from their own report, and gives one memorable line ('\"Normal\" on its own tells you very little') instead of a long explainer."
+  }
+}

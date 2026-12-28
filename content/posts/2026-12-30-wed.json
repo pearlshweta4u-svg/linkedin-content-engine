@@ -1,0 +1,176 @@
+{
+  "post_id": "2026-12-30-wed",
+  "date": "2026-12-30",
+  "scheduled_for": "2026-12-30T08:00:00+05:30",
+  "weekday": "Wednesday",
+  "category": "educational",
+  "pillar": "iron_b12_vitd",
+  "topic": "B12 for vegetarian women: why a result just above the lab's lower limit can still be a grey zone",
+  "angle": "B12 occurs naturally only in animal foods, so vegetarians run low more often; NICE NG239 calls 180-350 ng/L indeterminate. Shown through client C01, whose B12 of 209 would print without a flag, rebuilt alongside iron and vitamin D.",
+  "format": "explainer + client example",
+  "story_ids": [
+    "C01"
+  ],
+  "story_structure": {},
+  "hook": "Her B12 came back at 209. Many lab reports print that without a flag. UK guidance calls it a grey zone.",
+  "hook_style": "surprising_number",
+  "draft": "Her B12 came back at 209. Most reports print that without a flag. UK guidance calls it a grey zone.\n\nIf you're vegetarian, B12 is the vitamin I'd ask about first. It's found naturally only in animal foods. Milk, curd, paneer and eggs give you some, but even vegetarians who eat dairy and eggs are at higher risk of running low. Indian studies keep finding deficiency is more common in vegetarians, although labs use different cut-offs, so the exact numbers vary.\n\nLow B12 creeps up slowly. Tiredness, pins and needles, mouth ulcers, breathlessness, and changes in memory or mood are all on the list. It's easy to blame every one of them on a busy life.\n\nThe tricky part is the report. Many labs print a range that starts around 200. NICE, the UK's guideline body, calls a result between 180 and 350 \"indeterminate\" and suggests a further test if you have symptoms.\n\nThat's where my client was. She was in her thirties and had been on thyroid medicine for twenty years. Her iron and vitamin D were low too. We rebuilt all three before anything else, and her B12 came up to 367.\n\nSome things lower B12 over time: long-term metformin, long-term acidity tablets, and autoimmune conditions such as thyroid disease. If you take one of these medicines, don't stop it. Ask your doctor whether a B12 test makes sense for you.\n\nAt your next blood test, ask for B12 by name and write down the number. If it's under 350 and you have symptoms, ask whether you need a further test.\n\nAre you vegetarian, and has anyone ever checked your B12?\n\n#VitaminB12 #ThyroidHealth",
+  "final": "Her B12 came back at 209. Many lab reports print that without a flag. UK guidance calls it a grey zone.\n\nIf you're vegetarian, B12 is the vitamin I'd ask about first. It's found naturally only in animal foods. Milk, curd, paneer and eggs give you some, but even vegetarians who eat dairy and eggs are more likely to run low. Indian studies keep finding more deficiency among vegetarians, although labs use different cut-offs, so the exact figures vary.\n\nLow B12 creeps up slowly. Tiredness, pins and needles, mouth ulcers, breathlessness, and changes in memory or mood are all on the list, and it's easy to put every one of them down to a busy life.\n\nThen there's the report. Many labs print a range that starts around 200. NICE, the UK's guideline body, calls a result between 180 and 350 \"indeterminate\" and suggests a further test if you have symptoms.\n\nMy client was in that zone. She was in her thirties and had been on thyroid medicine for twenty years, and her iron and vitamin D were low as well. We rebuilt all three before anything else, and her B12 came up to 367.\n\nLong-term metformin, long-term acidity tablets and autoimmune conditions such as thyroid disease can all lower B12 over time. If you take one of these medicines, keep taking it, and ask your doctor whether a B12 test makes sense for you.\n\nAt your next blood test, ask for B12 by name and write the number down. If it's under 350 and you have symptoms, ask whether you need a further test.\n\nAre you vegetarian, and has anyone ever checked your B12?\n\n#VitaminB12 #ThyroidHealth",
+  "hashtags": [
+    "#VitaminB12",
+    "#ThyroidHealth"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-26.jpg",
+    "eyebrow": "Vegetarian?",
+    "title": "Your B12 says normal. Is it?",
+    "subtitle": "The grey zone on your report",
+    "photo_right": -380,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta sitting at a wooden outdoor table, looking to one side mid-conversation. Text: Vegetarian? Your B12 says normal. Is it? The grey zone on your report."
+  },
+  "image_path": "content/images/2026-12-30-wed.png",
+  "image_alt": "Shweta Mehta sitting at a wooden outdoor table, looking to one side mid-conversation. Text: Vegetarian? Your B12 says normal. Is it? The grey zone on your report.",
+  "sources": [
+    {
+      "title": "Vitamin B12: Fact Sheet for Health Professionals",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+      "publisher": "NIH Office of Dietary Supplements",
+      "published": "2025-07-02",
+      "accessed": "2026-12-29",
+      "claim": "B12 is found in foods of animal origin and not naturally in plant foods; vegetarians who eat dairy or eggs are still at higher risk; metformin, PPIs/H2 blockers, atrophic gastritis and age lower B12; cut-offs vary by lab, check MMA when serum B12 is 150-399 pg/mL."
+    },
+    {
+      "title": "Vitamin B12 deficiency in over 16s: diagnosis and management (NG239)",
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations",
+      "publisher": "NICE",
+      "published": "2024-03-06",
+      "accessed": "2026-12-29",
+      "claim": "Total B12 of 180-350 ng/L is indeterminate; consider MMA if symptoms; risk factors include another autoimmune condition such as thyroid disease."
+    },
+    {
+      "title": "Symptoms - Vitamin B12 or folate deficiency anaemia",
+      "url": "https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/symptoms/",
+      "publisher": "NHS",
+      "published": "reviewed 2023-02",
+      "accessed": "2026-12-29",
+      "claim": "Symptoms usually develop gradually: tiredness, pins and needles, mouth ulcers, breathlessness, memory and mood changes."
+    },
+    {
+      "title": "Vitamin B12 status in India: a review (Malik & Trilok-Kumar)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33612626/",
+      "publisher": "PubMed (review of 14 Indian studies)",
+      "published": "2020",
+      "accessed": "2026-12-29",
+      "claim": "Deficiency higher in vegetarians; studies used different cut-offs."
+    },
+    {
+      "title": "ICMR-NIN urban Hyderabad B12 study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26667891/",
+      "publisher": "PubMed",
+      "published": "2015",
+      "accessed": "2026-12-29",
+      "claim": "54% of vegetarians vs 31% on mixed diets were B12 deficient."
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "B12 occurs naturally only in animal foods; vegetarians who eat dairy/eggs still at higher risk",
+      "status": "NIH ODS"
+    },
+    {
+      "claim": "Indian studies find more deficiency among vegetarians; cut-offs vary",
+      "status": "Malik & Trilok-Kumar 2020 review; ICMR-NIN study"
+    },
+    {
+      "claim": "Symptoms list and gradual onset",
+      "status": "NHS symptoms page"
+    },
+    {
+      "claim": "Many lab ranges start around 200",
+      "status": "common Indian lab reference ranges about 190-210 pg/mL at the lower end; ODS: cut-offs vary by lab"
+    },
+    {
+      "claim": "NICE: 180-350 indeterminate, further test if symptoms",
+      "status": "NICE NG239 (ng/L = pg/mL)"
+    },
+    {
+      "claim": "Client in her thirties, twenty years on thyroid medicine, iron and vitamin D low, B12 209 to 367, rebuilt first",
+      "status": "case C01 [ME]"
+    },
+    {
+      "claim": "Metformin, acidity tablets (PPIs/H2 blockers), autoimmune conditions such as thyroid disease lower B12",
+      "status": "NIH ODS; NICE NG239 risk factors"
+    },
+    {
+      "claim": "Hashimoto's causes B12 deficiency",
+      "status": "NOT claimed: evidence mixed (2023 meta-analysis); post only lists thyroid disease as a NICE risk factor"
+    }
+  ],
+  "questions_for_shweta": [
+    "Client example is C01 (KR): B12 209 to 367, rebuilt with iron and vitamin D. Her TSH change and dose conversation are left out on purpose. OK to use her as a short example again?",
+    "Alternative hooks: (a) \"If you're vegetarian, this is the blood test I'd ask about first.\" (b) \"A B12 of 209 looks fine on most reports. It may not be.\"",
+    "Thursday is about iron, so this is the first of two deficiency posts in a row. SKIP one if that feels like too much."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-29T04:45:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Merged the hook's three short sentences, removed the staged 'The tricky part is' and 'That's where my client was' run-ups, turned 'don't stop it' into a plain instruction, and merged the list of B12 lowerers into one sentence. No facts added."
+  },
+  "cta": null,
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-29T04:10:40+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-29T04:10:35+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-29T04:10:35+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-29T04:11:04+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-30-wed.png"
+    },
+    {
+      "at": "2026-12-29T04:11:16+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2026-12-30-wed.png"
+    }
+  ],
+  "learning": {
+    "references": [
+      "2026-12-02-wed",
+      "2026-11-13-fri",
+      "2025-12-18-pre-497538"
+    ],
+    "reused": "A client's real number up front (like her best educational posts) and Indian food detail women recognise (curd, paneer).",
+    "improved": "One simple rule readers can repeat ('under 350 with symptoms, ask for a further test') instead of a general explainer, per lessons 6 and 16."
+  }
+}
