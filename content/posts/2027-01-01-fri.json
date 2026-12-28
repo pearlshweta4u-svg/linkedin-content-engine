@@ -1,0 +1,143 @@
+{
+  "post_id": "2027-01-01-fri",
+  "date": "2027-01-01",
+  "scheduled_for": "2027-01-01T08:00:00+05:30",
+  "weekday": "Friday",
+  "category": "health_wellness",
+  "pillar": "mental_emotional",
+  "topic": "New Year resolutions: add rather than cut, expect habits to take months, and measure more than the scale",
+  "angle": "Friday story-first: client C10 (late perimenopause) whose cravings, binge eating and food guilt went while her weight moved little. Evidence in plain words: approach ('start') goals kept more often than avoidance ('stop') goals (Oscarsson 2020); habit automaticity typically about two months with wide variation, and a missed day doesn't derail it (Singh 2024, Lally 2010). Honest that tracking non-scale outcomes is coaching practice, not proven.",
+  "format": "client story + research in plain words + one practical step",
+  "story_ids": [
+    "C10"
+  ],
+  "story_structure": {},
+  "hook": "The scale barely moved for her in six months. Her afternoon cravings were gone by the second week.",
+  "hook_style": "curiosity_gap",
+  "draft": "The scale barely moved for her in six months. Her afternoon cravings were gone by the second week.\n\nShe was in her mid-forties, in late perimenopause, and binge eating and food guilt had been part of her days. By the end of our work together both were gone, she was sleeping better, and her family had started eating the way she did. Her weight came down only a little.\n\nMost New Year resolutions are about the scale. The research on resolutions points somewhere else.\n\nIn a large experiment on New Year resolutions, people who chose a \"start doing\" goal kept it more often than people who chose a \"stop doing\" goal. The difference was modest and people judged their own success, but it's a useful nudge.\n\nNew habits also take longer than we expect. A recent review of habit research put the typical time for a habit to feel automatic at around two months, with huge differences between people. Missing a single day didn't undo the habit.\n\nThe evidence on tracking things other than weight is thinner. I can't point you to a trial showing it keeps you going. In my practice, it's what keeps women going when the scale is slow.\n\nSo pick one thing to add this month, and tie it to something you already do every day. Once a week, write down how your afternoons, sleep and cravings feel, alongside your weight.\n\nWhat's one thing you want to add this year, instead of cutting?\n\nI work 1:1 with women who are tired of bad blood reports and no answers. My Report to Results System decodes your report, fixes what's underneath (gut, sleep, nutrients) and retests every 2 months, so you see the change on paper.\n\nI take only 10 new clients a month. Book a 30-minute call with me (link in the first comment).\n\n#Perimenopause #WomensHealth",
+  "final": "The scale barely moved for her in six months. Her afternoon cravings were gone by the second week.\n\nShe was in her mid-forties and in late perimenopause, and binge eating and food guilt had been part of her days. By the end of our work together both had gone. She was sleeping better, her family had started eating the way she did, and her weight had come down only a little.\n\nMost New Year resolutions are about the scale, and the research on resolutions points somewhere else.\n\nIn a large experiment on New Year resolutions, people who chose a \"start doing\" goal kept it more often than people who chose a \"stop doing\" goal. The gap was modest and people rated their own success, so take it as a nudge.\n\nHabits also take longer than we expect. A recent review of habit research put the typical time for a new habit to feel automatic at around two months, with huge differences between people. Missing a single day didn't undo it.\n\nThe evidence on tracking things other than weight is thinner, and I can't point you to a trial that proves it helps. In my practice, it's what keeps women going while the scale is slow.\n\nSo pick one thing to add this month and tie it to something you already do every day. Once a week, note how your afternoons, sleep and cravings feel, alongside your weight.\n\nWhat's one thing you want to add this year?\n\n#Perimenopause #WomensHealth",
+  "hashtags": [
+    "#Perimenopause",
+    "#WomensHealth"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-10.jpg",
+    "eyebrow": "New Year",
+    "title": "The scale barely moved. What did?",
+    "subtitle": "Measure more than your weight",
+    "photo_right": -380,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta sitting on a ledge in front of green plants, smiling at the camera. Text: New Year. The scale barely moved. What did? Measure more than your weight."
+  },
+  "image_path": "content/images/2027-01-01-fri.png",
+  "image_alt": "Shweta Mehta sitting on a ledge in front of green plants, smiling at the camera. Text: New Year. The scale barely moved. What did? Measure more than your weight.",
+  "sources": [
+    {
+      "title": "A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288/",
+      "publisher": "PLOS ONE (Oscarsson, Carlbring, Andersson, Rozental); doi:10.1371/journal.pone.0234097",
+      "published": "2020-12-09",
+      "accessed": "2026-12-29",
+      "claim": "1,062 Swedish adults: approach goals succeeded more often than avoidance goals at one year (58.9% vs 47.1%); small effect; self-rated success; high mid-year dropout."
+    },
+    {
+      "title": "Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+      "publisher": "Healthcare (Singh, Murphy, Maher, Smith); doi:10.3390/healthcare12232488",
+      "published": "2024",
+      "accessed": "2026-12-29",
+      "claim": "20 studies, 2,601 people: median time to habit about 59-66 days, means 106-154 days, individual range 4-335 days; many studies at high risk of bias."
+    },
+    {
+      "title": "How are habits formed: Modelling habit formation in the real world",
+      "url": "https://doi.org/10.1002/ejsp.674",
+      "publisher": "European Journal of Social Psychology (Lally et al.)",
+      "published": "2010",
+      "accessed": "2026-12-29",
+      "claim": "Median 66 days to automaticity; missing one opportunity did not materially affect habit formation (checked via index listings and Gardner, Lally & Wardle 2012, https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/)."
+    }
+  ],
+  "claims_checked": [
+    {
+      "claim": "Mid-forties, late perimenopause (labs), cravings gone by week two, binge eating and food guilt gone, better sleep, family eating healthier, modest weight change over six months",
+      "status": "case C10 [ME]; weight -3.6 kg written as 'only a little', per the caveat"
+    },
+    {
+      "claim": "'Start doing' goals kept more often than 'stop doing' goals; modest gap; self-rated",
+      "status": "Oscarsson 2020, read in full by the research step"
+    },
+    {
+      "claim": "Typical time to habit around two months; huge variation",
+      "status": "Singh 2024 review (median 59-66 days), Lally 2010 (median 66 days)"
+    },
+    {
+      "claim": "Missing a single day didn't undo the habit",
+      "status": "Lally 2010 / Gardner 2012; index-verified only"
+    },
+    {
+      "claim": "No trial proves tracking non-scale outcomes helps",
+      "status": "research step found none; stated honestly as her practice"
+    }
+  ],
+  "questions_for_shweta": [
+    "Client is C10 (AR), the same woman as the 3 and 10 Dec posts (short examples) and probably your 18 Sep post. This is the first time her story leads. OK, or would you rather rest her?",
+    "Alternative hooks: (a) \"Six months, and her weight barely moved. I'd still call it one of my best results.\" (b) \"Her New Year win didn't show on the scale.\"",
+    "No CTA on this Friday: your template A contains digits (1:1, 2 months, 10, 30-minute), and the engine's Friday no-numbers check blocks them, the same reason the 18 and 25 Dec Fridays went out without one. Reply with a CTA wording in words (e.g. 'one-to-one', 'every two months', 'ten new clients', 'a half-hour call') if you want one here, or ask for the check to exempt CTA lines."
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-29T04:55:00+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed the 'instead of cutting' contrast in the closing question and 'points somewhere else' staging kept to one clause; merged the three-part result list into ordinary sentences; cut 'it's a useful nudge' filler. No facts added; CTA wording left as is."
+  },
+  "cta": null,
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "checked_at": "2026-12-29T04:13:54+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-29T04:13:40+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-29T04:13:54+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-29T04:14:00+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2027-01-01-fri.png"
+    }
+  ],
+  "learning": {
+    "references": [
+      "2025-12-18-pre-497538",
+      "2026-08-12-pre-217472",
+      "2026-11-13-fri"
+    ],
+    "reused": "Opens on one before-and-after contrast women recognise and a timely hook (New Year's Day), like the strong 13 Nov Friday post.",
+    "improved": "Per lesson 17, the opening is a concrete story line instead of a research-first line, and the post gives one clear action."
+  }
+}
