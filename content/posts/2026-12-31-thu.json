@@ -143,6 +143,11 @@
       "at": "2026-12-29T04:11:17+05:30",
       "event": "image_rendered",
       "path": "content/images/2026-12-31-thu.png"
+    },
+    {
+      "at": "2026-12-29T04:11:35+05:30",
+      "event": "image_public_url",
+      "url": "https://media.zernio.com/temp/1798497694759_19b849d4756e9ca1_2026-12-31-thu.png"
     }
   ],
   "learning": {
@@ -153,5 +158,6 @@
     ],
     "reused": "A timely, big relevant fact with one clear action, like the strong 13 Nov post, and a client moment from her practice before the list (lesson 3: list inside a story).",
     "improved": "Opens on a question readers can answer from their own report, and gives one memorable line ('\"Normal\" on its own tells you very little') instead of a long explainer."
-  }
+  },
+  "image_public_url": "https://media.zernio.com/temp/1798497694759_19b849d4756e9ca1_2026-12-31-thu.png"
 }
