@@ -79,7 +79,7 @@
   ],
   "humanizer": {
     "applied": true,
-    "at": "2026-12-29T04:40:00+05:30",
+    "at": "2026-12-29T04:02:00+05:30",
     "version": "3.1.0",
     "changes_summary": "Removed the 'doctor's, not mine' and 'That wouldn't be true' contrasts as staged lines, merged the three-item result row, cut 'It would be easy for me to' run-up and the tidy closer about credit being 'his or hers'. No facts added; CTA wording left as is."
   },
@@ -142,6 +142,11 @@
       "at": "2026-12-29T04:04:41+05:30",
       "event": "zernio_validated",
       "detail": "ok"
+    },
+    {
+      "at": "2026-12-29T04:04:58+05:30",
+      "event": "copied_to_drive",
+      "file_id": "164MWSqqChslzfZqDXcuZflKi-pp2TSQY"
     }
   ],
   "learning": {
@@ -169,5 +174,6 @@
     "checked_at": "2026-12-29T04:04:41+05:30",
     "text_sha": "fdb0ff33e8f9dd03",
     "image_path": "content/images/2026-12-29-tue.png"
-  }
+  },
+  "drive_file_id": "164MWSqqChslzfZqDXcuZflKi-pp2TSQY"
 }
