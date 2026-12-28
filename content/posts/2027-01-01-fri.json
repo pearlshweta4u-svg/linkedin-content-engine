@@ -134,6 +134,11 @@
       "at": "2026-12-29T04:14:12+05:30",
       "event": "image_public_url",
       "url": "https://media.zernio.com/temp/1798497851866_822d24ef6dc7996d_2027-01-01-fri.png"
+    },
+    {
+      "at": "2026-12-29T04:14:16+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -145,5 +150,21 @@
     "reused": "Opens on one before-and-after contrast women recognise and a timely hook (New Year's Day), like the strong 13 Nov Friday post.",
     "improved": "Per lesson 17, the opening is a concrete story line instead of a research-first line, and the post gives one clear action."
   },
-  "image_public_url": "https://media.zernio.com/temp/1798497851866_822d24ef6dc7996d_2027-01-01-fri.png"
+  "image_public_url": "https://media.zernio.com/temp/1798497854444_ea29254622e0d488_2027-01-01-fri.png",
+  "zernio_validation": {
+    "valid": true,
+    "post_errors": [],
+    "post_warnings": [],
+    "media": {
+      "valid": true,
+      "format": "png",
+      "width": 2160,
+      "height": 2700,
+      "size": 5389225,
+      "code": null
+    },
+    "checked_at": "2026-12-29T04:14:16+05:30",
+    "text_sha": "d96b21cf3c41c722",
+    "image_path": "content/images/2027-01-01-fri.png"
+  }
 }
