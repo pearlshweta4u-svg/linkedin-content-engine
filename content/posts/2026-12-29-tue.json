@@ -165,6 +165,11 @@
       "event": "decision_approve",
       "by": "shweta",
       "via": "batch_reply"
+    },
+    {
+      "at": "2026-12-29T12:02:41+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -176,7 +181,7 @@
     "reused": "One honest human moment up front and a single memorable line readers can repeat ('Most good results have more than one cause'), as in her top posts.",
     "improved": "Following lesson 15, the hook states the counter-intuitive thing (her doctor gets the credit) instead of a teaser, and the post carries no lab numbers at all."
   },
-  "image_public_url": "https://media.zernio.com/temp/1798497279350_b6675637195d7d42_2026-12-29-tue.png",
+  "image_public_url": "https://media.zernio.com/temp/1798525958542_eeea4504fa5a2e0d_2026-12-29-tue.png",
   "zernio_validation": {
     "valid": true,
     "post_errors": [],
@@ -189,7 +194,7 @@
       "size": 5202381,
       "code": null
     },
-    "checked_at": "2026-12-29T04:04:41+05:30",
+    "checked_at": "2026-12-29T12:02:41+05:30",
     "text_sha": "fdb0ff33e8f9dd03",
     "image_path": "content/images/2026-12-29-tue.png"
   },
