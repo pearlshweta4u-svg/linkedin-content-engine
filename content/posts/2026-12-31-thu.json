@@ -106,14 +106,14 @@
     "issues": [],
     "checked_at": "2026-12-29T04:09:56+05:30"
   },
-  "approval_status": "pending",
+  "approval_status": "approved",
   "approval": {
     "requested_at": "2026-12-29T04:12:55+05:30",
     "reminder_sent_at": "2026-12-29T07:02:36+05:30",
-    "decided_at": null,
-    "decided_by": null,
-    "channel": null,
-    "note": null,
+    "decided_at": "2026-12-29T12:02:21+05:30",
+    "decided_by": "shweta",
+    "channel": "email",
+    "note": "batch reply",
     "message_id": "1a2bed218b4b73b1",
     "reminder_message_id": "1a2bf6d6d002ca3b"
   },
@@ -170,6 +170,12 @@
       "at": "2026-12-29T07:02:36+05:30",
       "event": "reminded",
       "message_id": "1a2bf6d6d002ca3b"
+    },
+    {
+      "at": "2026-12-29T12:02:25+05:30",
+      "event": "decision_approve",
+      "by": "shweta",
+      "via": "batch_reply"
     }
   ],
   "learning": {
