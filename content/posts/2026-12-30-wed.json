@@ -195,6 +195,11 @@
       "event": "decision_approve",
       "by": "shweta",
       "via": "batch_reply"
+    },
+    {
+      "at": "2026-12-29T12:02:57+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
   "learning": {
@@ -206,7 +211,7 @@
     "reused": "A client's real number up front (like her best educational posts) and Indian food detail women recognise (curd, paneer).",
     "improved": "One simple rule readers can repeat ('under 350 with symptoms, ask for a further test') instead of a general explainer, per lessons 6 and 16."
   },
-  "image_public_url": "https://media.zernio.com/temp/1798497690863_2af82053ab9cf387_2026-12-30-wed.png",
+  "image_public_url": "https://media.zernio.com/temp/1798525975111_57eaf2ad53ec61c9_2026-12-30-wed.png",
   "zernio_validation": {
     "valid": true,
     "post_errors": [],
@@ -219,7 +224,7 @@
       "size": 4829421,
       "code": null
     },
-    "checked_at": "2026-12-29T04:11:33+05:30",
+    "checked_at": "2026-12-29T12:02:57+05:30",
     "text_sha": "5eafc8f1fd5d6435",
     "image_path": "content/images/2026-12-30-wed.png"
   },
