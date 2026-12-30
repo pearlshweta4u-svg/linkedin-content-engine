@@ -26,7 +26,8 @@ SIZES = {"story": (1080, 1080), "steps": (1080, 1080), "stat": (1080, 1080), "ch
          "photo": (1080, 1350), "scene": (1080, 1350)}
 MIN_FONT_PX = 30  # smallest body text; ~10px on a phone. Fine print (source) is 22px.
 DEFAULT_TEMPLATE = {"personal_story": "story", "client_story": "story", "educational": "steps",
-                    "save_worthy": "checklist", "health_wellness": "stat"}
+                    "save_worthy": "checklist", "health_wellness": "stat",
+                    "client_takeaways": "checklist", "trending": "steps", "myth_busting": "story"}
 LIMITS = {"title": 80, "subtitle": 110, "eyebrow": 36, "item": 60, "items": 7, "stat": 7,
           "stat_label": 80, "source": 120}
 

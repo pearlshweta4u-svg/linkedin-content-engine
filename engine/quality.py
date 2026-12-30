@@ -21,7 +21,12 @@ MEDICAL_RED_FLAGS = [
     r"\b\d+\s?(mg|mcg|iu)\b(?!\s*/)",  # doses; lab units like mg/dL are fine
     r"\bdetox\b", r"\bmiracle\b",
 ]
-REQUIRES_SOURCE_CATEGORIES = {"save_worthy", "health_wellness"}
+REQUIRES_SOURCE_CATEGORIES = {"save_worthy", "health_wellness", "trending", "myth_busting"}
+# Weekly sequence from 5 Jan 2027 (Shweta, 30 Dec 2026): Mon client story, Tue personal story,
+# Wed client takeaways, Thu trending, Fri myth busting.
+LIST_CATEGORIES = {"save_worthy", "client_takeaways"}  # list posts get the longer word limit
+# A myth-busting claim may be bold, but only on evidence this strong.
+MYTH_EVIDENCE_OK = {"strong", "well_established", "guideline"}
 
 # Story posts must follow a named storytelling structure (Shweta, 9 Nov 2026).
 STORY_FRAMEWORKS = {
@@ -57,9 +62,10 @@ URL_RE = re.compile(r"https?://|www\.|\b[\w-]+\.(com|org|gov|in|net|io)(/|\b)", 
 LIST_MARKER_RE = re.compile(r"^\s*\d{1,2}[.)]\s", re.M)
 # A client case (C..) or personal story (P..) used only as a brief example (Wed/Thu)
 # rests for this many days; full story posts (Mon/Tue) keep story_cooldown_days.
-EXAMPLE_CATEGORIES = {"educational", "save_worthy"}
+EXAMPLE_CATEGORIES = {"educational", "save_worthy", "client_takeaways", "trending", "myth_busting"}
 # Same rule for Friday health posts (Shweta, 20 Nov 2026).
-NO_STATS_CATEGORIES = {"save_worthy": "Thursday", "health_wellness": "Friday"}
+NO_STATS_CATEGORIES = {"save_worthy": "Thursday", "health_wellness": "Friday",
+                       "trending": "Thursday", "myth_busting": "Friday"}
 
 NUMBER_CLAIM = re.compile(r"\b\d+(\.\d+)?\s?%|\b\d+\s+(in|out of)\s+\d+\b", re.I)
 
@@ -109,7 +115,7 @@ def check(record: dict, settings: dict, history: list[dict] | None = None) -> li
         issues.append("BLOCK: Humanizer pass not recorded (mandatory for every post)")
 
     wc = word_count(text)
-    max_words = q["max_words_save_worthy"] if record.get("category") == "save_worthy" else q["max_words"]
+    max_words = q["max_words_save_worthy"] if record.get("category") in LIST_CATEGORIES else q["max_words"]
     if wc < q["min_words"]:
         issues.append(f"WARN: only {wc} words (guide {q['min_words']}-{max_words})")
     if wc > max_words:
@@ -139,7 +145,7 @@ def check(record: dict, settings: dict, history: list[dict] | None = None) -> li
 
     if record.get("category") in REQUIRES_SOURCE_CATEGORIES and not record.get("sources"):
         issues.append("BLOCK: research-based category with no sources recorded")
-    if NUMBER_CLAIM.search(text) and not record.get("sources") and record.get("category") != "client_story":
+    if NUMBER_CLAIM.search(text) and not record.get("sources") and record.get("category") not in ("client_story", "client_takeaways"):
         issues.append("WARN: statistic-like number in text but no sources recorded")
     for s in record.get("sources") or []:
         if not s.get("url"):
@@ -177,6 +183,36 @@ def check(record: dict, settings: dict, history: list[dict] | None = None) -> li
     ids = record.get("story_ids") or []
     if cat == "educational" and not any(str(i).upper().startswith("C") for i in ids):
         issues.append("WARN: Wednesday post has no client example; anchor the idea in a case from case-bank-clients.md (add its id to story_ids)")
+    # Wednesday (from 5 Jan 2027): takeaways from her client work, so at least one real case
+    if cat == "client_takeaways" and not any(str(i).upper().startswith("C") for i in ids):
+        issues.append("BLOCK: Wednesday takeaways post has no client case; build it from case-bank-clients.md (add the C ids to story_ids)")
+    # Thursday (from 5 Jan 2027): something that trended in the previous week
+    if cat == "trending":
+        if not str(record.get("trend") or "").strip():
+            issues.append("BLOCK: Thursday trending post has no `trend` (what trended last week, and where it was seen)")
+        dates = []
+        for s_ in record.get("sources") or []:
+            try:
+                dates.append(date.fromisoformat(str(s_.get("published", ""))[:10]))
+            except ValueError:
+                pass
+        try:
+            d_ = date.fromisoformat(record["date"])
+            batch_tue = d_ - timedelta(days=(d_.weekday() - 1) % 7)
+            cut = batch_tue - timedelta(days=q.get("trend_max_age_days", 10))
+            if not dates or max(dates) < cut:
+                issues.append(f"BLOCK: Thursday trending post needs a source published on or after {cut} (`published` date on the source)")
+        except (KeyError, ValueError):
+            pass
+    # Friday (from 5 Jan 2027): break one myth with a bold claim that is true
+    if cat == "myth_busting":
+        for f in ("myth", "truth"):
+            if not str(record.get(f) or "").strip():
+                issues.append(f"BLOCK: Friday myth-busting post has no `{f}`")
+        if str(record.get("evidence_strength") or "").lower() not in MYTH_EVIDENCE_OK:
+            issues.append(f"BLOCK: Friday bold claim needs evidence_strength in {sorted(MYTH_EVIDENCE_OK)}; soften the claim or pick another myth")
+        if record.get("hook_style") != "contrarian":
+            issues.append("WARN: Friday myth-busting post usually opens with a contrarian hook")
     # Thursday: no numbers, links or study citations in the post; relate it to a client or personal story
     if cat in NO_STATS_CATEGORIES:
         day = NO_STATS_CATEGORIES[cat]
@@ -193,7 +229,7 @@ def check(record: dict, settings: dict, history: list[dict] | None = None) -> li
             issues.append(f"BLOCK: {day} post has exact numbers ({', '.join(nums[:5])}); use plain words (\"most\", \"in your forties\")")
         if not ids:
             # Friday is story-first since 15 Dec 2026 (Fridays scored lowest for five weeks): a story is required.
-            level = "BLOCK" if cat == "health_wellness" else "WARN"
+            level = "BLOCK" if cat == "health_wellness" else "WARN"  # Fri myth busting: WARN
             issues.append(f"{level}: {day} post isn't linked to a client problem or personal story (story_ids empty)")
 
     issues += cta_issues(record, settings, history)
@@ -260,7 +296,7 @@ def cta_issues(record: dict, settings: dict, history: list[dict] | None = None) 
     cat = record.get("category")
     allowed = (c.get("templates_by_category") or {}).get(cat, [])
     if cat == "personal_story":
-        out.append("BLOCK: no CTA on Monday personal stories (knowledge/cta.md)")
+        out.append("BLOCK: no CTA on personal stories (Tuesdays from 5 Jan 2027; knowledge/cta.md)")
     elif cta.get("template") not in allowed:
         out.append(f"BLOCK: CTA template {cta.get('template')!r} not allowed for {cat} (allowed: {', '.join(allowed) or 'none'})")
     if cta.get("template") == "D" and not cta.get("spots_confirmed"):

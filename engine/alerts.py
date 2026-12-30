@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from datetime import date, timedelta
 
-PHOTO_CATEGORIES = ("personal_story", "client_story", "educational")
+PHOTO_CATEGORIES = ("personal_story", "client_story", "educational", "client_takeaways", "trending", "myth_busting")
 SCENE_CATEGORIES = ("save_worthy", "health_wellness")
 
 

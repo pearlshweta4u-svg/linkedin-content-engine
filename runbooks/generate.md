@@ -33,7 +33,7 @@ Nothing runs from Wednesday to Monday; Zernio publishes the scheduled posts.
 **Per post (steps 1–9), for each D:**
 
 1. **Context**
-   - Read `knowledge/` (all files) and the category for D (Mon `personal_story`, Tue `client_story`, Wed `educational`, Thu `save_worthy`, Fri `health_wellness`).
+   - Read `knowledge/` (all files) and the category for D. **From the 5 Jan 2027 batch (Shweta, 30 Dec 2026): Mon `client_story`, Tue `personal_story`, Wed `client_takeaways`, Thu `trending`, Fri `myth_busting`** (`python3 -m engine new $D` sets it). The day rules in step 2a below replace the older Mon–Fri rules in step 2 wherever they differ.
    - Run `python3 -m engine history`. Also read `published_before_engine` (her own earlier LinkedIn posts, from `history/posts.json`): don't repeat a topic or story she posted in the last 6 weeks, and treat her top performers as signals of what resonates. Respect `stories_on_cooldown`, `topics_on_cooldown` and `pillars_last_5`, prefer `pillars_missing_last_28d`, avoid the hook shapes in `recent_hooks`, and rotate `formats_last_8`.
 
 1b. **Learn from what performed** (auto-improve, Shweta, 20 Nov 2026). The learning system lives in a separate repo.
@@ -59,6 +59,35 @@ Nothing runs from Wednesday to Monday; Zernio publishes the scheduled posts.
      **Same rule as Thursday (Shweta, 20 Nov 2026): no exact numbers, no links, no study or journal names in the post.** Say what the evidence means in plain words and relate it to a client problem or her own story (C/P id in `story_ids`). Sources stay in `sources` and the approval email. `engine check` blocks digits, links and citation phrases on Fridays too.
    - If research doesn't support the planned angle, change the angle. Never stretch the evidence.
 
+2a. **Day rules from the 5 Jan 2027 batch (Shweta, 30 Dec 2026).** These win over the older day rules above.
+   - **Mon `client_story`: one client's exact problem and the solution, as a story.** Pick a case from `case-bank-clients.md`
+     that isn't on cool-down. Name her real problem plainly (the symptoms and what life was like, plus the one or two verified
+     lab values that defined it, if any), then exactly what was done, in order, and what changed. STAR + lesson
+     (`story_structure`). Respect the confidentiality rules and the case's confounders (medication started at the same time,
+     doctor-led decisions). Still a story about a woman, not a lab report: the hook is a moment or her words, not a number.
+     CTA template B or A as before.
+   - **Tue `personal_story`: Shweta's past, present or future plans.** One story from `story-bank-personal.md`, story arc.
+     Past: life and career stories. Present: what she is doing now (training, building the team, the course). Future:
+     only plans she has stated (the story bank or her own words in a conversation or email), never invented goals or dates.
+     Open inside one moment. No CTA. Ask for missing detail in `questions_for_shweta`.
+   - **Wed `client_takeaways`: something to save, from her client work.** A checklist, steps, mistakes she sees again and
+     again, or "what I check first". Each point should come from what happened with real clients (one or more cases; all
+     C ids in `story_ids`, BLOCK without). Anonymised, no names, no single client's result presented as typical. Research any
+     general factual claim. List format is fine (longer word limit). No CTA.
+   - **Thu `trending`: what trended in fitness/health in the previous week.** Use the `deep-research` skill (and Composio
+     news/web search) for the 7–10 days before the batch Tuesday: fitness and wellness news, viral social trends, new
+     products or programmes, big announcements. Pick one that matters to her audience (women in their 30s–50s, hormones,
+     strength, weight). Fill `trend` (what it is and where it was seen) and give each source a `published` date; `engine
+     check` blocks unless a source is from that window. Her take: what's useful, what's hype, what to do instead, tied to a
+     client problem or her story where one fits. Plain words: no exact numbers, links or study names in the post.
+     If nothing relevant trended, choose the most relevant thing from those days and say so in the approval email.
+   - **Fri `myth_busting`: one myth, broken with a bold claim that is true.** Pick a myth her audience believes (fitness,
+     food, hormones, weight, women's health). Fill `myth`, `truth` and `evidence_strength`. The claim can be blunt and
+     controversial, but only on strong evidence (`strong`, `well_established` or `guideline`; BLOCK otherwise). If the
+     evidence is mixed, soften the claim or pick another myth. Hook style usually `contrarian`. Never bold about medication,
+     dosing or cures: health-claim rules and the medical red flags still apply. Plain words, no numbers, links or study
+     names; tie it to a client or her own story where one fits. CTA template A (D in the last batch of a month, as before).
+
 3. **Create the record**
    - Run `python3 -m engine new $D`.
    - Fill in `pillar` (one of the keys in `engine/__main__.py` PILLARS), `topic`, `angle`, `format`, `story_ids`, `sources` (`{title, url, publisher, published, accessed, claim}`), `claims_checked`, and `questions_for_shweta`.
@@ -66,13 +95,13 @@ Nothing runs from Wednesday to Monday; Zernio publishes the scheduled posts.
 
 4. **Draft** following `knowledge/voice-and-style.md`. Write it to `draft`.
    - Hook first: write 3 opening options per the Hooks section, pick the most curiosity-driving one that is fully supported by the post's facts, and set `hook_style` (rotate; check `engine history` → recent_hooks).
-   - Mon/Tue: first fill `story_structure` (Tue STAR: situation, task, action, result, lesson; Mon story arc: moment, struggle, action, change, lesson), one or two lines per beat from verified facts only, then write the post in that order. Keep it plain: max 4 medical terms, max 3 numbers.
-   - Tue: also check the client's recent Fathom calls (Composio tools `FATHOM_LIST_MEETINGS`, `FATHOM_GET_RECORDING_SUMMARY`, `FATHOM_GET_RECORDING_TRANSCRIPT`) for fresh, verified details and her own phrasing. Anonymize everything.
+   - Mon/Tue: first fill `story_structure` (client story STAR: situation, task, action, result, lesson; personal story arc: moment, struggle, action, change, lesson; from 5 Jan 2027 the client story is Monday and the personal story Tuesday), one or two lines per beat from verified facts only, then write the post in that order. Keep it plain: max 4 medical terms, max 3 numbers.
+   - Client story (Monday from 5 Jan 2027): also check the client's recent Fathom calls (Composio tools `FATHOM_LIST_MEETINGS`, `FATHOM_GET_RECORDING_SUMMARY`, `FATHOM_GET_RECORDING_TRANSCRIPT`) for fresh, verified details and her own phrasing. Anonymize everything.
 
 4b. **Call to action** (Shweta's templates, 15 Dec 2026; read `knowledge/cta.md`):
-   - Tuesday: template B if the client's change came from reading her report and fixing things in order; otherwise A.
-   - Friday: template A. In the last batch of a month, D only if Shweta has confirmed in writing that spots are left this month (put her words and date in `cta.spots_confirmed`).
-   - Monday, Wednesday, Thursday: no CTA (`cta: null`). At most 2 per batch.
+   - Client story (Monday from 5 Jan 2027, Tuesday before): template B if the client's change came from reading her report and fixing things in order; otherwise A.
+   - Friday (myth busting from 5 Jan 2027): template A. In the last batch of a month, D only if Shweta has confirmed in writing that spots are left this month (put her words and date in `cta.spots_confirmed`).
+   - Personal story (Tuesday from 5 Jan 2027), Wednesday, Thursday: no CTA (`cta: null`). At most 2 per batch.
    - Add the template after the post's closing question, before the hashtags, separated by a blank line, in Shweta's exact wording with the link line changed to "(link in the first comment)". Never put the link or a "comment KEYWORD" ask in the post.
    - Set `cta = {"template": "A"|"B"|"D", "first_comment": <config/settings.json → cta.first_comment>, "spots_confirmed": null}`. Zernio posts the first comment when the post goes live.
    - Count the CTA in the word limit. If the post goes over, shorten the post, not her CTA.

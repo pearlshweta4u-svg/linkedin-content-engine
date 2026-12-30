@@ -20,7 +20,8 @@ Since 2 Dec everything runs on Tuesday (batch at 04:00, approvals 05:00–12:00)
 ## 2. Weekly plan
 | Day | Category | Rules | Image |
 |---|---|---|---|
-| Mon | personal_story | Story arc; story bank P01–P17; **opens inside one vivid moment, family/life-turning stories first, no question openers** (15 Dec) | Her own photo, `photo` template |
+| **From 5 Jan 2027 (Shweta, 30 Dec 2026)** | Mon `client_story` (exact problem + solution, as a story) · Tue `personal_story` (past, present, future plans) · Wed `client_takeaways` (save-worthy, from client work) · Thu `trending` (previous week's fitness trend + her take) · Fri `myth_busting` (bold, true claim, strong evidence only) | See `runbooks/generate.md` step 2a | Her own photo |
+| Mon (until 4 Jan 2027) | personal_story | Story arc; story bank P01–P17; **opens inside one vivid moment, family/life-turning stories first, no question openers** (15 Dec) | Her own photo, `photo` template |
 | Tue | client_story | STAR + lesson; case bank C01–C14, anonymized; **a story about a woman, not a lab report: max one lab value, never a test result as hook** (15 Dec) | Her own photo |
 | Wed | educational | One idea, **explained through a client example** (case id in `story_ids`) | Her own photo |
 | Thu | save_worthy | Deep research (last 7–30 days); **no exact numbers, links or study names in the post**; tied to a client problem or her story | Her own photo (scenes dropped 15 Dec) |

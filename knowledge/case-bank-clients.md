@@ -1,4 +1,4 @@
-# Client case bank (Tuesday, plus support for Thursday)
+# Client case bank (Monday client story and Wednesday takeaways from 5 Jan 2027; Tuesday before)
 
 Confidentiality rules (agreed by Shweta, 9 Nov 2026):
 - Posts never carry a name. A first name is used only if Shweta adds it at approval.

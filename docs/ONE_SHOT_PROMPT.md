@@ -26,6 +26,7 @@ go live in APPROVAL MODE. Ask me only what you cannot find yourself, and ask it 
 - Tue: client story. Use STAR + lesson (situation, task, action, result, lesson). Anonymize everything.
   Only use verified outcomes, and state confounders honestly.
 - Wed: educational: one idea in plain language, explained through an anonymized client example.
+- **From the 5 Jan 2027 batch (Shweta, 30 Dec 2026) the sequence is: Mon client story (exact problem + solution), Tue personal story (past/present/future plans), Wed client takeaways (save-worthy), Thu trending (previous week), Fri myth busting (bold but true, strong evidence). See runbooks/generate.md step 2a.**
 - Thu: save-worthy, researched, current (last 7–30 days): checklist / steps / mistakes. Use the deep-research skill,
   but put NO exact numbers, links or study names in the post: say it in plain words and relate it to a client
   problem or a personal story. Sources stay in the record and the approval email. Enforce this in the lint.

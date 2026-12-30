@@ -15,12 +15,14 @@ LOG_PATH = ROOT / "logs" / "engine.log"
 # Asia/Kolkata has no DST, so a fixed offset is exact and needs no tzdata.
 IST = timezone(timedelta(hours=5, minutes=30), name="IST")
 
+# Weekly sequence (Shweta, 30 Dec 2026; first used in the 5 Jan 2027 batch).
+# Older records keep their old keys (educational, save_worthy, health_wellness).
 CATEGORY_BY_WEEKDAY = {
-    0: "personal_story",
-    1: "client_story",
-    2: "educational",
-    3: "save_worthy",
-    4: "health_wellness",
+    0: "client_story",       # a client's exact problem and solution, told as a story
+    1: "personal_story",     # her own past, present or future plans
+    2: "client_takeaways",   # something to save: lessons from her work with clients
+    3: "trending",           # what trended in fitness/health in the previous week, and her take
+    4: "myth_busting",       # one myth broken with a bold claim that is true
 }
 WEEKDAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 

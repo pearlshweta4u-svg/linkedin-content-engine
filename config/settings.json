@@ -33,7 +33,8 @@
     "hook_lookback_posts": 15,
     "story_cooldown_days": 56,
     "example_cooldown_days": 14,
-    "topic_cooldown_days": 42
+    "topic_cooldown_days": 42,
+    "trend_max_age_days": 10
   },
   "images_enabled": true,
   "publisher": "zernio",
@@ -57,9 +58,14 @@
     "exclude": "videos; any photo showing alcohol branding (e.g. the whisky barrel shots)",
     "reuse_cooldown_days": 28,
     "use_for": [
-      "personal_story",
       "client_story",
-      "educational"
+      "personal_story",
+      "client_takeaways",
+      "trending",
+      "myth_busting",
+      "educational",
+      "save_worthy",
+      "health_wellness"
     ],
     "local_dir": "content/photos"
   },
@@ -74,6 +80,10 @@
         "A"
       ],
       "health_wellness": [
+        "A",
+        "D"
+      ],
+      "myth_busting": [
         "A",
         "D"
       ]

@@ -1,7 +1,9 @@
-# Personal story bank (Monday)
+# Personal story bank (Tuesday from 5 Jan 2027; Monday before)
+
+Tuesday posts (Shweta, 30 Dec 2026) may be about her past, her present or her future plans. Future plans only as she has stated them here or in her own words; never invent a goal, date or number.
 
 Rules:
-- Use only facts listed here or added by Shweta. A Monday post may add *her reflection* (opinion), never new events, dates, numbers or quotes.
+- Use only facts listed here or added by Shweta. A personal-story post may add *her reflection* (opinion), never new events, dates, numbers or quotes.
 - "Detail needed" means the bare fact is verified but the scene isn't. The generator writes a version that uses only the verified facts, and the approval email asks Shweta for the missing detail.
 - Mark a story `used: <post-id>` when it is published. Re-use only with a clearly new angle, at least 8 weeks later.
 

@@ -5,7 +5,10 @@ comments but no clients. Templates below are **Shweta's own wording** (sent 15 D
 Humanizer leaves these lines alone except for the link line described below.
 
 ## Rules (enforced by `engine check` where marked)
-- **Where:** Tuesday client story → template B. Friday (story-first) → template A. Last batch of a month → template D
+- **Weekly sequence from 5 Jan 2027:** the client story moves to Monday and the personal story to Tuesday; Friday is
+  myth busting. The templates follow the category: client story → B (or A), Friday → A (D as below), **no CTA on the
+  personal story (now Tuesday), Wednesday or Thursday** (BLOCK on the personal story).
+- **Where (Nov–Dec 2026):** Tuesday client story → template B. Friday (story-first) → template A. Last batch of a month → template D
   may replace A on Friday, **only if Shweta has confirmed in writing that spots are left this month** (set
   `cta.spots_confirmed` with her words and the date). **No CTA on Monday, Wednesday or Thursday** (BLOCK on Monday).
   At most 2 CTA posts per Tuesday batch (BLOCK).

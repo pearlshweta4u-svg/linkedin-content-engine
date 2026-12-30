@@ -60,8 +60,12 @@ class FakeClient:
 class TestSchedule(unittest.TestCase):
     def test_categories_and_weekend(self):
         s = settings()
-        self.assertEqual(schedule.category_for(date(2026, 11, 10)), "client_story")
-        self.assertEqual(schedule.category_for(date(2026, 11, 13)), "health_wellness")
+        # Weekly sequence from 5 Jan 2027 (Shweta, 30 Dec 2026)
+        self.assertEqual(schedule.category_for(date(2027, 1, 4)), "client_story")
+        self.assertEqual(schedule.category_for(date(2027, 1, 5)), "personal_story")
+        self.assertEqual(schedule.category_for(date(2027, 1, 6)), "client_takeaways")
+        self.assertEqual(schedule.category_for(date(2027, 1, 7)), "trending")
+        self.assertEqual(schedule.category_for(date(2026, 11, 13)), "myth_busting")
         self.assertFalse(schedule.is_publish_day(date(2026, 11, 14), s))
         self.assertEqual(schedule.next_publish_day(date(2026, 11, 13), s), MON)
         with self.assertRaises(ValueError):
@@ -245,7 +249,7 @@ class TestCTA(unittest.TestCase):
         r["final"] = GOOD_TEXT + '\n\nComment "REPORT" and I will send you the link.'
         self.assertTrue(any("comment-keyword" in i for i in quality.cta_issues(r, s, [])))
         r, s = self.rec("personal_story", GOOD_TEXT + cta_line, {"template": "A", "first_comment": self.FC}, "2026-12-28")
-        self.assertTrue(any("no CTA on Monday" in i for i in quality.cta_issues(r, s, [])))
+        self.assertTrue(any("no CTA on personal stories" in i for i in quality.cta_issues(r, s, [])))
         r, s = self.rec("health_wellness", GOOD_TEXT + cta_line, {"template": "D", "first_comment": "Book a call"}, "2026-12-25")
         iss = " ".join(quality.cta_issues(r, s, []))
         self.assertIn("spots_confirmed", iss); self.assertIn("must contain", iss)
@@ -844,3 +848,51 @@ class NutrientNamesTests(unittest.TestCase):
                  sources=[{"title": "x", "url": "https://example.org"}])
         r["humanizer"]["applied"] = True
         self.assertFalse(any("exact numbers" in i for i in quality.check(r, settings())))
+
+
+class NewWeeklySequenceTests(unittest.TestCase):
+    """Shweta, 30 Dec 2026: Mon client story, Tue personal story, Wed client takeaways,
+    Thu last week's trend, Fri myth busting with a bold but true claim."""
+
+    def rec(self, text, category, d, **kw):
+        r = store.new_record(date.fromisoformat(d), settings())
+        r.update(final=text, category=category, hook_style="contrarian", date=d)
+        r["humanizer"]["applied"] = True
+        r.update(kw)
+        return quality.check(r, settings())
+
+    def blocks(self, issues):
+        return [i for i in issues if i.startswith("BLOCK")]
+
+    def test_wednesday_takeaways_need_a_client_case(self):
+        self.assertTrue(any("no client case" in i for i in self.rec(GOOD_TEXT, "client_takeaways", "2027-01-06")))
+        self.assertEqual(self.blocks(self.rec(GOOD_TEXT, "client_takeaways", "2027-01-06", story_ids=["C05", "C10"])), [])
+
+    def test_thursday_trend_must_be_from_last_week(self):
+        old = [{"title": "t", "url": "https://example.org/a", "published": "2026-12-01"}]
+        new = [{"title": "t", "url": "https://example.org/b", "published": "2027-01-02"}]
+        iss = self.rec(GOOD_TEXT, "trending", "2027-01-07", sources=old, story_ids=["C02"])
+        self.assertTrue(any("needs a source published on or after 2026-12-26" in i for i in iss))
+        self.assertTrue(any("no `trend`" in i for i in iss))
+        iss = self.rec(GOOD_TEXT, "trending", "2027-01-07", sources=new, story_ids=["C02"], trend="Walking pad desks, all over Instagram")
+        self.assertEqual(self.blocks(iss), [])
+        bad = GOOD_TEXT + "\n\nA study found 38% of people at https://x.com/a."
+        self.assertTrue(any("exact numbers" in i for i in self.rec(bad, "trending", "2027-01-07", sources=new, trend="x")))
+
+    def test_friday_bold_claim_needs_strong_evidence(self):
+        src = [{"title": "g", "url": "https://example.org/g", "published": "2023-01-01"}]
+        iss = self.rec(GOOD_TEXT, "myth_busting", "2027-01-08", sources=src, story_ids=["P04"])
+        self.assertTrue(any("no `myth`" in i for i in iss))
+        self.assertTrue(any("evidence_strength" in i for i in iss))
+        iss = self.rec(GOOD_TEXT, "myth_busting", "2027-01-08", sources=src, story_ids=["P04"],
+                       myth="Lifting makes women bulky", truth="It doesn't", evidence_strength="strong")
+        self.assertEqual(self.blocks(iss), [])
+        # no story is a warning on Fridays now, not a block
+        iss = self.rec(GOOD_TEXT, "myth_busting", "2027-01-08", sources=src,
+                       myth="m", truth="t", evidence_strength="strong")
+        self.assertTrue(any(i.startswith("WARN") and "personal story" in i for i in iss))
+        self.assertEqual(self.blocks(iss), [])
+        # bold doesn't excuse medical overreach
+        iss = self.rec(GOOD_TEXT + "\n\nThis diet will cure your thyroid.", "myth_busting", "2027-01-08", sources=src,
+                       myth="m", truth="t", evidence_strength="strong")
+        self.assertTrue(any("medical red flag" in i for i in iss))
