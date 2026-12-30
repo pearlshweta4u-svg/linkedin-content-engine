@@ -104,6 +104,11 @@
       "at": "2026-12-30T17:24:08+05:30",
       "event": "zernio_validated",
       "detail": "ok"
+    },
+    {
+      "at": "2026-12-30T17:26:44+05:30",
+      "event": "copied_to_drive",
+      "file_id": "1kh8LgmGJk3KX8T4gpstXJm6rlM9RbLgv"
     }
   ],
   "image_public_url": "https://media.zernio.com/temp/1798631646843_d8f7fd93fcdd81d5_2027-01-04-mon.png",
@@ -122,5 +127,6 @@
     "checked_at": "2026-12-30T17:24:08+05:30",
     "text_sha": "aef3e8d1d5c7b0ca",
     "image_path": "content/images/2027-01-04-mon.png"
-  }
+  },
+  "drive_file_id": "1kh8LgmGJk3KX8T4gpstXJm6rlM9RbLgv"
 }
