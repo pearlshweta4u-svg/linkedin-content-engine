@@ -1,0 +1,104 @@
+{
+  "post_id": "2027-01-04-mon",
+  "date": "2027-01-04",
+  "scheduled_for": "2027-01-04T08:00:00+05:30",
+  "weekday": "Monday",
+  "category": "client_story",
+  "pillar": "thyroid_hashimotos",
+  "topic": "Six months of work: most reports turned around, one inflammation marker didn't (honest client results)",
+  "angle": "A client's exact problem and what was done, with the result told honestly: in range on her dose is not cured, and not every marker moves.",
+  "format": "client story (STAR)",
+  "story_ids": [
+    "C02"
+  ],
+  "story_structure": {
+    "situation": "Woman on a small thyroid dose with TSH still out of range (5.28), very low B12 (123), lowish ferritin (33), HbA1c 6.2, high insulin, CRP 6.0.",
+    "task": "Fix the basics over a 6-month programme without changing her medicine.",
+    "action": "B12, iron, protein at meals, strength training.",
+    "result": "TSH 1.77 on the unchanged dose; ferritin 86.5; HbA1c 6.0. CRP did not improve (7.7 at the end, after festival travel) and became the main remaining issue.",
+    "lesson": "Optimal on dose is not cured; a marker that won't move shows where to look next."
+  },
+  "hook": "Six months into working together, most of her blood reports had turned around. One marker hadn't moved at all.",
+  "hook_style": "curiosity_gap",
+  "draft": "Six months into working together, most of her blood reports had turned around. One marker hadn't moved at all.\n\nWhen she started with me, several things were off at once. Her thyroid level was out of range even though she was taking thyroid medicine. Her B12 was very low, her iron stores were on the low side, her blood sugar was close to the prediabetes range and her insulin was high. On top of that, a marker of inflammation was raised.\n\nIt's not about doing everything at once. We kept the plan to a few things for six months: her B12 and iron, enough protein at every meal, and strength training.\n\nBy the end, her thyroid level was back in range on the same small dose of medicine. Her iron stores had more than doubled. Her blood sugar marker had come down.\n\nThe inflammation marker didn't improve. It was a little higher at the end, after some festival travel just before her final test. That's the honest result.\n\nIn range on her dose, but not cured: she still needs her medicine and her doctor. And a number that won't move is information. It tells us where to look next.\n\nWhich number on your last report have you stopped looking at?\n\nI work 1:1 with women who are tired of bad blood reports and no answers. My Report to Results System decodes your report, fixes what's underneath (gut, sleep, nutrients) and retests every 2 months, so you see the change on paper.\n\nI take only 10 new clients a month. Book a 30-minute call with me (link in the first comment).\n\n#ThyroidHealth #WomensHealth",
+  "final": "Six months into working together, most of her blood reports had turned around. One marker hadn't moved at all.\n\nWhen she started with me, several things were off at once. Her thyroid level was out of range even though she was taking thyroid medicine. Her B12 was very low, her iron stores were on the low side, her blood sugar was close to the prediabetes range and her insulin was high. A marker of inflammation in her blood was raised too.\n\nFor six months we kept the plan to a few things: her B12 and iron, enough protein at every meal, and strength training.\n\nBy the end, her thyroid level was back in range on the same small dose of medicine. Her iron stores had more than doubled, and her blood sugar marker had come down a little.\n\nThe inflammation marker didn't improve. It was slightly higher at the end, after some festival travel just before her final test, and it became the main thing left to work on.\n\nIn range on her dose, but not cured: she still needs her medicine and her doctor. A number that won't move after six months of work shows us where to look next.\n\nWhich number on your last report have you stopped looking at?\n\nI work 1:1 with women who are tired of bad blood reports and no answers. My Report to Results System decodes your report, fixes what's underneath (gut, sleep, nutrients) and retests every 2 months, so you see the change on paper.\n\nI take only 10 new clients a month. Book a 30-minute call with me (link in the first comment).\n\n#ThyroidHealth #WomensHealth",
+  "hashtags": [
+    "#ThyroidHealth",
+    "#WomensHealth"
+  ],
+  "image_spec": {
+    "template": "photo",
+    "photo": "content/photos/album-61.jpg",
+    "eyebrow": "Client story",
+    "title": "Most reports turned around. One didn't.",
+    "subtitle": "Six months, told honestly",
+    "photo_right": -280,
+    "photo_scale": 1.15,
+    "alt": "Shweta Mehta sitting on wooden steps in a grey dress, smiling at the camera. Text: Client story. Most reports turned around. One didn't. Six months, told honestly."
+  },
+  "image_path": "content/images/2027-01-04-mon.png",
+  "image_alt": "Shweta Mehta sitting on wooden steps in a grey dress, smiling at the camera. Text: Client story. Most reports turned around. One didn't. Six months, told honestly.",
+  "sources": [],
+  "claims_checked": [
+    "All facts from case-bank-clients.md C02 [ME]: TSH 5.28 -> 1.77 on an unchanged 25 mcg dose; B12 123; ferritin 33 -> 86.5 (more than doubled); HbA1c 6.2 -> 6.0; high insulin; CRP 6.0 -> 7.7; festival travel before the final panel; 6-month programme with B12, iron, protein, strength training.",
+    "No causal claim that coaching changed TSH; dose described as 'small' (no mcg, per the no-dosing rule).",
+    "Order of the steps is not recorded, so the post doesn't claim an order; CTA A used instead of B for that reason."
+  ],
+  "questions_for_shweta": [
+    "First post in the new order (Monday client story). It uses C02, which hasn't been used before. OK to tell her story?",
+    "No scene detail is recorded for her (how she felt, something she said). One real moment would make it stronger: anything you remember?",
+    "Is 'she still needs her medicine and her doctor' right for her today?"
+  ],
+  "humanizer": {
+    "applied": true,
+    "at": "2026-12-30T17:23:34+05:30",
+    "version": "3.1.0",
+    "changes_summary": "Removed a not-X-but-Y opener ('It's not about doing everything at once'), two one-line closers ('That's the honest result', 'is information'), merged short result sentences; no facts added."
+  },
+  "cta": {
+    "template": "A",
+    "first_comment": "Book a 30-minute call with me here: https://trainwithshweta.in/start",
+    "spots_confirmed": null
+  },
+  "quality": {
+    "passed": true,
+    "issues": [
+      "WARN: 5 numbers in a story post; keep the 3 that matter most"
+    ],
+    "checked_at": "2026-12-30T17:23:34+05:30"
+  },
+  "approval_status": "pending",
+  "approval": {
+    "requested_at": null,
+    "reminder_sent_at": null,
+    "decided_at": null,
+    "decided_by": null,
+    "channel": null,
+    "note": null
+  },
+  "publish_status": "not_ready",
+  "linkedin": {
+    "urn": null,
+    "url": null,
+    "image_urn": null
+  },
+  "published_at": null,
+  "attempts": [],
+  "errors": [],
+  "analytics": {},
+  "history": [
+    {
+      "at": "2026-12-30T17:23:18+05:30",
+      "event": "created"
+    },
+    {
+      "at": "2026-12-30T17:23:34+05:30",
+      "event": "ready_for_approval"
+    },
+    {
+      "at": "2026-12-30T17:23:50+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2027-01-04-mon.png"
+    }
+  ]
+}
