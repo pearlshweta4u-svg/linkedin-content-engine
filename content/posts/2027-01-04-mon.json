@@ -99,6 +99,28 @@
       "at": "2026-12-30T17:23:50+05:30",
       "event": "image_rendered",
       "path": "content/images/2027-01-04-mon.png"
+    },
+    {
+      "at": "2026-12-30T17:24:08+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
-  ]
+  ],
+  "image_public_url": "https://media.zernio.com/temp/1798631646843_d8f7fd93fcdd81d5_2027-01-04-mon.png",
+  "zernio_validation": {
+    "valid": true,
+    "post_errors": [],
+    "post_warnings": [],
+    "media": {
+      "valid": true,
+      "format": "png",
+      "width": 2160,
+      "height": 2700,
+      "size": 4857046,
+      "code": null
+    },
+    "checked_at": "2026-12-30T17:24:08+05:30",
+    "text_sha": "aef3e8d1d5c7b0ca",
+    "image_path": "content/images/2027-01-04-mon.png"
+  }
 }
