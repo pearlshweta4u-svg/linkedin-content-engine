@@ -118,6 +118,7 @@ Nothing runs from Wednesday to Monday; Zernio publishes the scheduled posts.
    - If it still fails, email Shweta "No post ready for <D>: <issues>" and stop. A missed day is better than a weak post.
 
 7. **Image** (`images_enabled` is true). Write `image_spec` into the record, then run `python3 -m engine image $D`:
+   - **New photos first (Shweta, 31 Dec 2026: "Use these images"):** pick from `content/photos/new-*.jpg` (see `content/photos/NEW_PHOTOS.md` for what each shows and the husband-photo rule) before going to the album below.
    - **Mon/Tue/Wed: use her real photo** (her best past posts are real photos) with the `photo` template:
      1. Fetch the album in `config/settings.json` → `photos.album_url`: the page lists `lh3.googleusercontent.com/pw/...` URLs. Download small previews (`=w400-h400`) to the scratchpad and look at them.
      2. Pick a photo that fits the post's mood. Never a video (play icon), never alcohol branding, and none in `engine history` → `photos_used_last_28d`.

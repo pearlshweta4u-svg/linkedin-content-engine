@@ -18,3 +18,4 @@ Shweta owns these photos. Don't use them anywhere except her own posts.
 | park-trees-morning-light.jpg | landscape (1500x844) | Morning light through tall trees | Mornings, sunlight and vitamin D, walking, circadian rhythm. Distant, unidentifiable people: never crop close to them |
 
 Rules: no list items on the image, at most 18 words. Don't reuse the same scene within 4 weeks if you can avoid it. Add new photos here with a row in this table.
+| tea-estate-tree.jpg | very wide (2000x910) | One tall tree over rolling tea gardens, soft morning light | Standing steady, slow growth, mornings and routine, the long view (sent 31 Dec 2026) |

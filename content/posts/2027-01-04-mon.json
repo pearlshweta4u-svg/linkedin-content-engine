@@ -28,16 +28,16 @@
   ],
   "image_spec": {
     "template": "photo",
-    "photo": "content/photos/album-61.jpg",
+    "photo": "content/photos/new-02.jpg",
     "eyebrow": "Client story",
     "title": "Most reports turned around. One didn't.",
     "subtitle": "Six months, told honestly",
-    "photo_right": -280,
-    "photo_scale": 1.15,
-    "alt": "Shweta Mehta sitting on wooden steps in a grey dress, smiling at the camera. Text: Client story. Most reports turned around. One didn't. Six months, told honestly."
+    "photo_right": 0,
+    "photo_scale": 1.0,
+    "alt": "Shweta Mehta in a maroon sweater, hand on her hip, smiling on a terrace with hills behind. Text: Client story. Most reports turned around. One didn't. Six months, told honestly."
   },
   "image_path": "content/images/2027-01-04-mon.png",
-  "image_alt": "Shweta Mehta sitting on wooden steps in a grey dress, smiling at the camera. Text: Client story. Most reports turned around. One didn't. Six months, told honestly.",
+  "image_alt": "Shweta Mehta in a maroon sweater, hand on her hip, smiling on a terrace with hills behind. Text: Client story. Most reports turned around. One didn't. Six months, told honestly.",
   "sources": [],
   "claims_checked": [
     "All facts from case-bank-clients.md C02 [ME]: TSH 5.28 -> 1.77 on an unchanged 25 mcg dose; B12 123; ferritin 33 -> 86.5 (more than doubled); HbA1c 6.2 -> 6.0; high insulin; CRP 6.0 -> 7.7; festival travel before the final panel; 6-month programme with B12, iron, protein, strength training.",
@@ -65,7 +65,7 @@
     "issues": [
       "WARN: 5 numbers in a story post; keep the 3 that matter most"
     ],
-    "checked_at": "2026-12-30T17:23:34+05:30"
+    "checked_at": "2026-12-31T09:41:36+05:30"
   },
   "approval_status": "pending",
   "approval": {
@@ -115,6 +115,11 @@
       "at": "2026-12-30T17:27:07+05:30",
       "event": "approval-requested",
       "message_id": "1a2c6cf967a37318"
+    },
+    {
+      "at": "2026-12-31T09:41:28+05:30",
+      "event": "image_rendered",
+      "path": "content/images/2027-01-04-mon.png"
     }
   ],
   "image_public_url": "https://media.zernio.com/temp/1798631646843_d8f7fd93fcdd81d5_2027-01-04-mon.png",
