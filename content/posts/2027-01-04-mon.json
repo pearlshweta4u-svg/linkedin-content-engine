@@ -135,9 +135,14 @@
       "at": "2026-12-31T21:00:54+05:30",
       "event": "decision_approve",
       "by": "trainwithshweta@gmail.com (email reply)"
+    },
+    {
+      "at": "2026-12-31T21:00:59+05:30",
+      "event": "zernio_validated",
+      "detail": "ok"
     }
   ],
-  "image_public_url": "https://media.zernio.com/temp/1798690303630_bd68a40a80359075_2027-01-04-mon.png",
+  "image_public_url": "https://media.zernio.com/temp/1798731057396_32cbfb4e07adaf2f_2027-01-04-mon.png",
   "zernio_validation": {
     "valid": true,
     "post_errors": [],
@@ -150,7 +155,7 @@
       "size": 5795041,
       "code": null
     },
-    "checked_at": "2026-12-31T09:41:46+05:30",
+    "checked_at": "2026-12-31T21:00:59+05:30",
     "text_sha": "aef3e8d1d5c7b0ca",
     "image_path": "content/images/2027-01-04-mon.png"
   },
